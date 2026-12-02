@@ -85,5 +85,12 @@ jobs:
             echo "Nothing new."
           else
             git commit -m "Data for $(TZ=Europe/Sofia date +%F)"
-            git push
+            # The repository may have changed while this run was working (for
+            # example an edited workflow file): take those commits in first.
+            pushed=no
+            for attempt in 1 2 3; do
+              if git pull --rebase && git push; then pushed=yes; break; fi
+              echo "push attempt $attempt failed, retrying in 15 s"; sleep 15
+            done
+            [ "$pushed" = yes ] || { echo "Could not save the data to the repository."; exit 1; }
           fi
