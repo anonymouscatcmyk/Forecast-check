@@ -5,13 +5,13 @@ on:
     # GitHub schedules are in UTC and often start late, so each Sofia time has
     # an entry for winter (UTC+2), one for summer (UTC+3) and a backup. The
     # first step looks at the Sofia clock and decides what the run does:
-    #   before 05:00          nothing
-    #   05:00 to 13:29        observations only (Stringmeteo, for yesterday)
+    #   before 03:30          nothing
+    #   03:30 to 13:29        observations only (Stringmeteo, for yesterday)
     #   13:30 or later        forecasts for tomorrow + any observations still missing
     # collect.py changes nothing when the data is already there, so extra runs are harmless.
-    - cron: "0 2 * * *"     # 05:00 in summer (04:00 in winter: too early, skipped)
-    - cron: "0 3 * * *"     # 05:00 in winter (backup in summer)
-    - cron: "0 4 * * *"     # backup
+    - cron: "30 0 * * *"    # 03:30 in summer (02:30 in winter: too early, skipped)
+    - cron: "30 1 * * *"    # 03:30 in winter (04:30 backup in summer)
+    - cron: "30 2 * * *"    # 04:30 backup in winter (05:30 in summer)
     - cron: "30 10 * * *"   # 13:30 in summer (12:30 in winter: observations only)
     - cron: "30 11 * * *"   # 13:30 in winter (backup in summer)
     - cron: "30 12 * * *"   # backup
@@ -42,7 +42,7 @@ jobs:
         run: |
           now=$(TZ=Europe/Sofia date +%H%M)
           mode=skip
-          if [ "$((10#$now))" -ge 500 ]; then mode=observations; fi
+          if [ "$((10#$now))" -ge 330 ]; then mode=observations; fi
           if [ "$((10#$now))" -ge 1330 ]; then mode=all; fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             mode=all
