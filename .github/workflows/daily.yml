@@ -2,20 +2,26 @@ name: Daily NIMH forecast capture
 
 on:
   schedule:
-    # GitHub schedules are in UTC and often start late, so each Sofia time has
-    # an entry for winter (UTC+2), one for summer (UTC+3) and a backup. The
-    # first step looks at the Sofia clock and decides what the run does:
-    #   before 03:30          nothing
-    #   03:30 to 13:29        observations only (Stringmeteo, for yesterday)
-    #   13:30 or later        forecasts for tomorrow + any observations still missing
-    # collect.py changes nothing when the data is already there, so extra runs are harmless.
-    - cron: "30 0 * * *"    # 03:30 in summer (02:30 in winter: too early, skipped)
-    - cron: "30 1 * * *"    # 03:30 in winter (04:30 backup in summer)
-    - cron: "30 2 * * *"    # 04:30 backup in winter (05:30 in summer)
-    - cron: "30 10 * * *"   # 13:30 in summer (12:30 in winter: observations only)
-    - cron: "30 11 * * *"   # 13:30 in winter (backup in summer)
-    - cron: "30 12 * * *"   # backup
-  workflow_dispatch:        # adds a "Run workflow" button on the Actions tab
+    # === 24 h extremes (monthly page) – early morning ===
+    - cron: "0 0 * * *"     # 00:00 UTC primary
+    - cron: "0 1 * * *"     # 01:00 UTC backup
+
+    # === Night minimum (06 UTC term values) ===
+    - cron: "0 7 * * *"     # 07:00 UTC primary
+    - cron: "0 8 * * *"     # 08:00 UTC backup
+
+    # === Day maximum (18 UTC term values) ===
+    - cron: "0 19 * * *"    # 19:00 UTC primary
+    - cron: "0 20 * * *"    # 20:00 UTC backup
+
+    # === Forecasts (13:00 / 14:00 Sofia time) ===
+    # Winter (UTC+2): 13:00 Sofia = 11:00 UTC, 14:00 Sofia = 12:00 UTC
+    # Summer (UTC+3): 13:00 Sofia = 10:00 UTC, 14:00 Sofia = 11:00 UTC
+    - cron: "0 10 * * *"    # 13:00 Sofia in summer
+    - cron: "0 11 * * *"    # 13:00 Sofia in winter + 14:00 Sofia in summer
+    - cron: "0 12 * * *"    # 14:00 Sofia in winter + extra backup
+
+  workflow_dispatch:
     inputs:
       what:
         description: "What to collect"
@@ -24,9 +30,13 @@ on:
         options:
           - forecasts and observations
           - observations only
+      backfill_terms_from:
+        description: "Optional: backfill term values (o06_18) from this date (YYYY-MM-DD). Leave empty for normal run."
+        required: false
+        default: ""
 
 permissions:
-  contents: write           # lets the job commit the new data back to the repository
+  contents: write
 
 concurrency:
   group: daily-capture
@@ -35,19 +45,35 @@ concurrency:
 jobs:
   capture:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 180
     steps:
       - name: What should this run do?
         id: when
         run: |
           now=$(TZ=Europe/Sofia date +%H%M)
           mode=skip
-          if [ "$((10#$now))" -ge 330 ]; then mode=observations; fi
-          if [ "$((10#$now))" -ge 1330 ]; then mode=all; fi
+
+          # Observations mode: early morning + 07/08 UTC + 19/20 UTC windows
+          if [ "$((10#$now))" -ge 200 ] && [ "$((10#$now))" -lt 1330 ]; then
+            mode=observations
+          fi
+          # Also treat the evening term window as observations
+          if [ "$((10#$now))" -ge 1900 ]; then
+            mode=observations
+          fi
+          # Full run (forecasts + observations) from 13:30 Sofia onwards
+          if [ "$((10#$now))" -ge 1330 ] && [ "$((10#$now))" -lt 1900 ]; then
+            mode=all
+          fi
+
+          # Manual trigger overrides
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             mode=all
-            if [ "${{ inputs.what }}" = "observations only" ]; then mode=observations; fi
+            if [ "${{ inputs.what }}" = "observations only" ]; then
+              mode=observations
+            fi
           fi
+
           echo "mode=$mode" >> "$GITHUB_OUTPUT"
           echo "Sofia time $now, mode=$mode"
 
@@ -67,13 +93,23 @@ jobs:
         if: steps.when.outputs.mode != 'skip'
         run: python -m pytest -q tests
 
-      - name: Collect observations (morning run)
+      - name: Collect observations
         if: steps.when.outputs.mode == 'observations'
-        run: python scripts/collect.py --only observations
+        run: |
+          EXTRA=""
+          if [ -n "${{ inputs.backfill_terms_from }}" ]; then
+            EXTRA="--backfill-terms-from ${{ inputs.backfill_terms_from }}"
+          fi
+          python scripts/collect.py --only observations $EXTRA
 
-      - name: Collect forecasts and missing observations (13:30 run)
+      - name: Collect forecasts and missing observations
         if: steps.when.outputs.mode == 'all'
-        run: python scripts/collect.py
+        run: |
+          EXTRA=""
+          if [ -n "${{ inputs.backfill_terms_from }}" ]; then
+            EXTRA="--backfill-terms-from ${{ inputs.backfill_terms_from }}"
+          fi
+          python scripts/collect.py $EXTRA
 
       - name: Save the results to the repository
         if: always() && steps.when.outputs.mode != 'skip'
@@ -85,8 +121,6 @@ jobs:
             echo "Nothing new."
           else
             git commit -m "Data for $(TZ=Europe/Sofia date +%F)"
-            # The repository may have changed while this run was working (for
-            # example an edited workflow file): take those commits in first.
             pushed=no
             for attempt in 1 2 3; do
               if git pull --rebase && git push; then pushed=yes; break; fi
