@@ -1,25 +1,24 @@
 """Daily collector of NIMH next-day temperature forecasts and observations.
 
-GitHub Actions runs it twice a day (see .github/workflows/daily.yml):
+GitHub Actions runs it several times a day (see .github/workflows/daily.yml):
 
-* about 05:00 Sofia time, with --only observations: downloads Stringmeteo's
-  monthly extremes and fills in the observations for every past day in
-  data/days.json that still has none (normally yesterday).
-* about 13:30 Sofia time, with no option: downloads NIMH's forecasts from
-  meteo.bg (city table, mountain table, seaside table), archives the raw HTML
-  and the forecast map image, and adds the forecast for tomorrow to
-  data/days.json and data/forecasts.csv. Only the next-day forecast is
-  collected and checked. It then also looks for observations that are still
-  missing, so a failed morning run is made up for in the afternoon.
+* ~00:00–01:00 UTC  – early attempt at 24 h extremes (monthly page)
+* ~07:00–08:00 UTC  – night minimum (06 UTC term values)
+* ~13:00–14:00 Sofia – forecasts for tomorrow + any missing observations
+* ~19:00–20:00 UTC  – day maximum (18 UTC term values)
+
+Every observations run also tries to fill missing term values (o06_18)
+for the last few days. A one-shot full backfill is available with
+--backfill-terms-from YYYY-MM-DD.
 
 Everything is idempotent: running it twice on the same day changes nothing.
 
 Usage:
-    python scripts/collect.py                       # forecasts, then missing observations
-    python scripts/collect.py --only observations   # morning run
+    python scripts/collect.py
+    python scripts/collect.py --only observations
     python scripts/collect.py --only forecasts
+    python scripts/collect.py --backfill-terms-from 2026-11-06
     python scripts/collect.py --offline tests/fixtures --today 2026-11-08
-                                                    # test with saved pages
 """
 from __future__ import annotations
 
@@ -46,9 +45,10 @@ URLS = {
     "planini": "https://meteo.bg/bg/forecast/planini",
     "moreto": "https://meteo.bg/bg/forecast/moreto",
 }
-MAP_URL = "https://info.meteo.bg/i/meteo/png/0/PrognozaBG_{n}.png"  # 1 = tomorrow
-LEADS = (1,)  # days ahead to collect: next-day forecast only
+MAP_URL = "https://info.meteo.bg/i/meteo/png/0/PrognozaBG_{n}.png"
+LEADS = (1,)
 STRINGMETEO_URL = "https://www.stringmeteo.com/synop/maxmin_month.php?month={m}&year={y}"
+STDAY_URL = "https://www.stringmeteo.com/synop/bg_stday.php?year={y}&month={m}&day={d}&city={code}&int=1"
 
 HEADERS = {
     "User-Agent": (
@@ -68,32 +68,34 @@ HEADERS = {
     "Cache-Control": "max-age=0",
 }
 
-# Station id -> where its forecast comes from and its name on Stringmeteo.
 STATIONS = {
-    "vidin": {"src": ("gradove", "Видин"), "obs": "Видин"},
-    "pleven": {"src": ("gradove", "Плевен"), "obs": "Плевен"},
-    "ruse": {"src": ("gradove", "Русе"), "obs": "Русе"},
-    "silistra": {"src": ("gradove", "Силистра"), "obs": "Силистра"},
-    "vtarnovo": {"src": ("gradove", "В. Търново"), "obs": "В. Търново"},
-    "varna": {"src": ("gradove", "Варна"), "obs": "Варна"},
-    "sofia": {"src": ("gradove", "София"), "obs": "София"},
-    "burgas": {"src": ("gradove", "Бургас"), "obs": "Бургас"},
-    "plovdiv": {"src": ("gradove", "Пловдив"), "obs": "Пловдив"},
-    "sandanski": {"src": ("gradove", "Сандански"), "obs": "Сандански"},
-    "kardzhali": {"src": ("gradove", "Кърджали"), "obs": "Кърджали"},
-    "vratsa": {"src": ("gradove", "Враца"), "obs": "Враца"},
-    "sliven": {"src": ("gradove", "Сливен"), "obs": "Сливен"},
-    "botev": {"src": ("planini", "вр. Ботев"), "obs": "вр. Ботев"},
-    "murgash": {"src": ("planini", "вр. Мургаш"), "obs": "вр. Мургаш"},
-    "cherni": {"src": ("planini", "Черни връх"), "obs": "Черни вр."},
-    "musala": {"src": ("planini", "вр. Мусала"), "obs": "вр. Мусала"},
-    "rozhen": {"src": ("planini", "Рожен"), "obs": "Рожен"},
-    "shabla": {"src": ("moreto", "н. Шабла"), "obs": "н. Шабла"},
-    "kaliakra": {"src": ("moreto", "н. Калиакра"), "obs": "н. Калиакра"},
-    "ahtopol": {"src": ("moreto", "Ахтопол"), "obs": "Ахтопол"},
+    "vidin":     {"src": ("gradove", "Видин"),      "obs": "Видин",      "code": "15502"},
+    "pleven":    {"src": ("gradove", "Плевен"),     "obs": "Плевен",     "code": "15528"},
+    "ruse":      {"src": ("gradove", "Русе"),       "obs": "Русе",       "code": "15535"},
+    "silistra":  {"src": ("gradove", "Силистра"),   "obs": "Силистра",   "code": "15550"},
+    "vtarnovo":  {"src": ("gradove", "В. Търново"), "obs": "В. Търново", "code": "15530"},
+    "varna":     {"src": ("gradove", "Варна"),      "obs": "Варна",      "code": "15552"},
+    "sofia":     {"src": ("gradove", "София"),      "obs": "София",      "code": "15614"},
+    "burgas":    {"src": ("gradove", "Бургас"),     "obs": "Бургас",     "code": "15655"},
+    "plovdiv":   {"src": ("gradove", "Пловдив"),    "obs": "Пловдив",    "code": "15626"},
+    "sandanski": {"src": ("gradove", "Сандански"),  "obs": "Сандански",  "code": "15712"},
+    "kardzhali": {"src": ("gradove", "Кърджали"),   "obs": "Кърджали",   "code": "15730"},
+    "vratsa":    {"src": ("gradove", "Враца"),      "obs": "Враца",      "code": "15505"},
+    "sliven":    {"src": ("gradove", "Сливен"),     "obs": "Сливен",     "code": "15640"},
+    "botev":     {"src": ("planini", "вр. Ботев"),  "obs": "вр. Ботев",  "code": "15627"},
+    "murgash":   {"src": ("planini", "вр. Мургаш"), "obs": "вр. Мургаш", "code": "15600"},
+    "cherni":    {"src": ("planini", "Черни връх"), "obs": "Черни вр.",  "code": "15613"},
+    "musala":    {"src": ("planini", "вр. Мусала"), "obs": "вр. Мусала", "code": "15615"},
+    "rozhen":    {"src": ("planini", "Рожен"),      "obs": "Рожен",      "code": "15726"},
+    "shabla":    {"src": ("moreto",  "н. Шабла"),   "obs": "н. Шабла",   "code": "15561"},
+    "kaliakra":  {"src": ("moreto",  "н. Калиакра"),"obs": "н. Калиакра","code": "15562"},
+    "ahtopol":   {"src": ("moreto",  "Ахтопол"),    "obs": "Ахтопол",    "code": "15661"},
 }
 
 MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+# How many recent days to automatically try to fill missing term values on every run
+RECENT_DAYS_CATCHUP = 3
 
 
 # ---------------------------------------------------------------- download
@@ -110,8 +112,6 @@ def get_session() -> requests.Session:
 
 
 def decode(raw: bytes, header_charset: str | None) -> str:
-    """Decode a page: charset from the HTTP header, else from the page's own
-    <meta> tag, else UTF-8, else Windows-1251 (common on Bulgarian sites)."""
     candidates = []
     if header_charset and header_charset.lower() != "iso-8859-1":
         candidates.append(header_charset)
@@ -128,21 +128,12 @@ def decode(raw: bytes, header_charset: str | None) -> str:
 
 
 def solve_superjs(session: requests.Session, challenge_html: str, original_url: str) -> bool:
-    """Solve Stringmeteo's SuperJS challenge and set the session cookie.
-
-    Returns True if the challenge was solved (or was not present).
-    """
     if "SuperJS" not in challenge_html and "__SUPERJS_TARGET__" not in challenge_html:
-        return True  # not a challenge page
-
+        return True
     m = re.search(r'__SUPERJS_TARGET__\s*=\s*"([^"]+)"', challenge_html)
     if not m:
         return False
     target = m.group(1).replace("\\/", "/")
-
-    # The JS challenge only checks:
-    #   calc_ok  = sum(1..5000) == 12502500
-    #   canvas_ok, mouse_moved, plugins_len
     calc_ok = sum(range(1, 5001)) == 12502500
     payload = {
         "url": target,
@@ -175,9 +166,6 @@ def fetch_html(name: str, url: str, offline: Path | None) -> str:
         return decode((offline / f"{name}.html").read_bytes(), None)
 
     session = get_session()
-    # meteo.bg is sometimes slow or briefly answers with an error page (seen 23 Nov 2026:
-    # HTTP 404, then a 60 s timeout). Try its pages up to 3 times, about a minute apart,
-    # before giving up. A normal run is not slowed down: a good first answer is used at once.
     attempts = 3 if "meteo.bg" in url else 1
     for attempt in range(1, attempts + 1):
         try:
@@ -194,24 +182,20 @@ def fetch_html(name: str, url: str, offline: Path | None) -> str:
         time.sleep(60)
     html = decode(r.content, None)
 
-    # Stringmeteo serves a SuperJS challenge to non-browser clients.
-    if name == "stringmeteo" and ("SuperJS" in html or len(r.content) < 2000):
+    if "stringmeteo.com" in url and ("SuperJS" in html or len(r.content) < 2000):
         if not solve_superjs(session, html, r.url):
             raise RuntimeError(
                 "Stringmeteo SuperJS challenge could not be solved. "
                 f"Got {len(r.content)} bytes from {r.url}"
             )
-        # Retry the original URL with the session cookies set by the challenge.
         r = session.get(url, timeout=60)
         html = decode(r.content, None)
 
-    m = re.search(r"charset=([\w-]+)", r.headers.get("Content-Type", ""))
     print(f"{name}: HTTP {r.status_code}, {len(r.content)} bytes, {r.headers.get('Content-Type')}")
     return html
 
 
 def fetch_map(n: int) -> bytes | None:
-    # The image is only served with a meteo.bg referer.
     h = dict(HEADERS, Referer="https://meteo.bg/bg/forecast/dnesUtre")
     try:
         r = get_session().get(MAP_URL.format(n=n), headers=h, timeout=60)
@@ -228,6 +212,10 @@ def fetch_map(n: int) -> bytes | None:
 
 DATE_RE = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})")
 PAIR_RE = re.compile(r"^\s*(-?\d+)\s*/\s*(-?\d+)\s*$")
+TEMP_PAIR_RE = re.compile(
+    r"(-?\d+(?:[.,]\d+)?)\s*[º°]?C?\s+(-?\d+(?:[.,]\d+)?)\s*[º°]?C?",
+    re.IGNORECASE,
+)
 
 
 def cell_texts(tr) -> list[str]:
@@ -235,13 +223,6 @@ def cell_texts(tr) -> list[str]:
 
 
 def parse_forecast_table(html: str) -> dict[str, dict[str, tuple[int, int]]]:
-    """Parse a meteo.bg forecast table (cities, mountains or seaside).
-
-    Returns {iso_date: {row_name: (tmin, tmax)}}. The header row lists the
-    dates; each data row has, per date, a "tmin / tmax" cell followed by one
-    or two other cells (weather, snow cover, sea temperature), so the values
-    are taken in order from the cells that look like "a / b".
-    """
     soup = BeautifulSoup(html, "html.parser")
     for table in soup.find_all("table"):
         rows = table.find_all("tr")
@@ -265,7 +246,7 @@ def parse_forecast_table(html: str) -> dict[str, dict[str, tuple[int, int]]]:
 
 
 def num(s: str) -> float | None:
-    s = s.strip()
+    s = s.strip().replace(",", ".")
     try:
         return float(s)
     except ValueError:
@@ -282,13 +263,6 @@ def clean(fragment: str) -> str:
 
 
 def parse_stringmeteo(html: str) -> dict[str, dict[int, list[float | None]]]:
-    """Parse Stringmeteo's monthly extremes page.
-
-    Returns {station: {day: [tmin, tmax]}}. Each station has a "Макс." row and
-    a "Мин." row; each row holds days 1-15, then the label again and days
-    16-31, then the label again and the monthly summary. The page is split on
-    "<tr" directly, so it does not matter whether its tags are closed properly.
-    """
     out: dict[str, dict[int, list[float | None]]] = {}
     station = None
     for chunk in re.split(r"<tr\b", html, flags=re.I)[1:]:
@@ -317,6 +291,68 @@ def parse_stringmeteo(html: str) -> dict[str, dict[int, list[float | None]]]:
             f"'Макс' appears {html.count('Макс')} times). Page starts with: {visible[:300]!r}"
         )
     return out
+
+
+def parse_stday(html: str) -> dict[str, float | None]:
+    """Parse a single-station day page (bg_stday.php).
+
+    Returns:
+      tmin06  – minimum thermometer at 06 UTC (night min)
+      tmax18  – maximum thermometer at 18 UTC (day max)
+      tmin24  – 24-hour minimum (summary row)
+      tmax24  – 24-hour maximum (summary row)
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    result: dict[str, float | None] = {
+        "tmin06": None, "tmax18": None, "tmin24": None, "tmax24": None
+    }
+
+    def extract_pair(text: str) -> tuple[float | None, float | None]:
+        m = TEMP_PAIR_RE.search(text)
+        if not m:
+            return None, None
+        return num(m.group(1)), num(m.group(2))
+
+    for tr in soup.find_all("tr"):
+        cells = [c.get_text(" ", strip=True) for c in tr.find_all(["td", "th"])]
+        if len(cells) < 4:
+            continue
+        joined = " ".join(cells)
+
+        is_06 = bool(re.search(r"\d{2}\.\d{2}\.\s*0?6\s*00", joined))
+        is_18 = bool(re.search(r"\d{2}\.\d{2}\.\s*18\s*00", joined))
+        is_sum = "Ср./суми" in joined
+
+        if not (is_06 or is_18 or is_sum):
+            continue
+
+        # Prefer the cell that is most likely "Макс. Мин." (usually index 3)
+        candidates = []
+        for idx in (3, 2, 4, 1, 5):
+            if idx < len(cells):
+                candidates.append(cells[idx])
+        candidates.extend(cells)
+
+        pair = None
+        for c in candidates:
+            a, b = extract_pair(c)
+            if a is not None and b is not None:
+                pair = (a, b)
+                break
+
+        if pair is None:
+            continue
+
+        a, b = pair
+        if is_06:
+            result["tmin06"] = min(a, b)
+        elif is_18:
+            result["tmax18"] = max(a, b)
+        elif is_sum:
+            result["tmin24"] = min(a, b)
+            result["tmax24"] = max(a, b)
+
+    return result
 
 
 # ---------------------------------------------------------------- data files
@@ -350,12 +386,10 @@ def short_date(d: dt.date, lang: str) -> str:
 
 def capture_forecasts(today: dt.date, now: dt.datetime, days: list[dict], offline: Path | None) -> bool:
     if all(any(e["iss"] == today.isoformat() and e["lead"] == n for e in days) for n in LEADS):
-        # Keep the first capture of the day: a backup run must not replace the
-        # archived pages and map or add the same rows to forecasts.csv again.
         print(f"forecast issued {today} already captured; nothing to do")
         return True
     tables = {}
-    waits = [60, 60, 60, 1800, 1800, 1800, 1800]  # seconds between the 8 attempts
+    waits = [60, 60, 60, 1800, 1800, 1800, 1800]
     for name, url in URLS.items():
         for attempt in range(1, len(waits) + 2):
             html = fetch_html(name, url, offline)
@@ -382,21 +416,20 @@ def capture_forecasts(today: dt.date, now: dt.datetime, days: list[dict], offlin
         for n in LEADS:
             png = fetch_map(n)
             if png:
-                d = ARCHIVE / "maps"
-                d.mkdir(parents=True, exist_ok=True)
-                (d / f"{today.isoformat()}_PrognozaBG_{n}.png").write_bytes(png)
+                maps = ARCHIVE / "maps"
+                maps.mkdir(parents=True, exist_ok=True)
+                (maps / f"{today.isoformat()}_PrognozaBG_{n}.png").write_bytes(png)
 
-    hhmm = f"{now:%H:%M}"
     csv_rows = []
+    hhmm = now.strftime("%H:%M")
     for lead in LEADS:
         valid = (today + dt.timedelta(days=lead)).isoformat()
         f = {}
-        for sid, st in STATIONS.items():
-            table, row = st["src"]
-            v = tables[table].get(valid, {}).get(row)
+        for sid, info in STATIONS.items():
+            table, name = info["src"]
+            v = tables.get(table, {}).get(valid, {}).get(name)
             if v:
                 f[sid] = list(v)
-        # every published value goes to the CSV, including towns we cannot verify
         for table, by_date in tables.items():
             for row, (lo, hi) in by_date.get(valid, {}).items():
                 csv_rows.append([today.isoformat(), valid, lead, table, row, lo, hi, now.isoformat(timespec="minutes")])
@@ -406,11 +439,11 @@ def capture_forecasts(today: dt.date, now: dt.datetime, days: list[dict], offlin
             "d": valid, "iss": today.isoformat(), "lead": lead, "src": "live",
             "cap": f"{hhmm} на {short_date(today, 'bg')} (автоматично)",
             "capEn": f"{hhmm} on {short_date(today, 'en')} (automatic)",
-            "f": f, "o": {},
+            "f": f, "o": {}, "o06_18": {},
         }
         old = next((e for e in days if e["d"] == valid and e["iss"] == entry["iss"] and e["lead"] == lead), None)
         if old:
-            continue  # already captured today; keep the first capture
+            continue
         days.append(entry)
         print(f"added forecast for {valid} (lead {lead}): {len(f)} stations")
     if csv_rows:
@@ -418,38 +451,161 @@ def capture_forecasts(today: dt.date, now: dt.datetime, days: list[dict], offlin
     return True
 
 
-def fill_observations(today: dt.date, days: list[dict], offline: Path | None) -> None:
-    pending = [e for e in days if dt.date.fromisoformat(e["d"]) < today and not e.get("o")]
-    months = sorted({e["d"][:7] for e in pending})
-    pages = {}
+def _term_filled(o06_18: dict) -> int:
+    return sum(1 for v in o06_18.values() if v and None not in v)
+
+
+def _needs_terms(e: dict, min_filled: int | None = None) -> bool:
+    o06 = e.get("o06_18") or {}
+    if not o06:
+        return True
+    threshold = min_filled if min_filled is not None else max(1, int(0.8 * len(STATIONS)))
+    return _term_filled(o06) < threshold
+
+
+def fill_observations(
+    today: dt.date,
+    days: list[dict],
+    offline: Path | None,
+    backfill_from: dt.date | None = None,
+) -> None:
+    """Fill classic 24 h extremes and/or term (06/18) values.
+
+    - Always tries to fill missing 24 h extremes for past days.
+    - Always tries to fill missing term values for the last RECENT_DAYS_CATCHUP days.
+    - If backfill_from is given, also processes every day from that date onwards
+      that is still missing term values (one-shot historical catch-up).
+    """
+    # --- 24 h extremes still missing ---
+    pending_24 = [
+        e for e in days
+        if dt.date.fromisoformat(e["d"]) < today and not e.get("o")
+    ]
+
+    # --- Term values ---
+    recent_cutoff = today - dt.timedelta(days=RECENT_DAYS_CATCHUP)
+    pending_term = []
+    for e in days:
+        d = dt.date.fromisoformat(e["d"])
+        if d >= today:
+            continue
+        if backfill_from and d >= backfill_from and _needs_terms(e):
+            pending_term.append(e)
+        elif d >= recent_cutoff and _needs_terms(e):
+            pending_term.append(e)
+
+    # Deduplicate while preserving order
+    seen_ids = set()
+    pending_term_unique = []
+    for e in pending_term:
+        key = (e["d"], e.get("lead"))
+        if key not in seen_ids:
+            seen_ids.add(key)
+            pending_term_unique.append(e)
+    pending_term = pending_term_unique
+
+    if not pending_24 and not pending_term:
+        print("No pending observations or term values to fill.")
+        return
+
+    if backfill_from:
+        print(f"One-shot term backfill enabled from {backfill_from}")
+
+    # Load monthly extremes pages for all needed months
+    months = sorted({e["d"][:7] for e in pending_24} | {e["d"][:7] for e in pending_term})
+    pages: dict[str, dict] = {}
     for ym in months:
         y, m = map(int, ym.split("-"))
         html = fetch_html("stringmeteo", STRINGMETEO_URL.format(m=m, y=y), offline)
         pages[ym] = parse_stringmeteo(html)
-    obs_rows = []
-    for e in pending:
+
+    # ----- 24 h extremes -----
+    for e in pending_24:
         d = dt.date.fromisoformat(e["d"])
         page = pages[e["d"][:7]]
-        o = {}
-        for sid in e["f"]:
+        o: dict[str, list[float | None]] = {}
+        for sid in e.get("f", STATIONS):
             v = page.get(STATIONS[sid]["obs"], {}).get(d.day)
             o[sid] = v if v else [None, None]
+
         complete = sum(1 for v in o.values() if None not in v)
-        # Wait until most stations have both values: the maximum arrives late.
         if complete < max(1, int(0.8 * len(o))):
-            print(f"{e['d']}: observations not complete yet ({complete}/{len(o)})")
+            print(f"{e['d']}: 24 h observations not complete yet ({complete}/{len(o)})")
             continue
+
         e["o"] = o
-        obs_rows += [[e["d"], sid, v[0], v[1]] for sid, v in o.items()]
-        print(f"filled observations for {e['d']} (lead {e['lead']})")
+        print(f"filled 24 h observations for {e['d']} (lead {e['lead']})")
+
+    # ----- Term values (06 / 18 UTC) -----
+    obs_rows = []
+    for e in pending_term:
+        d = dt.date.fromisoformat(e["d"])
+
+        # For safety, prefer days that already have (or just got) 24 h data,
+        # but still allow pure term back-fill when requested.
+        if not e.get("o") and not backfill_from:
+            page = pages.get(e["d"][:7], {})
+            ready = sum(
+                1 for sid in STATIONS
+                if page.get(STATIONS[sid]["obs"], {}).get(d.day)
+                and None not in page[STATIONS[sid]["obs"]][d.day]
+            )
+            if ready < max(1, int(0.8 * len(STATIONS))):
+                print(f"{e['d']}: skipping term fetch – monthly page not ready ({ready}/{len(STATIONS)})")
+                continue
+
+        o06_18: dict[str, list[float | None]] = dict(e.get("o06_18") or {})
+        changed = False
+
+        for sid, info in STATIONS.items():
+            if sid in o06_18 and o06_18[sid] and None not in o06_18[sid]:
+                continue
+
+            code = info["code"]
+            stday_name = f"stday_{code}"
+            url = STDAY_URL.format(y=d.year, m=d.month, d=d.day, code=code)
+            try:
+                if offline:
+                    html = decode((offline / f"{stday_name}.html").read_bytes(), None)
+                else:
+                    html = fetch_html(stday_name, url, None)
+                    raw_dir = ARCHIVE / "raw" / e["d"]
+                    raw_dir.mkdir(parents=True, exist_ok=True)
+                    (raw_dir / f"{stday_name}.html").write_text(html, encoding="utf-8")
+                    time.sleep(1.0)
+
+                parsed = parse_stday(html)
+                o06_18[sid] = [parsed["tmin06"], parsed["tmax18"]]
+                changed = True
+            except Exception as exc:  # noqa: BLE001
+                print(f"  {sid} ({code}) day page failed: {exc!r}")
+                o06_18[sid] = [None, None]
+
+        if changed:
+            e["o06_18"] = o06_18
+            filled = _term_filled(o06_18)
+            print(f"filled term (06/18) observations for {e['d']}: {filled}/{len(STATIONS)}")
+
+            for sid, vals in o06_18.items():
+                tmin06, tmax18 = vals if vals else (None, None)
+                tmin24 = tmax24 = None
+                if e.get("o") and sid in e["o"]:
+                    tmin24, tmax24 = e["o"][sid]
+                obs_rows.append([e["d"], sid, tmin24, tmax24, tmin06, tmax18])
+
     if obs_rows:
         seen = set()
-        p = DATA / "observations.csv"
+        p = DATA / "observations_terms.csv"
         if p.exists():
             with p.open(encoding="utf-8") as f:
-                seen = {(r[0], r[1]) for r in csv.reader(f)}
-        append_csv("observations.csv", ["date", "station", "tmin", "tmax"],
-                   [r for r in obs_rows if (r[0], r[1]) not in seen])
+                for r in csv.reader(f):
+                    if len(r) >= 2:
+                        seen.add((r[0], r[1]))
+        append_csv(
+            "observations_terms.csv",
+            ["date", "station", "tmin24", "tmax24", "tmin06", "tmax18"],
+            [r for r in obs_rows if (r[0], r[1]) not in seen],
+        )
 
 
 def main() -> int:
@@ -458,28 +614,34 @@ def main() -> int:
     ap.add_argument("--today", help="pretend today is this date (YYYY-MM-DD)")
     ap.add_argument("--only", choices=["forecasts", "observations"],
                     help="do just this part (default: forecasts, then missing observations)")
+    ap.add_argument("--backfill-terms-from", metavar="YYYY-MM-DD",
+                    help="one-shot: also fill missing term values (o06_18) from this date onwards")
     args = ap.parse_args()
 
     now = dt.datetime.now(TZ)
     today = dt.date.fromisoformat(args.today) if args.today else now.date()
     DATA.mkdir(exist_ok=True)
 
+    backfill_from = None
+    if args.backfill_terms_from:
+        backfill_from = dt.date.fromisoformat(args.backfill_terms_from)
+        print(f"Backfill of term values requested from {backfill_from}")
+
     days = load_days()
     error = None
     if args.only != "observations":
-        # A failure here must not stop the observations below from being collected.
         try:
             if not capture_forecasts(today, now, days, args.offline):
                 print("Forecasts not captured on this run; the later run today will try again.")
-        except Exception as exc:  # noqa: BLE001 - reported after the observations step
+        except Exception as exc:  # noqa: BLE001
             error = exc
             print(f"Forecast capture failed: {exc!r}")
         save_days(days)
     if args.only != "forecasts":
-        fill_observations(today, days, args.offline)
+        fill_observations(today, days, args.offline, backfill_from=backfill_from)
         save_days(days)
     if error:
-        raise error  # real errors (site down, layout changed) still fail the run
+        raise error
     return 0
 
 
