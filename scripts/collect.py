@@ -472,26 +472,38 @@ def fill_observations(
     """Fill classic 24 h extremes and/or term (06/18) values.
 
     - Always tries to fill missing 24 h extremes for past days.
-    - Always tries to fill missing term values for the last RECENT_DAYS_CATCHUP days.
+    - Always tries to fill missing term values for the last RECENT_DAYS_CATCHUP days
+      and also for *today* once the relevant observation time (06 or 18 UTC) has passed.
     - If backfill_from is given, also processes every day from that date onwards
       that is still missing term values (one-shot historical catch-up).
     """
-    # --- 24 h extremes still missing ---
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    utc_hour = now_utc.hour
+
+    # --- 24 h extremes still missing (only past days) ---
     pending_24 = [
         e for e in days
         if dt.date.fromisoformat(e["d"]) < today and not e.get("o")
     ]
 
     # --- Term values ---
+    # We can collect today's 06 UTC min after 06 UTC, and today's 18 UTC max after 18 UTC.
+    can_do_today_06 = utc_hour >= 6
+    can_do_today_18 = utc_hour >= 18
     recent_cutoff = today - dt.timedelta(days=RECENT_DAYS_CATCHUP)
+
     pending_term = []
     for e in days:
         d = dt.date.fromisoformat(e["d"])
-        if d >= today:
+        if d > today:
+            continue
+        if d == today and not (can_do_today_06 or can_do_today_18):
             continue
         if backfill_from and d >= backfill_from and _needs_terms(e):
             pending_term.append(e)
         elif d >= recent_cutoff and _needs_terms(e):
+            pending_term.append(e)
+        elif d == today and _needs_terms(e):
             pending_term.append(e)
 
     # Deduplicate while preserving order
@@ -543,7 +555,8 @@ def fill_observations(
 
         # For safety, prefer days that already have (or just got) 24 h data,
         # but still allow pure term back-fill when requested.
-        if not e.get("o") and not backfill_from:
+        # Never block *today* on the monthly page – the 24 h extremes arrive later.
+        if not e.get("o") and not backfill_from and d < today:
             page = pages.get(e["d"][:7], {})
             ready = sum(
                 1 for sid in STATIONS
