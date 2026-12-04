@@ -53,16 +53,16 @@ jobs:
           now=$(TZ=Europe/Sofia date +%H%M)
           mode=skip
 
-          # Observations mode: early morning + 07/08 UTC + 19/20 UTC windows
-          if [ "$((10#$now))" -ge 200 ] && [ "$((10#$now))" -lt 1330 ]; then
+          # Observations mode for early morning + term windows
+          if [ "$((10#$now))" -ge 200 ] && [ "$((10#$now))" -lt 1300 ]; then
             mode=observations
           fi
-          # Also treat the evening term window as observations
+          # Evening term window (19:00+)
           if [ "$((10#$now))" -ge 1900 ]; then
             mode=observations
           fi
-          # Full run (forecasts + observations) from 13:30 Sofia onwards
-          if [ "$((10#$now))" -ge 1330 ] && [ "$((10#$now))" -lt 1900 ]; then
+          # Full run (forecasts + observations) from 13:00 Sofia onwards
+          if [ "$((10#$now))" -ge 1300 ] && [ "$((10#$now))" -lt 1900 ]; then
             mode=all
           fi
 
