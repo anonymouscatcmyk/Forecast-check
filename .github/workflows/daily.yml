@@ -18,12 +18,11 @@ on:
     - cron: "30 18 * * *"   # 18:30 UTC primary
     - cron: "30 19 * * *"   # 19:30 UTC backup
 
-    # === Forecasts (around 12:30–13:30 Sofia) ===
-    # Winter (UTC+2): 12:30 Sofia = 10:30 UTC, 13:30 Sofia = 11:30 UTC
-    # Summer (UTC+3): 12:30 Sofia = 09:30 UTC, 13:30 Sofia = 10:30 UTC
-    - cron: "30 9 * * *"    # 09:30 UTC
-    - cron: "30 10 * * *"   # 10:30 UTC
-    - cron: "30 11 * * *"   # 11:30 UTC
+    # === Forecasts (13:00 Sofia, backup 14:00 Sofia) ===
+    # Winter (UTC+2): 13:00 Sofia = 11:00 UTC, 14:00 Sofia = 12:00 UTC
+    # Summer (UTC+3): change to 10:00 and 11:00 UTC
+    - cron: "0 11 * * *"    # 11:00 UTC = 13:00 Sofia
+    - cron: "0 12 * * *"    # 12:00 UTC = 14:00 Sofia (backup)
 
   workflow_dispatch:
     inputs:
