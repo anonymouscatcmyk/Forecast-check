@@ -26,13 +26,13 @@ hour later that only adds what is still missing.
 | Sofia time (winter) | UTC | What |
 |---|---|---|
 | 08:30 / 09:30 | 06:30 / 07:30 | Night minimum (06 UTC report) |
-| 13:00 / 14:00 | 11:00 / 12:00 | Next-day forecast |
+| 11:30 / 12:30 / 13:30 | 09:30 / 10:30 / 11:30 | Next-day forecast (runs before 12:30 Sofia collect observations only) |
 | 17:30 / 18:30 | 15:30 / 16:30 | Provisional maximum (15 UTC report) |
 | 20:30 / 21:30 | 18:30 / 19:30 | Maximum (18 UTC report) |
 | 23:30 / 00:30 | 21:30 / 22:30 | Whole-day extremes, after the last report of the day (21 UTC) |
 
-The schedule is in UTC. When Bulgaria switches to summer time (UTC+3), move the
-forecast runs to 10:00 and 11:00 UTC so they stay at 13:00 and 14:00 Sofia time.
+The schedule is in UTC. In summer (UTC+3) the forecast runs fall at 12:30, 13:30
+and 14:30 Sofia time, so the 12:30 Sofia run is the 09:30 UTC one.
 
 Every observation run also fills values still missing for the last few days.
 Running a step twice changes nothing.
