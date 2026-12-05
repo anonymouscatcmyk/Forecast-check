@@ -2,7 +2,7 @@
 
 GitHub Actions schedule (UTC) – see .github/workflows/daily.yml:
 
-* 23:00 / 00:00  – 24 h extremes (monthly page)
+* 21:30 / 22:30  – 24 h extremes (monthly page), after the last synoptic report of the day (21 UTC)
 * 06:30 / 07:30  – night minimum (06 UTC term)
 * 09:30 / 10:30 / 11:30 – forecasts (around 12:30–13:30 Sofia)
 * 15:30          – preliminary maximum (15 UTC)
@@ -208,9 +208,15 @@ def fetch_map(n: int) -> bytes | None:
 DATE_RE = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})")
 PAIR_RE = re.compile(r"^\s*(-?\d+)\s*/\s*(-?\d+)\s*$")
 TEMP_PAIR_RE = re.compile(
-    r"(-?\d+(?:[.,]\d+)?)\s*[º°]?C?\s+(-?\d+(?:[.,]\d+)?)\s*[º°]?C?",
+    r"(-?\d+(?:[.,]\d+)?)\s*[º°]\s*C?\s+(-?\d+(?:[.,]\d+)?)\s*[º°]\s*C?",
     re.IGNORECASE,
 )
+# Plausibility limits for a thermometer reading at a Bulgarian station (°C).
+T_MIN_OK, T_MAX_OK = -60.0, 60.0
+
+
+def plausible(v: float | None) -> bool:
+    return v is not None and T_MIN_OK <= v <= T_MAX_OK
 
 
 def cell_texts(tr) -> list[str]:
@@ -308,18 +314,26 @@ def parse_stday(html: str) -> dict[str, float | None]:
         m = TEMP_PAIR_RE.search(text)
         if not m:
             return None, None
-        return num(m.group(1)), num(m.group(2))
+        a, b = num(m.group(1)), num(m.group(2))
+        if not (plausible(a) and plausible(b)):
+            return None, None  # e.g. a list of years caught as "2026 2025"
+        return a, b
 
     for tr in soup.find_all("tr"):
         cells = [c.get_text(" ", strip=True) for c in tr.find_all(["td", "th"])]
         if len(cells) < 4:
             continue
-        joined = " ".join(cells)
+        # The page is laid out in nested tables: an outer row holds the text of
+        # the whole page (menus, year lists, every report). Use only real data
+        # rows, and look for the date/time in their own first cells.
+        if any(len(c) > 200 for c in cells):
+            continue
+        head = " ".join(cells[:3])
 
-        is_06 = bool(re.search(r"\d{2}\.\d{2}\.\s*0?6\s*00", joined))
-        is_15 = bool(re.search(r"\d{2}\.\d{2}\.\s*15\s*00", joined))
-        is_18 = bool(re.search(r"\d{2}\.\d{2}\.\s*18\s*00", joined))
-        is_sum = "Ср./суми" in joined
+        is_06 = bool(re.search(r"\d{2}\.\d{2}\.\s*0?6\s*00", head))
+        is_15 = bool(re.search(r"\d{2}\.\d{2}\.\s*15\s*00", head))
+        is_18 = bool(re.search(r"\d{2}\.\d{2}\.\s*18\s*00", head))
+        is_sum = "Ср./суми" in head
 
         if not (is_06 or is_15 or is_18 or is_sum):
             continue
@@ -386,14 +400,15 @@ def short_date(d: dt.date, lang: str) -> str:
 
 def _normalize_term(v) -> dict:
     """Accept old list format [tmin06, tmax18] or new dict; always return dict."""
+    ok = lambda x: x if plausible(x) else None  # implausible readings become missing
     if isinstance(v, dict):
         return {
-            "tmin06": v.get("tmin06"),
-            "tmax15": v.get("tmax15"),
-            "tmax18": v.get("tmax18"),
+            "tmin06": ok(v.get("tmin06")),
+            "tmax15": ok(v.get("tmax15")),
+            "tmax18": ok(v.get("tmax18")),
         }
     if isinstance(v, (list, tuple)) and len(v) >= 2:
-        return {"tmin06": v[0], "tmax15": None, "tmax18": v[1]}
+        return {"tmin06": ok(v[0]), "tmax15": None, "tmax18": ok(v[1])}
     return {"tmin06": None, "tmax15": None, "tmax18": None}
 
 
@@ -405,6 +420,15 @@ def _term_filled(o06_18: dict) -> int:
         if t["tmin06"] is not None and t["tmax18"] is not None:
             count += 1
     return count
+
+
+def _has_implausible(e: dict) -> bool:
+    """True if a stored term reading is not a plausible temperature (e.g. 2025)."""
+    for v in (e.get("o06_18") or {}).values():
+        vals = v.values() if isinstance(v, dict) else (v if isinstance(v, (list, tuple)) else [])
+        if any(x is not None and not plausible(x) for x in vals):
+            return True
+    return False
 
 
 def _needs_terms(e: dict, min_filled: int | None = None) -> bool:
@@ -499,17 +523,19 @@ def fill_observations(
     now_utc = dt.datetime.now(dt.timezone.utc)
     utc_hour = now_utc.hour
     utc_minute = now_utc.minute
-    # Treat half-past as already past the hour for practical purposes
-    effective_hour = utc_hour if utc_minute < 30 else utc_hour  # still use hour
 
     can_do_today_06 = utc_hour > 6 or (utc_hour == 6 and utc_minute >= 30)
     can_do_today_15 = utc_hour > 15 or (utc_hour == 15 and utc_minute >= 30)
     can_do_today_18 = utc_hour > 18 or (utc_hour == 18 and utc_minute >= 30)
 
-    # --- 24 h extremes still missing (only past days) ---
+    # --- 24 h extremes still missing ---
+    # Past days, and the current day once its last synoptic report (21 UTC) is in:
+    # from 21:30 UTC on, the day of the UTC date counts as complete.
+    day_done_utc = now_utc.date() if (utc_hour > 21 or (utc_hour == 21 and utc_minute >= 30)) else None
     pending_24 = [
         e for e in days
-        if dt.date.fromisoformat(e["d"]) < today and not e.get("o")
+        if (dt.date.fromisoformat(e["d"]) < today or dt.date.fromisoformat(e["d"]) == day_done_utc)
+        and not e.get("o")
     ]
 
     # --- Term values ---
@@ -527,6 +553,8 @@ def fill_observations(
             pending_term.append(e)
         elif d == today and _needs_terms(e):
             pending_term.append(e)
+        elif _has_implausible(e):
+            pending_term.append(e)  # re-fetch readings that were not temperatures
 
     # Deduplicate
     seen_ids = set()
@@ -571,7 +599,6 @@ def fill_observations(
         print(f"filled 24 h observations for {e['d']} (lead {e['lead']})")
 
     # ----- Term values (06 / 15 / 18 UTC) -----
-    obs_rows = []
     for e in pending_term:
         d = dt.date.fromisoformat(e["d"])
 
@@ -635,30 +662,53 @@ def fill_observations(
             filled = _term_filled(o06_18)
             print(f"filled term (06/15/18) observations for {e['d']}: {filled}/{len(STATIONS)}")
 
-            for sid, vals in o06_18.items():
-                t = _normalize_term(vals)
-                tmin24 = tmax24 = None
-                if e.get("o") and sid in e["o"]:
-                    tmin24, tmax24 = e["o"][sid]
-                obs_rows.append([
-                    e["d"], sid,
-                    tmin24, tmax24,
-                    t["tmin06"], t["tmax15"], t["tmax18"],
-                ])
 
-    if obs_rows:
-        seen = set()
-        p = DATA / "observations_terms.csv"
-        if p.exists():
-            with p.open(encoding="utf-8") as f:
-                for r in csv.reader(f):
-                    if len(r) >= 2:
-                        seen.add((r[0], r[1]))
-        append_csv(
-            "observations_terms.csv",
-            ["date", "station", "tmin24", "tmax24", "tmin06", "tmax15", "tmax18"],
-            [r for r in obs_rows if (r[0], r[1]) not in seen],
-        )
+    write_terms_csv(days)
+
+
+TERMS_HEADER = ["date", "station", "tmin24", "tmax24", "tmin06", "tmax15", "tmax18"]
+
+
+def write_terms_csv(days: list[dict]) -> None:
+    """Rewrite data/observations_terms.csv so it always matches days.json.
+
+    One row per station and day with every value known so far; a row is
+    updated when later values arrive (maximum, 24 h extremes). Rows of an
+    older file with 6 columns (no tmax15) are read and kept, and the file
+    is written with the 7-column header.
+    """
+    p = DATA / "observations_terms.csv"
+    rows: dict[tuple[str, str], list] = {}
+    if p.exists():
+        with p.open(encoding="utf-8", newline="") as f:
+            for r in csv.reader(f):
+                if len(r) < 2 or r[0] == "date":
+                    continue
+                if len(r) == 6:  # old layout: date, station, tmin24, tmax24, tmin06, tmax18
+                    r = r[:5] + [""] + r[5:]
+                r = (r + [""] * 7)[:7]
+                for i in range(2, 7):  # drop readings that are not temperatures (e.g. 2025)
+                    v = num(r[i]) if r[i] else None
+                    if v is not None and not plausible(v):
+                        r[i] = ""
+                rows[(r[0], r[1])] = r
+    for e in days:
+        terms = e.get("o06_18") or {}
+        o24 = e.get("o") or {}
+        for sid in set(terms) | set(o24):
+            t = _normalize_term(terms.get(sid))
+            tmin24, tmax24 = (o24.get(sid) or [None, None])[:2]
+            new = [e["d"], sid, tmin24, tmax24, t["tmin06"], t["tmax15"], t["tmax18"]]
+            if all(v is None for v in new[2:]):
+                continue
+            old = rows.get((e["d"], sid), [e["d"], sid] + [""] * 5)
+            rows[(e["d"], sid)] = [new[i] if new[i] is not None else old[i] for i in range(7)]
+    order = {sid: i for i, sid in enumerate(STATIONS)}
+    with p.open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(TERMS_HEADER)
+        for key in sorted(rows, key=lambda k: (k[0], order.get(k[1], 99), k[1])):
+            w.writerow(["" if v is None else v for v in rows[key]])
 
 
 def main() -> int:
