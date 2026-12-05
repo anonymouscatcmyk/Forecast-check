@@ -1,24 +1,21 @@
 """Daily collector of NIMH next-day temperature forecasts and observations.
 
-GitHub Actions runs it several times a day (see .github/workflows/daily.yml):
+GitHub Actions schedule (UTC) – see .github/workflows/daily.yml:
 
-* ~00:00–01:00 UTC  – early attempt at 24 h extremes (monthly page)
-* ~07:00–08:00 UTC  – night minimum (06 UTC term values)
-* ~13:00–14:00 Sofia – forecasts for tomorrow + any missing observations
-* ~19:00–20:00 UTC  – day maximum (18 UTC term values)
+* 23:00 / 00:00  – 24 h extremes (monthly page)
+* 06:30 / 07:30  – night minimum (06 UTC term)
+* 09:30 / 10:30 / 11:30 – forecasts (around 12:30–13:30 Sofia)
+* 15:30          – preliminary maximum (15 UTC)
+* 18:30 / 19:30  – confirmed maximum (18 UTC term)
 
-Every observations run also tries to fill missing term values (o06_18)
-for the last few days. A one-shot full backfill is available with
+Term values are stored per station as:
+  o06_18[station] = {"tmin06": …, "tmax15": …, "tmax18": …}
+
+Every observations run also tries to fill missing term values for the last
+few days. A one-shot full backfill is available with
 --backfill-terms-from YYYY-MM-DD.
 
-Everything is idempotent: running it twice on the same day changes nothing.
-
-Usage:
-    python scripts/collect.py
-    python scripts/collect.py --only observations
-    python scripts/collect.py --only forecasts
-    python scripts/collect.py --backfill-terms-from 2026-11-06
-    python scripts/collect.py --offline tests/fixtures --today 2026-11-08
+Everything is idempotent.
 """
 from __future__ import annotations
 
@@ -93,8 +90,6 @@ STATIONS = {
 }
 
 MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-
-# How many recent days to automatically try to fill missing term values on every run
 RECENT_DAYS_CATCHUP = 3
 
 
@@ -298,13 +293,15 @@ def parse_stday(html: str) -> dict[str, float | None]:
 
     Returns:
       tmin06  – minimum thermometer at 06 UTC (night min)
-      tmax18  – maximum thermometer at 18 UTC (day max)
+      tmax15  – preliminary maximum at 15 UTC
+      tmax18  – confirmed maximum at 18 UTC (day max)
       tmin24  – 24-hour minimum (summary row)
       tmax24  – 24-hour maximum (summary row)
     """
     soup = BeautifulSoup(html, "html.parser")
     result: dict[str, float | None] = {
-        "tmin06": None, "tmax18": None, "tmin24": None, "tmax24": None
+        "tmin06": None, "tmax15": None, "tmax18": None,
+        "tmin24": None, "tmax24": None,
     }
 
     def extract_pair(text: str) -> tuple[float | None, float | None]:
@@ -320,10 +317,11 @@ def parse_stday(html: str) -> dict[str, float | None]:
         joined = " ".join(cells)
 
         is_06 = bool(re.search(r"\d{2}\.\d{2}\.\s*0?6\s*00", joined))
+        is_15 = bool(re.search(r"\d{2}\.\d{2}\.\s*15\s*00", joined))
         is_18 = bool(re.search(r"\d{2}\.\d{2}\.\s*18\s*00", joined))
         is_sum = "Ср./суми" in joined
 
-        if not (is_06 or is_18 or is_sum):
+        if not (is_06 or is_15 or is_18 or is_sum):
             continue
 
         # Prefer the cell that is most likely "Макс. Мин." (usually index 3)
@@ -346,6 +344,8 @@ def parse_stday(html: str) -> dict[str, float | None]:
         a, b = pair
         if is_06:
             result["tmin06"] = min(a, b)
+        elif is_15:
+            result["tmax15"] = max(a, b)
         elif is_18:
             result["tmax18"] = max(a, b)
         elif is_sum:
@@ -380,6 +380,39 @@ def append_csv(name: str, header: list[str], rows: list[list]) -> None:
 
 def short_date(d: dt.date, lang: str) -> str:
     return f"{d:%d.%m}" if lang == "bg" else f"{d.day} {MONTHS_EN[d.month - 1]}"
+
+
+# ---------------------------------------------------------------- helpers for term values
+
+def _normalize_term(v) -> dict:
+    """Accept old list format [tmin06, tmax18] or new dict; always return dict."""
+    if isinstance(v, dict):
+        return {
+            "tmin06": v.get("tmin06"),
+            "tmax15": v.get("tmax15"),
+            "tmax18": v.get("tmax18"),
+        }
+    if isinstance(v, (list, tuple)) and len(v) >= 2:
+        return {"tmin06": v[0], "tmax15": None, "tmax18": v[1]}
+    return {"tmin06": None, "tmax15": None, "tmax18": None}
+
+
+def _term_filled(o06_18: dict) -> int:
+    """Count stations that have at least tmin06 and tmax18."""
+    count = 0
+    for v in o06_18.values():
+        t = _normalize_term(v)
+        if t["tmin06"] is not None and t["tmax18"] is not None:
+            count += 1
+    return count
+
+
+def _needs_terms(e: dict, min_filled: int | None = None) -> bool:
+    o06 = e.get("o06_18") or {}
+    if not o06:
+        return True
+    threshold = min_filled if min_filled is not None else max(1, int(0.8 * len(STATIONS)))
+    return _term_filled(o06) < threshold
 
 
 # ---------------------------------------------------------------- steps
@@ -451,34 +484,27 @@ def capture_forecasts(today: dt.date, now: dt.datetime, days: list[dict], offlin
     return True
 
 
-def _term_filled(o06_18: dict) -> int:
-    return sum(1 for v in o06_18.values() if v and None not in v)
-
-
-def _needs_terms(e: dict, min_filled: int | None = None) -> bool:
-    o06 = e.get("o06_18") or {}
-    if not o06:
-        return True
-    threshold = min_filled if min_filled is not None else max(1, int(0.8 * len(STATIONS)))
-    return _term_filled(o06) < threshold
-
-
 def fill_observations(
     today: dt.date,
     days: list[dict],
     offline: Path | None,
     backfill_from: dt.date | None = None,
 ) -> None:
-    """Fill classic 24 h extremes and/or term (06/18) values.
+    """Fill classic 24 h extremes and/or term (06/15/18) values.
 
-    - Always tries to fill missing 24 h extremes for past days.
-    - Always tries to fill missing term values for the last RECENT_DAYS_CATCHUP days
-      and also for *today* once the relevant observation time (06 or 18 UTC) has passed.
-    - If backfill_from is given, also processes every day from that date onwards
-      that is still missing term values (one-shot historical catch-up).
+    - 24 h extremes: only past days.
+    - Term values: last RECENT_DAYS_CATCHUP days + today (once the relevant
+      UTC observation time has passed) + optional one-shot backfill.
     """
     now_utc = dt.datetime.now(dt.timezone.utc)
     utc_hour = now_utc.hour
+    utc_minute = now_utc.minute
+    # Treat half-past as already past the hour for practical purposes
+    effective_hour = utc_hour if utc_minute < 30 else utc_hour  # still use hour
+
+    can_do_today_06 = utc_hour > 6 or (utc_hour == 6 and utc_minute >= 30)
+    can_do_today_15 = utc_hour > 15 or (utc_hour == 15 and utc_minute >= 30)
+    can_do_today_18 = utc_hour > 18 or (utc_hour == 18 and utc_minute >= 30)
 
     # --- 24 h extremes still missing (only past days) ---
     pending_24 = [
@@ -487,17 +513,13 @@ def fill_observations(
     ]
 
     # --- Term values ---
-    # We can collect today's 06 UTC min after 06 UTC, and today's 18 UTC max after 18 UTC.
-    can_do_today_06 = utc_hour >= 6
-    can_do_today_18 = utc_hour >= 18
     recent_cutoff = today - dt.timedelta(days=RECENT_DAYS_CATCHUP)
-
     pending_term = []
     for e in days:
         d = dt.date.fromisoformat(e["d"])
         if d > today:
             continue
-        if d == today and not (can_do_today_06 or can_do_today_18):
+        if d == today and not (can_do_today_06 or can_do_today_15 or can_do_today_18):
             continue
         if backfill_from and d >= backfill_from and _needs_terms(e):
             pending_term.append(e)
@@ -506,7 +528,7 @@ def fill_observations(
         elif d == today and _needs_terms(e):
             pending_term.append(e)
 
-    # Deduplicate while preserving order
+    # Deduplicate
     seen_ids = set()
     pending_term_unique = []
     for e in pending_term:
@@ -523,7 +545,7 @@ def fill_observations(
     if backfill_from:
         print(f"One-shot term backfill enabled from {backfill_from}")
 
-    # Load monthly extremes pages for all needed months
+    # Load monthly extremes pages
     months = sorted({e["d"][:7] for e in pending_24} | {e["d"][:7] for e in pending_term})
     pages: dict[str, dict] = {}
     for ym in months:
@@ -548,14 +570,11 @@ def fill_observations(
         e["o"] = o
         print(f"filled 24 h observations for {e['d']} (lead {e['lead']})")
 
-    # ----- Term values (06 / 18 UTC) -----
+    # ----- Term values (06 / 15 / 18 UTC) -----
     obs_rows = []
     for e in pending_term:
         d = dt.date.fromisoformat(e["d"])
 
-        # For safety, prefer days that already have (or just got) 24 h data,
-        # but still allow pure term back-fill when requested.
-        # Never block *today* on the monthly page – the 24 h extremes arrive later.
         if not e.get("o") and not backfill_from and d < today:
             page = pages.get(e["d"][:7], {})
             ready = sum(
@@ -567,11 +586,21 @@ def fill_observations(
                 print(f"{e['d']}: skipping term fetch – monthly page not ready ({ready}/{len(STATIONS)})")
                 continue
 
-        o06_18: dict[str, list[float | None]] = dict(e.get("o06_18") or {})
+        o06_18: dict[str, dict] = {}
+        # Normalise any existing data
+        for sid, v in (e.get("o06_18") or {}).items():
+            o06_18[sid] = _normalize_term(v)
+
         changed = False
 
         for sid, info in STATIONS.items():
-            if sid in o06_18 and o06_18[sid] and None not in o06_18[sid]:
+            current = o06_18.get(sid) or {"tmin06": None, "tmax15": None, "tmax18": None}
+
+            # Skip station only if we already have everything that is currently available
+            need_06 = current["tmin06"] is None and (d < today or can_do_today_06)
+            need_15 = current["tmax15"] is None and (d < today or can_do_today_15)
+            need_18 = current["tmax18"] is None and (d < today or can_do_today_18)
+            if not (need_06 or need_15 or need_18):
                 continue
 
             code = info["code"]
@@ -588,23 +617,34 @@ def fill_observations(
                     time.sleep(1.0)
 
                 parsed = parse_stday(html)
-                o06_18[sid] = [parsed["tmin06"], parsed["tmax18"]]
+                if parsed["tmin06"] is not None:
+                    current["tmin06"] = parsed["tmin06"]
+                if parsed["tmax15"] is not None:
+                    current["tmax15"] = parsed["tmax15"]
+                if parsed["tmax18"] is not None:
+                    current["tmax18"] = parsed["tmax18"]
+                o06_18[sid] = current
                 changed = True
             except Exception as exc:  # noqa: BLE001
                 print(f"  {sid} ({code}) day page failed: {exc!r}")
-                o06_18[sid] = [None, None]
+                if sid not in o06_18:
+                    o06_18[sid] = current
 
         if changed:
             e["o06_18"] = o06_18
             filled = _term_filled(o06_18)
-            print(f"filled term (06/18) observations for {e['d']}: {filled}/{len(STATIONS)}")
+            print(f"filled term (06/15/18) observations for {e['d']}: {filled}/{len(STATIONS)}")
 
             for sid, vals in o06_18.items():
-                tmin06, tmax18 = vals if vals else (None, None)
+                t = _normalize_term(vals)
                 tmin24 = tmax24 = None
                 if e.get("o") and sid in e["o"]:
                     tmin24, tmax24 = e["o"][sid]
-                obs_rows.append([e["d"], sid, tmin24, tmax24, tmin06, tmax18])
+                obs_rows.append([
+                    e["d"], sid,
+                    tmin24, tmax24,
+                    t["tmin06"], t["tmax15"], t["tmax18"],
+                ])
 
     if obs_rows:
         seen = set()
@@ -616,7 +656,7 @@ def fill_observations(
                         seen.add((r[0], r[1]))
         append_csv(
             "observations_terms.csv",
-            ["date", "station", "tmin24", "tmax24", "tmin06", "tmax18"],
+            ["date", "station", "tmin24", "tmax24", "tmin06", "tmax15", "tmax18"],
             [r for r in obs_rows if (r[0], r[1]) not in seen],
         )
 
@@ -628,7 +668,7 @@ def main() -> int:
     ap.add_argument("--only", choices=["forecasts", "observations"],
                     help="do just this part (default: forecasts, then missing observations)")
     ap.add_argument("--backfill-terms-from", metavar="YYYY-MM-DD",
-                    help="one-shot: also fill missing term values (o06_18) from this date onwards")
+                    help="one-shot: also fill missing term values from this date onwards")
     args = ap.parse_args()
 
     now = dt.datetime.now(TZ)
