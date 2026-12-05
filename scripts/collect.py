@@ -4,7 +4,7 @@ GitHub Actions schedule (UTC) – see .github/workflows/daily.yml:
 
 * 21:30 / 22:30  – 24 h extremes (monthly page), after the last synoptic report of the day (21 UTC)
 * 06:30 / 07:30  – night minimum (06 UTC term)
-* 09:30 / 10:30 / 11:30 – forecasts (around 12:30–13:30 Sofia)
+* 11:00 / 12:00 UTC – forecasts (13:00 / 14:00 Sofia; only captures from 12:00 Sofia count)
 * 15:30          – preliminary maximum (15 UTC)
 * 18:30 / 19:30  – confirmed maximum (18 UTC term)
 
@@ -441,8 +441,21 @@ def _needs_terms(e: dict, min_filled: int | None = None) -> bool:
 
 # ---------------------------------------------------------------- steps
 
+# Only forecasts captured from 12:00 Sofia time on count (NIMH updates the next-day forecast at 12:00).
+FORECAST_FROM = dt.time(12, 0)
+
+
+def _cap_ok(e: dict) -> bool:
+    """True if the entry was captured at or after FORECAST_FROM (Sofia time) on its issue day."""
+    m = re.match(r"\s*(\d{1,2}):(\d{2})", e.get("cap") or "")
+    return bool(m) and dt.time(int(m.group(1)), int(m.group(2))) >= FORECAST_FROM
+
+
 def capture_forecasts(today: dt.date, now: dt.datetime, days: list[dict], offline: Path | None) -> bool:
-    if all(any(e["iss"] == today.isoformat() and e["lead"] == n for e in days) for n in LEADS):
+    if not offline and now.time() < FORECAST_FROM:
+        print(f"Sofia time {now:%H:%M} is before {FORECAST_FROM:%H:%M}; forecasts are captured only after NIMH's 12:00 update")
+        return True
+    if all(any(e["iss"] == today.isoformat() and e["lead"] == n and _cap_ok(e) for e in days) for n in LEADS):
         print(f"forecast issued {today} already captured; nothing to do")
         return True
     tables = {}
@@ -500,12 +513,42 @@ def capture_forecasts(today: dt.date, now: dt.datetime, days: list[dict], offlin
         }
         old = next((e for e in days if e["d"] == valid and e["iss"] == entry["iss"] and e["lead"] == lead), None)
         if old:
-            continue
+            if _cap_ok(old):
+                continue
+            # captured before 12:00 Sofia: replace it with this capture
+            print(f"replacing forecast for {valid} captured before {FORECAST_FROM:%H:%M} ({old.get('capEn')})")
+            days.remove(old)
+            _drop_early_csv_rows(today)
         days.append(entry)
         print(f"added forecast for {valid} (lead {lead}): {len(f)} stations")
     if csv_rows:
         append_csv("forecasts.csv", ["issued", "valid", "lead", "table", "point", "tmin", "tmax", "captured"], csv_rows)
     return True
+
+
+def _drop_early_csv_rows(today: dt.date) -> None:
+    """Remove forecasts.csv rows issued today that were captured before FORECAST_FROM."""
+    p = DATA / "forecasts.csv"
+    if not p.exists():
+        return
+    with p.open(encoding="utf-8", newline="") as f:
+        rows = list(csv.reader(f))
+    if not rows:
+        return
+    head, body = rows[0], rows[1:]
+    def early(r):
+        if len(r) < 8 or r[0] != today.isoformat():
+            return False
+        try:
+            return dt.datetime.fromisoformat(r[7]).time() < FORECAST_FROM
+        except ValueError:
+            return False
+    keep = [r for r in body if not early(r)]
+    if len(keep) != len(body):
+        with p.open("w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f)
+            w.writerow(head)
+            w.writerows(keep)
 
 
 def fill_observations(
