@@ -8935,7 +8935,7 @@
   "o": {},
   "o06_18": {
    "vidin": {
-    "tmin06": null,
+    "tmin06": 0.5,
     "tmax15": null,
     "tmax18": null
    },
