@@ -9510,108 +9510,108 @@
   "o06_18": {
    "vidin": {
     "tmin06": -3.6,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 4.5,
+    "tmax18": 4.5
    },
    "pleven": {
     "tmin06": 1.1,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 10.7,
+    "tmax18": 10.7
    },
    "ruse": {
     "tmin06": 2.5,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 10.7,
+    "tmax18": 10.7
    },
    "silistra": {
     "tmin06": 1.7,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 10.1,
+    "tmax18": 10.1
    },
    "vtarnovo": {
     "tmin06": -2.3,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 8.9,
+    "tmax18": 8.9
    },
    "varna": {
     "tmin06": 0.7,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 12.2,
+    "tmax18": 12.2
    },
    "sofia": {
     "tmin06": -2.8,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 1.7,
+    "tmax18": 1.7
    },
    "burgas": {
     "tmin06": -0.7,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 10.2,
+    "tmax18": 10.2
    },
    "plovdiv": {
     "tmin06": -3.7,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 6.4,
+    "tmax18": 6.4
    },
    "sandanski": {
     "tmin06": null,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 2.4,
+    "tmax18": 2.4
    },
    "kardzhali": {
     "tmin06": -2.8,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 10.4,
+    "tmax18": 10.4
    },
    "vratsa": {
     "tmin06": 2.1,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 11.3,
+    "tmax18": 11.3
    },
    "sliven": {
     "tmin06": -2.2,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 8.2,
+    "tmax18": 8.2
    },
    "botev": {
     "tmin06": -9.9,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": -6.5,
+    "tmax18": -6.0
    },
    "murgash": {
     "tmin06": -5.0,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": -2.2,
+    "tmax18": -1.8
    },
    "cherni": {
     "tmin06": -9.5,
     "tmax15": null,
-    "tmax18": null
+    "tmax18": -6.0
    },
    "musala": {
     "tmin06": -13.2,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": -9.3,
+    "tmax18": -7.9
    },
    "rozhen": {
     "tmin06": -6.2,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 3.1,
+    "tmax18": 3.1
    },
    "shabla": {
     "tmin06": 0.8,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 10.1,
+    "tmax18": 10.1
    },
    "kaliakra": {
     "tmin06": 5.8,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 9.4,
+    "tmax18": 9.4
    },
    "ahtopol": {
     "tmin06": 1.7,
-    "tmax15": null,
-    "tmax18": null
+    "tmax15": 12.4,
+    "tmax18": 12.4
    }
   }
  },
