@@ -156,12 +156,13 @@ def solve_superjs(session: requests.Session, challenge_html: str, original_url: 
     return bool(data.get("ok") and data.get("allowed"))
 
 
-def fetch_html(name: str, url: str, offline: Path | None) -> str:
+def fetch_html(name: str, url: str, offline: Path | None, attempts: int | None = None) -> str:
     if offline:
         return decode((offline / f"{name}.html").read_bytes(), None)
 
     session = get_session()
-    attempts = 3 if "meteo.bg" in url else 1
+    if attempts is None:
+        attempts = 3 if "meteo.bg" in url else 1
     for attempt in range(1, attempts + 1):
         try:
             r = session.get(url, timeout=60, allow_redirects=True)
@@ -556,8 +557,11 @@ def fill_observations(
     days: list[dict],
     offline: Path | None,
     backfill_from: dt.date | None = None,
-) -> None:
+) -> Exception | None:
     """Fill classic 24 h extremes and/or term (06/15/18) values.
+
+    Returns the error if Stringmeteo could not be reached (the run then saves
+    whatever it did get and is marked as failed), otherwise None.
 
     - 24 h extremes: only past days.
     - Term values: last RECENT_DAYS_CATCHUP days + today (once the relevant
@@ -615,22 +619,32 @@ def fill_observations(
 
     if not pending_24 and not pending_term:
         print("No pending observations or term values to fill.")
-        return
+        return None
 
     if backfill_from:
         print(f"One-shot term backfill enabled from {backfill_from}")
 
     # Load monthly extremes pages
     months = sorted({e["d"][:7] for e in pending_24} | {e["d"][:7] for e in pending_term})
+    # A failed page no longer stops the run: the 24 h values wait for a later run,
+    # the report values (station day pages) are still tried, and the error is returned.
     pages: dict[str, dict] = {}
+    error: Exception | None = None
     for ym in months:
         y, m = map(int, ym.split("-"))
-        html = fetch_html("stringmeteo", STRINGMETEO_URL.format(m=m, y=y), offline)
-        pages[ym] = parse_stringmeteo(html)
+        try:
+            html = fetch_html("stringmeteo", STRINGMETEO_URL.format(m=m, y=y), offline, attempts=3)
+            pages[ym] = parse_stringmeteo(html)
+        except Exception as exc:  # noqa: BLE001
+            error = error or exc
+            print(f"Stringmeteo monthly page {ym} could not be loaded: {exc!r}")
+    site_down = False  # set when a station day page cannot even be reached
 
     # ----- 24 h extremes -----
     for e in pending_24:
         d = dt.date.fromisoformat(e["d"])
+        if e["d"][:7] not in pages:
+            continue
         page = pages[e["d"][:7]]
         o: dict[str, list[float | None]] = {}
         for sid in e.get("f", STATIONS):
@@ -647,9 +661,11 @@ def fill_observations(
 
     # ----- Term values (06 / 15 / 18 UTC) -----
     for e in pending_term:
+        if site_down:
+            break
         d = dt.date.fromisoformat(e["d"])
 
-        if not e.get("o") and not backfill_from and d < today:
+        if not e.get("o") and not backfill_from and d < today and e["d"][:7] in pages:
             page = pages.get(e["d"][:7], {})
             ready = sum(
                 1 for sid in STATIONS
@@ -703,6 +719,13 @@ def fill_observations(
                 print(f"  {sid} ({code}) day page failed: {exc!r}")
                 if sid not in o06_18:
                     o06_18[sid] = current
+                if isinstance(exc, (requests.ConnectionError, requests.Timeout)):
+                    # The site does not answer at all: stop here instead of waiting
+                    # a minute for each of the remaining stations.
+                    print("  Stringmeteo does not answer; the remaining day pages are left for a later run.")
+                    error = error or exc
+                    site_down = True
+                    break
 
         if changed:
             e["o06_18"] = o06_18
@@ -711,6 +734,7 @@ def fill_observations(
 
 
     write_terms_csv(days)
+    return error
 
 
 TERMS_HEADER = ["date", "station", "tmin24", "tmax24", "tmin06", "tmax15", "tmax18"]
@@ -788,10 +812,11 @@ def main() -> int:
             print(f"Forecast capture failed: {exc!r}")
         save_days(days)
     if args.only != "forecasts":
-        fill_observations(today, days, args.offline, backfill_from=backfill_from)
+        obs_error = fill_observations(today, days, args.offline, backfill_from=backfill_from)
         save_days(days)
+        error = error or obs_error
     if error:
-        raise error
+        raise error  # everything that was collected is already saved; the run is marked as failed
     return 0
 
 
