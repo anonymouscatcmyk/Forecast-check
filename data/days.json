@@ -9506,7 +9506,92 @@
     9
    ]
   },
-  "o": {},
+  "o": {
+   "vidin": [
+    -3.8,
+    5.2
+   ],
+   "pleven": [
+    1.1,
+    10.7
+   ],
+   "ruse": [
+    2.4,
+    10.7
+   ],
+   "silistra": [
+    1.7,
+    10.1
+   ],
+   "vtarnovo": [
+    -2.4,
+    8.9
+   ],
+   "varna": [
+    0.7,
+    12.2
+   ],
+   "sofia": [
+    -2.8,
+    1.7
+   ],
+   "burgas": [
+    -0.9,
+    10.2
+   ],
+   "plovdiv": [
+    -4.0,
+    6.4
+   ],
+   "sandanski": [
+    0.3,
+    2.4
+   ],
+   "kardzhali": [
+    -2.8,
+    10.4
+   ],
+   "vratsa": [
+    2.1,
+    11.3
+   ],
+   "sliven": [
+    -2.2,
+    8.2
+   ],
+   "botev": [
+    -9.9,
+    -6.0
+   ],
+   "murgash": [
+    -5.0,
+    -1.8
+   ],
+   "cherni": [
+    -9.5,
+    -6.0
+   ],
+   "musala": [
+    -13.2,
+    -7.9
+   ],
+   "rozhen": [
+    -6.2,
+    3.1
+   ],
+   "shabla": [
+    0.8,
+    10.1
+   ],
+   "kaliakra": [
+    5.8,
+    9.4
+   ],
+   "ahtopol": [
+    1.5,
+    12.4
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -3.6,
@@ -9709,6 +9794,112 @@
    ]
   },
   "o": {},
-  "o06_18": {}
+  "o06_18": {
+   "vidin": {
+    "tmin06": 2.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "pleven": {
+    "tmin06": 2.8,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "ruse": {
+    "tmin06": 3.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "silistra": {
+    "tmin06": 4.4,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "vtarnovo": {
+    "tmin06": 2.2,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "varna": {
+    "tmin06": 4.6,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "sofia": {
+    "tmin06": -1.6,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "burgas": {
+    "tmin06": 1.9,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "plovdiv": {
+    "tmin06": -0.5,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "sandanski": {
+    "tmin06": 0.5,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "kardzhali": {
+    "tmin06": 4.4,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "vratsa": {
+    "tmin06": 2.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "sliven": {
+    "tmin06": 2.7,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "botev": {
+    "tmin06": -10.0,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "murgash": {
+    "tmin06": -6.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "cherni": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "musala": {
+    "tmin06": -9.3,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "rozhen": {
+    "tmin06": -2.4,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "shabla": {
+    "tmin06": 4.8,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "kaliakra": {
+    "tmin06": 6.3,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "ahtopol": {
+    "tmin06": 5.3,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  }
 ]
