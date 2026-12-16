@@ -10946,107 +10946,107 @@
    "vidin": {
     "tmin06": -5.1,
     "tmax15": 11.4,
-    "tmax18": null
+    "tmax18": 11.4
    },
    "pleven": {
     "tmin06": -3.8,
     "tmax15": 7.4,
-    "tmax18": null
+    "tmax18": 7.4
    },
    "ruse": {
     "tmin06": -1.0,
     "tmax15": 7.4,
-    "tmax18": null
+    "tmax18": 7.4
    },
    "silistra": {
     "tmin06": -0.1,
     "tmax15": 4.6,
-    "tmax18": null
+    "tmax18": 4.6
    },
    "vtarnovo": {
     "tmin06": -2.1,
     "tmax15": 8.6,
-    "tmax18": null
+    "tmax18": 8.6
    },
    "varna": {
     "tmin06": -0.3,
     "tmax15": 7.1,
-    "tmax18": null
+    "tmax18": 7.1
    },
    "sofia": {
     "tmin06": -6.8,
     "tmax15": 2.3,
-    "tmax18": null
+    "tmax18": 2.3
    },
    "burgas": {
     "tmin06": -0.7,
     "tmax15": 6.0,
-    "tmax18": null
+    "tmax18": 6.0
    },
    "plovdiv": {
     "tmin06": -1.6,
     "tmax15": 7.4,
-    "tmax18": null
+    "tmax18": 7.4
    },
    "sandanski": {
     "tmin06": -2.9,
     "tmax15": 7.7,
-    "tmax18": null
+    "tmax18": 7.7
    },
    "kardzhali": {
     "tmin06": -3.1,
     "tmax15": 7.5,
-    "tmax18": null
+    "tmax18": 7.5
    },
    "vratsa": {
     "tmin06": -3.5,
     "tmax15": 8.9,
-    "tmax18": null
+    "tmax18": 8.9
    },
    "sliven": {
     "tmin06": -2.9,
     "tmax15": 6.5,
-    "tmax18": null
+    "tmax18": 6.5
    },
    "botev": {
     "tmin06": -12.5,
     "tmax15": -2.1,
-    "tmax18": null
+    "tmax18": -0.5
    },
    "murgash": {
     "tmin06": -8.8,
     "tmax15": null,
-    "tmax18": null
+    "tmax18": 3.1
    },
    "cherni": {
     "tmin06": -11.8,
     "tmax15": 1.0,
-    "tmax18": null
+    "tmax18": 2.8
    },
    "musala": {
     "tmin06": -14.6,
     "tmax15": -2.7,
-    "tmax18": null
+    "tmax18": -2.4
    },
    "rozhen": {
     "tmin06": -8.0,
     "tmax15": 2.7,
-    "tmax18": null
+    "tmax18": 2.7
    },
    "shabla": {
     "tmin06": -3.5,
     "tmax15": 6.2,
-    "tmax18": null
+    "tmax18": 6.2
    },
    "kaliakra": {
     "tmin06": -0.8,
     "tmax15": 5.7,
-    "tmax18": null
+    "tmax18": 5.7
    },
    "ahtopol": {
     "tmin06": -0.6,
     "tmax15": 7.4,
-    "tmax18": null
+    "tmax18": 7.4
    }
   }
  },
