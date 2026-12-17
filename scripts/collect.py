@@ -43,6 +43,8 @@ URLS = {
     "moreto": "https://meteo.bg/bg/forecast/moreto",
 }
 MAP_URL = "https://info.meteo.bg/i/meteo/png/0/PrognozaBG_{n}.png"
+# Main forecast text page ("Времето в България - 3 дена"); it names the forecaster who issued it.
+TEXT_URL = "https://meteo.bg/bg/forecast/dnesUtre"
 LEADS = (1,)
 STRINGMETEO_URL = "https://www.stringmeteo.com/synop/maxmin_month.php?month={m}&year={y}"
 STDAY_URL = "https://www.stringmeteo.com/synop/bg_stday.php?year={y}&month={m}&day={d}&city={code}&int=1"
@@ -189,6 +191,58 @@ def fetch_html(name: str, url: str, offline: Path | None, attempts: int | None =
 
     print(f"{name}: HTTP {r.status_code}, {len(r.content)} bytes, {r.headers.get('Content-Type')}")
     return html
+
+
+_NAME = r"[А-Я][а-яё]+(?:-[А-Я][а-яё]+)?"
+_FORECASTER_RES = [
+    # "Синоптик: Иван Иванов", "Дежурен синоптик – Иван Иванов", "синоптик Иван Иванов"
+    re.compile(r"(?i:дежурен\s+)?(?i:синоптик)\s*[:\-–—]?\s*(" + _NAME + r"(?:\s+" + _NAME + r"){1,2})"),
+    # "Прогнозата е изготвена от Иван Иванов"
+    re.compile(r"(?i:изготвил[аи]?|изготвена\s+от|автор)\s*[:\-–—]?\s*(" + _NAME + r"(?:\s+" + _NAME + r"){1,2})"),
+]
+
+
+def parse_forecast_text(html: str) -> tuple[str, str | None]:
+    """Plain text of the main forecast page and the forecaster's name (None if not found).
+
+    Menu tooltips and links are left out, so only the page's own text is searched."""
+    soup = BeautifulSoup(html, "html.parser")
+    for tag in soup(["script", "style", "noscript", "nav", "header", "footer"]):
+        tag.decompose()
+    main = (soup.find(id="content") or soup.find("main") or soup.find(class_=re.compile(r"\bcontent\b"))
+            or soup.body or soup)
+    for ul in main.find_all("ul", class_=re.compile(r"menu")):
+        ul.decompose()
+    lines = [re.sub(r"\s+", " ", ln).strip() for ln in main.get_text("\n").splitlines()]
+    text = "\n".join(ln for ln in lines if ln)
+    for rx in _FORECASTER_RES:
+        m = rx.search(text)
+        if m:
+            return text, m.group(1).strip()
+    return text, None
+
+
+def capture_forecast_text(today: dt.date, offline: Path | None) -> str | None:
+    """Save the main forecast text page (raw HTML and plain text) and return the forecaster's name.
+
+    Never raises: the temperature forecast capture must not depend on this page."""
+    try:
+        if offline and not (offline / "tekst.html").exists():
+            return None
+        html = fetch_html("tekst", TEXT_URL, offline)
+        text, who = parse_forecast_text(html)
+    except Exception as e:  # noqa: BLE001
+        print(f"forecast text page: not saved ({type(e).__name__}: {e})")
+        return None
+    if not offline:
+        raw = ARCHIVE / "raw" / today.isoformat()
+        raw.mkdir(parents=True, exist_ok=True)
+        (raw / "tekst.html").write_text(html, encoding="utf-8")
+        txt = ARCHIVE / "text"
+        txt.mkdir(parents=True, exist_ok=True)
+        (txt / f"{today.isoformat()}.txt").write_text(text + "\n", encoding="utf-8")
+    print(f"forecast text page: {len(text)} characters; forecaster: {who or 'not found'}")
+    return who
 
 
 def fetch_map(n: int) -> bytes | None:
@@ -491,6 +545,8 @@ def capture_forecasts(today: dt.date, now: dt.datetime, days: list[dict], offlin
                 maps.mkdir(parents=True, exist_ok=True)
                 (maps / f"{today.isoformat()}_PrognozaBG_{n}.png").write_bytes(png)
 
+    forecaster = capture_forecast_text(today, offline)
+
     csv_rows = []
     hhmm = now.strftime("%H:%M")
     for lead in LEADS:
@@ -512,6 +568,8 @@ def capture_forecasts(today: dt.date, now: dt.datetime, days: list[dict], offlin
             "capEn": f"{hhmm} on {short_date(today, 'en')} (automatic)",
             "f": f, "o": {}, "o06_18": {},
         }
+        if forecaster:
+            entry["syn"] = forecaster
         old = next((e for e in days if e["d"] == valid and e["iss"] == entry["iss"] and e["lead"] == lead), None)
         if old:
             if _cap_ok(old):
