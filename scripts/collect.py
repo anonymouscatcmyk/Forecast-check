@@ -80,6 +80,8 @@ STATIONS = {
     "sandanski": {"src": ("gradove", "Сандански"),  "obs": "Сандански",  "code": "15712"},
     "kardzhali": {"src": ("gradove", "Кърджали"),   "obs": "Кърджали",   "code": "15730"},
     "vratsa":    {"src": ("gradove", "Враца"),      "obs": "Враца",      "code": "15505"},
+    # Montana is not in Stringmeteo's monthly max/min table; its values come from the station's day page.
+    "montana":   {"src": ("gradove", "Монтана"),    "obs": "Монтана",    "code": "15507", "day_page": True},
     "sliven":    {"src": ("gradove", "Сливен"),     "obs": "Сливен",     "code": "15640"},
     "botev":     {"src": ("planini", "вр. Ботев"),  "obs": "вр. Ботев",  "code": "15627"},
     "murgash":   {"src": ("planini", "вр. Мургаш"), "obs": "вр. Мургаш", "code": "15600"},
@@ -89,6 +91,14 @@ STATIONS = {
     "shabla":    {"src": ("moreto",  "н. Шабла"),   "obs": "н. Шабла",   "code": "15561"},
     "kaliakra":  {"src": ("moreto",  "н. Калиакра"),"obs": "н. Калиакра","code": "15562"},
     "ahtopol":   {"src": ("moreto",  "Ахтопол"),    "obs": "Ахтопол",    "code": "15661"},
+}
+
+# Forecasts read from NIMH's evening video bulletins (the map "Прогноза за …" shown in them), for
+# stations added later and for days before the towns table is in the archive: (valid, issued) -> values.
+EXTRA_FORECASTS = {
+    ("2026-11-06", "2026-11-05"): {"montana": [3, 13]},
+    ("2026-11-08", "2026-11-07"): {"montana": [1, 10]},
+    ("2026-11-09", "2026-11-08"): {"montana": [3, 7]},
 }
 
 MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -494,6 +504,105 @@ def _needs_terms(e: dict, min_filled: int | None = None) -> bool:
     return _term_filled(o06) < threshold
 
 
+# ---------------------------------------------------------------- stations added later
+
+def add_missing_forecasts(days: list[dict]) -> None:
+    """Give older entries the forecast of stations added to STATIONS later (e.g. Montana, Dec 2026).
+
+    Sources, in order: EXTRA_FORECASTS (video bulletins), data/forecasts.csv (every point of the
+    towns table at each capture; the capture at the entry's own time is preferred) and the saved
+    towns table archive/raw/<issued>/gradove.html. Existing values are never changed."""
+    rows: dict[tuple, list[tuple[str, list[int]]]] = {}
+    p = DATA / "forecasts.csv"
+    if p.exists():
+        with p.open(encoding="utf-8", newline="") as fh:
+            for r in csv.DictReader(fh):
+                try:
+                    v = [int(float(r["tmin"])), int(float(r["tmax"]))]
+                except (TypeError, ValueError):
+                    continue
+                rows.setdefault((r["issued"], r["valid"], r["table"], r["point"]), []).append((r["captured"], v))
+    tables: dict[str, dict] = {}
+    added = 0
+    for e in days:
+        f = e.setdefault("f", {})
+        for sid, v in EXTRA_FORECASTS.get((e["d"], e["iss"]), {}).items():
+            if sid not in f:
+                f[sid] = list(v)
+                added += 1
+        for sid, info in STATIONS.items():
+            if sid in f:
+                continue
+            table, name = info["src"]
+            found = rows.get((e["iss"], e["d"], table, name))
+            if found:
+                hhmm = (re.match(r"\s*(\d{1,2}:\d{2})", e.get("cap") or "") or [None, None])[1]
+                same = [v for cap, v in found if hhmm and cap[11:16] == hhmm.zfill(5)]
+                f[sid] = same[0] if same else found[-1][1]
+                added += 1
+                continue
+            raw = ARCHIVE / "raw" / e["iss"] / f"{table}.html"
+            if raw.exists():
+                if (e["iss"], table) not in tables:
+                    try:
+                        tables[(e["iss"], table)] = parse_forecast_table(raw.read_text(encoding="utf-8"))
+                    except ValueError:
+                        tables[(e["iss"], table)] = {}
+                v = tables[(e["iss"], table)].get(e["d"], {}).get(name)
+                if v:
+                    f[sid] = list(v)
+                    added += 1
+    if added:
+        print(f"forecasts added for stations missing from older entries: {added}")
+
+
+def fill_day_page_stations(today: dt.date, days: list[dict], offline: Path | None) -> Exception | None:
+    """Whole-day min/max (and the 06/15/18 UTC readings) of the stations that are not in the
+    monthly table (STATIONS[...]['day_page']), from each station's day page. Runs after the
+    monthly table has filled an entry (its 'o' is not empty), for past days only."""
+    now_utc = dt.datetime.now(dt.timezone.utc)
+    done_utc = now_utc.date() if (now_utc.hour > 21 or (now_utc.hour == 21 and now_utc.minute >= 30)) else None
+    error = None
+    for e in days:
+        d = dt.date.fromisoformat(e["d"])
+        if not e.get("o") or not (d < today or d == done_utc):
+            continue
+        for sid, info in STATIONS.items():
+            if not info.get("day_page") or sid not in e.get("f", {}):
+                continue
+            o = e["o"].get(sid)
+            if o and None not in o:
+                continue
+            name = f"stday_{info['code']}"
+            try:
+                if offline:
+                    html = decode((offline / f"{name}.html").read_bytes(), None)
+                else:
+                    html = fetch_html(name, STDAY_URL.format(y=d.year, m=d.month, d=d.day, code=info["code"]), None)
+                    raw_dir = ARCHIVE / "raw" / e["d"]
+                    raw_dir.mkdir(parents=True, exist_ok=True)
+                    (raw_dir / f"{name}.html").write_text(html, encoding="utf-8")
+                    time.sleep(1.0)
+            except Exception as exc:  # noqa: BLE001
+                print(f"  {sid} ({info['code']}) day page for {e['d']} failed: {exc!r}")
+                error = error or exc
+                if isinstance(exc, (requests.ConnectionError, requests.Timeout)):
+                    return error
+                continue
+            parsed = parse_stday(html)
+            if parsed["tmin24"] is not None and parsed["tmax24"] is not None:
+                e["o"][sid] = [parsed["tmin24"], parsed["tmax24"]]
+                print(f"filled 24 h observations for {sid} on {e['d']} from the day page")
+            terms = e.setdefault("o06_18", {})
+            cur = _normalize_term(terms.get(sid))
+            for k in ("tmin06", "tmax15", "tmax18"):
+                if cur[k] is None and parsed[k] is not None:
+                    cur[k] = parsed[k]
+            terms[sid] = cur
+    write_terms_csv(days)
+    return error
+
+
 # ---------------------------------------------------------------- steps
 
 # Only forecasts captured from 12:00 Sofia time on count (NIMH updates the next-day forecast at 12:00).
@@ -870,8 +979,12 @@ def main() -> int:
             print(f"Forecast capture failed: {exc!r}")
         save_days(days)
     if args.only != "forecasts":
+        add_missing_forecasts(days)
         obs_error = fill_observations(today, days, args.offline, backfill_from=backfill_from)
         save_days(days)
+        page_error = fill_day_page_stations(today, days, args.offline)
+        save_days(days)
+        obs_error = obs_error or page_error
         error = error or obs_error
     if error:
         raise error  # everything that was collected is already saved; the run is marked as failed
