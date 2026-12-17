@@ -1,0 +1,51 @@
+name: Forecaster names from blitz.bg (one-off)
+
+# Run by hand (Actions > this workflow > Run workflow). Reads blitz.bg weather articles back to the
+# given date and writes data/forecasters_blitz.csv for review. It does not change days.json.
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Oldest article date to read (YYYY-MM-DD)"
+        required: true
+        default: "2026-11-05"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-capture
+  cancel-in-progress: false
+
+jobs:
+  names:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Read blitz.bg articles
+        run: python scripts/forecasters_blitz.py --since "${{ inputs.since }}"
+
+      - name: Save the table to the repository
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
+          git add data/forecasters_blitz.csv
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Forecaster names from blitz.bg since ${{ inputs.since }}"
+            for attempt in 1 2 3; do
+              if git pull --rebase && git push; then exit 0; fi
+              echo "push attempt $attempt failed, retrying in 15 s"; sleep 15
+            done
+            echo "Could not save the table to the repository."; exit 1
+          fi
