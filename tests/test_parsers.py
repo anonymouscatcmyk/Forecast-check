@@ -35,3 +35,20 @@ def test_stringmeteo():
     assert o["Видин"][7] == [-2.2, 9.0]
     assert o["Видин"][16] == [-0.4, 3.3]
     assert o["Черни вр."][6] == [-6.2, 0.6]
+
+
+def test_forecast_text_finds_forecaster():
+    html = ("<html><body><ul class='menu'><li><a title='Работно място на синоптика.'>Меню</a></li></ul>"
+            "<div id='content'><h1>Времето в България</h1><p>Утре ще бъде слънчево.</p>"
+            "<p>Синоптик: Мария Петрова</p></div></body></html>")
+    text, who = collect.parse_forecast_text(html)
+    assert who == "Мария Петрова"
+    assert "Утре ще бъде слънчево." in text
+    assert "Меню" not in text
+
+
+def test_forecast_text_without_forecaster():
+    html = "<html><body><div id='content'><p>Работно място на синоптика. Утре – дъжд.</p></div></body></html>"
+    text, who = collect.parse_forecast_text(html)
+    assert who is None
+    assert "Утре – дъжд." in text
