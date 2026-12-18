@@ -54937,112 +54937,112 @@
    "vidin": {
     "tmin06": -4.4,
     "tmax15": 5.2,
-    "tmax18": null
+    "tmax18": 5.2
    },
    "pleven": {
     "tmin06": -1.1,
     "tmax15": 6.6,
-    "tmax18": null
+    "tmax18": 6.6
    },
    "ruse": {
     "tmin06": -1.2,
     "tmax15": 7.4,
-    "tmax18": null
+    "tmax18": 10.5
    },
    "silistra": {
     "tmin06": 0.8,
     "tmax15": 10.5,
-    "tmax18": null
+    "tmax18": 10.5
    },
    "vtarnovo": {
     "tmin06": -1.3,
     "tmax15": 12.5,
-    "tmax18": null
+    "tmax18": 12.5
    },
    "varna": {
     "tmin06": 3.0,
     "tmax15": 11.8,
-    "tmax18": null
+    "tmax18": 11.8
    },
    "sofia": {
     "tmin06": -7.0,
     "tmax15": 2.5,
-    "tmax18": null
+    "tmax18": 2.5
    },
    "burgas": {
     "tmin06": 0.0,
     "tmax15": 9.2,
-    "tmax18": null
+    "tmax18": 9.2
    },
    "plovdiv": {
     "tmin06": -4.4,
     "tmax15": 7.1,
-    "tmax18": null
+    "tmax18": 7.1
    },
    "sandanski": {
     "tmin06": -2.7,
     "tmax15": 6.8,
-    "tmax18": null
+    "tmax18": 6.8
    },
    "kardzhali": {
     "tmin06": -2.5,
     "tmax15": 10.3,
-    "tmax18": null
+    "tmax18": 10.3
    },
    "vratsa": {
     "tmin06": -1.0,
     "tmax15": 6.5,
-    "tmax18": null
+    "tmax18": 6.5
    },
    "montana": {
     "tmin06": -0.9,
     "tmax15": 5.8,
-    "tmax18": null
+    "tmax18": 5.8
    },
    "sliven": {
     "tmin06": -0.5,
     "tmax15": 9.0,
-    "tmax18": null
+    "tmax18": 9.0
    },
    "botev": {
     "tmin06": 2.6,
     "tmax15": 5.3,
-    "tmax18": null
+    "tmax18": 5.3
    },
    "murgash": {
     "tmin06": 6.6,
     "tmax15": 7.1,
-    "tmax18": null
+    "tmax18": 7.1
    },
    "cherni": {
     "tmin06": 0.9,
     "tmax15": 3.4,
-    "tmax18": null
+    "tmax18": 3.4
    },
    "musala": {
     "tmin06": -0.4,
     "tmax15": 2.5,
-    "tmax18": null
+    "tmax18": 2.5
    },
    "rozhen": {
     "tmin06": 5.5,
     "tmax15": 12.4,
-    "tmax18": null
+    "tmax18": 12.4
    },
    "shabla": {
     "tmin06": 7.4,
     "tmax15": 9.6,
-    "tmax18": null
+    "tmax18": 9.6
    },
    "kaliakra": {
     "tmin06": 7.3,
     "tmax15": 8.7,
-    "tmax18": null
+    "tmax18": 8.7
    },
    "ahtopol": {
     "tmin06": 0.6,
     "tmax15": 10.9,
-    "tmax18": null
+    "tmax18": 10.9
    }
   },
   "syn": "Калин Петров"
