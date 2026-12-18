@@ -561,6 +561,42 @@ def add_missing_forecasts(days: list[dict]) -> None:
         print(f"forecasts added for stations missing from older entries: {added}")
 
 
+def add_video_entries(days: list[dict]) -> None:
+    """Entries for the days before our own captures (3 Mar - 5 Nov 2026), from the forecasts read off
+    NIMH's evening video bulletins (data/video_forecasts.csv: the "Прогноза за ..." map of the bulletin
+    published on the issue day). An entry that already exists is never changed; its missing
+    stations are filled by add_missing_forecasts from EXTRA_FORECASTS and the other sources."""
+    p = DATA / "video_forecasts.csv"
+    if not p.exists():
+        return
+    by_day: dict[tuple[str, str], dict] = {}
+    with p.open(encoding="utf-8", newline="") as fh:
+        for r in csv.DictReader(fh):
+            if r["point"] not in STATIONS:
+                continue  # towns without a synoptic station in Stringmeteo (Шумен, Ямбол, Благоевград)
+            try:
+                v = [int(r["tmin"]) if r["tmin"] else None, int(r["tmax"]) if r["tmax"] else None]
+            except ValueError:
+                continue
+            g = by_day.setdefault((r["valid"], r["issued"]), {"f": {}, "pub": r["published_sofia"]})
+            g["f"][r["point"]] = v
+    have = {(e["d"], e["iss"]) for e in days}
+    added = 0
+    for (valid, issued), g in sorted(by_day.items()):
+        if (valid, issued) in have:
+            continue
+        pub = dt.datetime.strptime(g["pub"], "%Y-%m-%d %H:%M")
+        days.append({
+            "d": valid, "iss": issued, "lead": 1, "src": "video",
+            "cap": f"видеобюлетин на НИМХ, {pub:%H:%M} на {short_date(pub.date(), 'bg')}",
+            "capEn": f"NIMH video bulletin, {pub:%H:%M} on {short_date(pub.date(), 'en')}",
+            "f": g["f"], "o": {}, "o06_18": {},
+        })
+        added += 1
+    if added:
+        print(f"entries added from the video bulletins: {added}")
+
+
 def fill_day_page_stations(today: dt.date, days: list[dict], offline: Path | None) -> Exception | None:
     """Whole-day min/max (and the 06/15/18 UTC readings) of the stations that are not in the
     monthly table (STATIONS[...]['day_page']), from each station's day page. Runs after the
@@ -984,6 +1020,7 @@ def main() -> int:
             print(f"Forecast capture failed: {exc!r}")
         save_days(days)
     if args.only != "forecasts":
+        add_video_entries(days)
         add_missing_forecasts(days)
         obs_error = fill_observations(today, days, args.offline, backfill_from=backfill_from)
         save_days(days)
