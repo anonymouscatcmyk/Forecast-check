@@ -93,12 +93,17 @@ STATIONS = {
     "ahtopol":   {"src": ("moreto",  "Ахтопол"),    "obs": "Ахтопол",    "code": "15661"},
 }
 
-# Forecasts read from NIMH's evening video bulletins (the map "Прогноза за …" shown in them), for
+# Forecasts read from NIMH's maps "Прогноза за …" (evening video bulletins; 7 Nov from the map stamped 06.11), for
 # stations added later and for days before the towns table is in the archive: (valid, issued) -> values.
 EXTRA_FORECASTS = {
     ("2026-11-06", "2026-11-05"): {"montana": [3, 13]},
+    ("2026-11-07", "2026-11-06"): {"montana": [2, 9]},
     ("2026-11-08", "2026-11-07"): {"montana": [1, 10]},
     ("2026-11-09", "2026-11-08"): {"montana": [3, 7]},
+    ("2026-11-10", "2026-11-09"): {"montana": [1, 7]},
+    ("2026-11-11", "2026-11-10"): {"montana": [5, 12]},
+    ("2026-11-12", "2026-11-11"): {"montana": [7, 17]},
+    ("2026-11-13", "2026-11-12"): {"montana": [15, 25]},
 }
 
 MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
