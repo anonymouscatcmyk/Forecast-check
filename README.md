@@ -39,6 +39,20 @@ later days the script took them from the stored forecast tables. The same
 mechanism fills a station added later in all older entries; existing values are
 never changed.
 
+## Forecasts before 6 Nov 2026 (video bulletins)
+
+Our own captures start on 6 Nov 2026. For 4 Mar – 5 Nov 2026 the forecasts were read from the map
+"Прогноза за …" shown in NIMH's evening bulletins on YouTube (one bulletin per issue day, all
+published between 14:00 and 20:30 Sofia time). They are in `data/video_forecasts.csv`, one row per
+town and day, with the video and its publication time. Values the presenter partly covered are
+marked `unsure`; values that could not be read are left empty.
+
+At each observation run the script adds an entry to `days.json` (`"src": "video"`) for every
+day of that file that has no entry yet, for the towns that are stations; existing entries are never
+changed. The whole-day observations for those days are then filled from Stringmeteo like any other
+day. Their 06/15/18 UTC report values are not fetched automatically (about 5,000 day pages); to fill
+them, start the workflow by hand with a date in the backfill field, a month at a time.
+
 ## Daily schedule
 
 GitHub starts scheduled runs late, often by 20–60 minutes, so the times below are
@@ -87,6 +101,7 @@ Values that cannot be temperatures (outside −60…60 °C) are not stored.
 | `data/forecasts.csv` | Every next-day value published in the three tables, with its capture time, including points that cannot be verified |
 | `data/observations.csv` | Whole-day observations from the monthly table: `date, station, tmin, tmax` |
 | `data/observations_terms.csv` | Both kinds side by side: `date, station, tmin24, tmax24, tmin06, tmax15, tmax18` |
+| `data/video_forecasts.csv` | Forecasts read from NIMH's video bulletins, 4 Mar – 5 Nov 2026: `valid, issued, point, tmin, tmax, unsure, video_id, published_sofia, map_stamp` |
 | `data/forecasters_blitz.csv` | Forecaster names found in blitz.bg weather articles since 1 Dec 2026 (one-off collection; not updated by the daily run) |
 | `archive/raw/<date>/` | The raw pages as downloaded (forecast tables, forecast text page, Stringmeteo day pages), so every value can be checked later |
 | `archive/text/<date>.txt` | Plain text of the main forecast page |
