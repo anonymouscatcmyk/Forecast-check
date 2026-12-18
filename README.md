@@ -15,7 +15,29 @@ Runs on GitHub Actions; everything is stored in this repository.
     18 UTC report. Until the 18 UTC report arrives, the 15 UTC maximum is stored
     as a provisional value.
   - **Whole day (24 h):** the daily extremes from Stringmeteo's monthly table.
+    Montana is not in that table, so its whole-day extremes come from the
+    station's day page (see *Stations*).
 - A forecast counts as a hit when it is within 2 °C of the observation.
+
+## Stations
+
+22 points that are in NIMH's forecast tables and have a synoptic station in
+Stringmeteo:
+
+- **Towns:** Видин, Монтана, Враца, Плевен, Русе, Силистра, В. Търново, Варна,
+  София, Сливен, Бургас, Пловдив, Сандански, Кърджали
+- **Mountains:** вр. Ботев, вр. Мургаш, Черни връх, вр. Мусала, Рожен
+- **Black Sea:** н. Шабла, н. Калиакра, Ахтопол
+
+Шумен, Ямбол, Благоевград and the other forecast points have no synoptic station
+in Stringmeteo and are not checked.
+
+Монтана was added on 18 Dec 2026. Its forecasts for 6–13 Nov 2026 were read from
+NIMH's maps "Прогноза за …" (the evening video bulletins; for 7 Nov the map
+stamped 06.11) and are listed in `EXTRA_FORECASTS` in `scripts/collect.py`. For
+later days the script took them from the stored forecast tables. The same
+mechanism fills a station added later in all older entries; existing values are
+never changed.
 
 ## Daily schedule
 
@@ -25,24 +47,35 @@ hour later that only adds what is still missing.
 
 | Sofia time (winter) | UTC | What |
 |---|---|---|
-| 08:30 / 09:30 | 06:30 / 07:30 | Night minimum (06 UTC report) |
-| 11:30 / 12:30 / 13:30 | 09:30 / 10:30 / 11:30 | Next-day forecast (runs before 12:30 Sofia collect observations only) |
-| 17:30 / 18:30 | 15:30 / 16:30 | Provisional maximum (15 UTC report) |
-| 20:30 / 21:30 | 18:30 / 19:30 | Maximum (18 UTC report) |
-| 23:30 / 00:30 | 21:30 / 22:30 | Whole-day extremes, after the last report of the day (21 UTC) |
+| 08:23 / 09:23 | 06:23 / 07:23 | Night minimum (06 UTC report) |
+| 12:25 / 13:33 | 10:25 / 11:33 | Next-day forecast, plus missing observations |
+| 17:23 / 18:23 | 15:23 / 16:23 | Provisional maximum (15 UTC report) |
+| 20:23 / 21:23 | 18:23 / 19:23 | Maximum (18 UTC report) |
+| 23:23 / 00:23 | 21:23 / 22:23 | Whole-day extremes, after the last report of the day (21 UTC) |
 
-The schedule is in UTC. In summer (UTC+3) the forecast runs fall at 12:30, 13:30
-and 14:30 Sofia time, so the 12:30 Sofia run is the 09:30 UTC one.
+What a run does is decided by the Sofia time at which it actually starts: from
+12:00 to 17:59 it collects forecasts and observations, at other times only
+observations. A forecast run that GitHub starts after 18:00 therefore collects no
+forecast.
 
-Every observation run also fills values still missing for the last few days.
+The schedule is in UTC. From the last Sunday of March (UTC+3), change the two
+forecast lines in `.github/workflows/daily.yml` to `"25 9"` and `"33 10"`, and
+back to `"25 10"` and `"33 11"` from the last Sunday of October.
+
+Every observation run also fills values still missing for the last 3 days.
 Running a step twice changes nothing.
 
 ## Sources
 
 - **Forecasts (meteo.bg):** the town table (`/bg/forecast/gradove`), the mountain
   table (`/bg/forecast/planini`) and the Black Sea table (`/bg/forecast/moreto`).
+- **Forecast text and forecaster (meteo.bg):** the main forecast page
+  (`/bg/forecast/dnesUtre`) is saved at each forecast run. When it names the
+  forecaster, the name is stored as `syn` in that day's entry.
+- **Forecast map (info.meteo.bg):** NIMH's map image "Прогноза за …".
 - **Observations (Stringmeteo):** the monthly table of daily extremes, and each
-  station's daily page of reports for the 06, 15 and 18 UTC values.
+  station's day page of reports for the 06, 15 and 18 UTC values (and, for
+  Монтана, the whole-day extremes).
 
 Values that cannot be temperatures (outside −60…60 °C) are not stored.
 
@@ -50,11 +83,13 @@ Values that cannot be temperatures (outside −60…60 °C) are not stored.
 
 | File | Contents |
 |---|---|
-| `data/days.json` | One entry per forecast day: forecast `f` as `[min, max]`, whole-day observations `o` as `[min, max]`, and report values `o06_18` as `{tmin06, tmax15, tmax18}`, per station |
+| `data/days.json` | One entry per forecast day: forecast `f` as `[min, max]`, whole-day observations `o` as `[min, max]`, and report values `o06_18` as `{tmin06, tmax15, tmax18}`, per station; `syn` is the forecaster when known |
 | `data/forecasts.csv` | Every next-day value published in the three tables, with its capture time, including points that cannot be verified |
-| `data/observations.csv` | Whole-day observations: `date, station, tmin, tmax` |
+| `data/observations.csv` | Whole-day observations from the monthly table: `date, station, tmin, tmax` |
 | `data/observations_terms.csv` | Both kinds side by side: `date, station, tmin24, tmax24, tmin06, tmax15, tmax18` |
-| `archive/raw/<date>/` | The raw pages as downloaded, so every value can be checked later |
+| `data/forecasters_blitz.csv` | Forecaster names found in blitz.bg weather articles since 1 Dec 2026 (one-off collection; not updated by the daily run) |
+| `archive/raw/<date>/` | The raw pages as downloaded (forecast tables, forecast text page, Stringmeteo day pages), so every value can be checked later |
+| `archive/text/<date>.txt` | Plain text of the main forecast page |
 | `archive/maps/` | NIMH's forecast map image for each day |
 
 ## Running it by hand
@@ -62,6 +97,9 @@ Values that cannot be temperatures (outside −60…60 °C) are not stored.
 Actions tab → *Daily NIMH forecast capture* → *Run workflow*. Choose
 "forecasts and observations" or "observations only". The optional date field
 fills missing report values from that date on.
+
+Before 12:00 Sofia time, a manual run with "forecasts and observations" skips
+the forecast and collects only observations.
 
 ## If something breaks
 
@@ -71,6 +109,8 @@ fills missing report values from that date on.
   what arrived.
 - **"meteo.bg not updated yet"**: the forecast was not published at run time;
   the backup run tries again, or start the workflow by hand later.
+- **"forecaster: not found"** in the log: the forecast page did not name the
+  forecaster; the temperatures are still captured.
 
 ## Test locally (optional)
 
