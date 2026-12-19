@@ -29,8 +29,28 @@ Stringmeteo:
 - **Mountains:** вр. Ботев, вр. Мургаш, Черни връх, вр. Мусала, Рожен
 - **Black Sea:** н. Шабла, н. Калиакра, Ахтопол
 
-Шумен, Ямбол, Благоевград and the other forecast points have no synoptic station
-in Stringmeteo and are not checked.
+The other forecast points have no synoptic station in Stringmeteo and are not
+checked, except the three below.
+
+**Automatic stations (marked * on the page).** Ямбол and Благоевград are
+checked against unofficial automatic stations in Stringmeteo's archive
+(`AWS` in `scripts/collect.py`): АОП-Ямбол (`yambol`, 2.5 km from the NIMH station)
+and Благоевград-Център (`blagoevgrad1`, 1.8 km). Шумен is not checked: its only
+automatic station, Висока поляна, is 25 km away and 273 m higher than the NIMH station. The script reads each station's day from
+`aut_stats_terms.php` (single-station view) and uses the minimum and maximum of the
+day's synoptic summary ("синопт. обобщ."), only when at least 7 of the 8
+observation times (00–21 UTC) have data and the maximum is above the minimum. It
+does this after the official observations of the day are in, for the last 10 days.
+In the evening the same page also gives the report values, so these stations are
+scored like the others before the whole-day values come: the 06 UTC minimum ("Мин."
+of the 06 UTC row) and the 15/18 UTC maximum ("Макс." of the 15 and 18 UTC rows),
+stored in `o06_18` for today and the last 3 days once the official 06 UTC values of
+the day are in (`fill_aws_terms`).
+The page leaves these stations out of its totals unless the reader includes them.
+Ямбол is not in the meteo.bg table, so its forecast is read from the map: from the
+video bulletins until 13 Nov 2026, then from the archived meteo.bg map
+(`archive/maps/*_PrognozaBG_1.png`). The values before 18 Dec 2026 were put on the page
+directly; `days.json` holds them only from 19 Dec 2026 on.
 
 Монтана was added on 18 Dec 2026. Its forecasts for 6–13 Nov 2026 were read from
 NIMH's maps "Прогноза за …" (the evening video bulletins; for 7 Nov the map
