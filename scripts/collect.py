@@ -106,6 +106,22 @@ EXTRA_FORECASTS = {
     ("2026-11-13", "2026-11-12"): {"montana": [15, 25]},
 }
 
+# Towns without a NIMH synoptic station on Stringmeteo, checked against unofficial automatic stations
+# from Stringmeteo's archive of automatic stations (user, 18 Dec 2026). The page marks them with * and
+# leaves them out of the totals unless the reader includes them. Observations: the minimum and maximum
+# of the day's synoptic summary, only when at least 7 of the 8 observation times (00-21 UTC) have data
+# and the maximum is above the minimum. Yambol is not in the meteo.bg table; its forecast is read from the
+# archived map (archive/maps/*_PrognozaBG_1.png) outside this script.
+# Шумен is excluded (user, 19 Dec 2026): its only automatic station, Висока поляна (visokapol), is 25 km NNW
+# and 273 m above the NIMH station.
+AWS = {
+    "yambol":      {"src": ("gradove", "Ямбол"),       "st": "yambol"},
+    "blagoevgrad": {"src": ("gradove", "Благоевград"), "st": "blagoevgrad1"},
+}
+AWS_URL = ("https://www.stringmeteo.com/stations/aut_stats_terms.php"
+           "?gen=t&year={y}&month={m:02d}&day={d:02d}&int=1&m=s&st={st}")
+AWS_MIN_TERMS = 7
+
 MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 RECENT_DAYS_CATCHUP = 3
 
@@ -644,6 +660,155 @@ def fill_day_page_stations(today: dt.date, days: list[dict], offline: Path | Non
     return error
 
 
+_ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9, "X": 10, "XI": 11, "XII": 12}
+
+
+def parse_aws(html: str, day: dt.date) -> tuple[list[float] | None, int]:
+    """Day minimum and maximum of an automatic station from Stringmeteo's single-station page
+    (aut_stats_terms.php, m=s): the 'синопт. обобщ.' summary row of that day, plus the number of the
+    eight 00-21 UTC observation times that have data. Returns ([min, max] or None, terms)."""
+    soup = BeautifulSoup(html, "html.parser")
+    want = (day.day, day.month, day.year)
+    terms, value = 0, None
+    for tr in soup.find_all("tr"):
+        cells = tr.find_all("td", recursive=False)
+        if len(cells) < 3:
+            continue
+        head = " ".join(cells[0].get_text(" ").split())
+        m = re.search(r"синопт\. обобщ\..*?за деня\s*(\d{1,2})\.([IVX]+)\.(\d{4})", head)
+        if m:
+            if (int(m.group(1)), _ROMAN.get(m.group(2)), int(m.group(3))) == want:
+                nums = [num(x) for x in re.findall(r"-?\d+(?:\.\d+)?", cells[2].get_text(" "))]
+                nums = [x for x in nums if x is not None]
+                if len(nums) >= 2:
+                    value = [nums[1], nums[0]]  # the cell shows the maximum first
+            continue
+        t = re.search(r"(\d{1,2})\.([IVX]+)\.(\d{4})\s+(\d{2})\s*UTC", " ".join(cells[1].get_text(" ").split()))
+        if t and (int(t.group(1)), _ROMAN.get(t.group(2)), int(t.group(3))) == want:
+            if "ЛИПСВАТ" not in tr.get_text():
+                terms += 1
+    return value, terms
+
+
+def parse_aws_terms(html: str, day: dt.date) -> dict:
+    """06 UTC night minimum and 15/18 UTC day maximum of an automatic station from Stringmeteo's
+    single-station page, read like the synoptic stations' day pages: the 'Мин.' value of the 06 UTC row
+    (lowest since 18 UTC of the previous day) and the 'Макс.' value of the 15 and 18 UTC rows (highest since
+    06 UTC). Rows marked 'ЛИПСВАТ ДАННИ' (no data) give nothing."""
+    soup = BeautifulSoup(html, "html.parser")
+    want = (day.day, day.month, day.year)
+    out = {"tmin06": None, "tmax15": None, "tmax18": None}
+    for tr in soup.find_all("tr"):
+        cells = tr.find_all("td", recursive=False)
+        if len(cells) < 5:
+            continue
+        t = re.search(r"(\d{1,2})\.([IVX]+)\.(\d{4})\s+(\d{2})\s*UTC", " ".join(cells[1].get_text(" ").split()))
+        if not t or (int(t.group(1)), _ROMAN.get(t.group(2)), int(t.group(3))) != want:
+            continue
+        if "ЛИПСВАТ" in tr.get_text():
+            continue
+        hour = t.group(4)
+        red, blue = cells[4].find(class_="red"), cells[4].find(class_="blue")
+        val = lambda el: num(re.sub(r"[^0-9.\-]", "", el.get_text())) if el else None
+        if hour == "06":
+            out["tmin06"] = val(blue)
+        elif hour == "15":
+            out["tmax15"] = val(red)
+        elif hour == "18":
+            out["tmax18"] = val(red)
+    return {k: (v if v is None or plausible(v) else None) for k, v in out.items()}
+
+
+def fill_aws_terms(today: dt.date, days: list[dict], offline: Path | None) -> Exception | None:
+    """Evening scoring of the automatic stations (user, 19 Dec 2026): their 06 UTC minimum and 15/18 UTC
+    maximum (o06_18), like the synoptic stations', for today and the last RECENT_DAYS_CATCHUP days, once the
+    official term values of that day have started to arrive. Only missing values are filled."""
+    error = None
+    oldest = today - dt.timedelta(days=RECENT_DAYS_CATCHUP)
+    for e in days:
+        d = dt.date.fromisoformat(e["d"])
+        if e.get("lead") != 1 or not (oldest <= d <= today):
+            continue
+        terms = e.get("o06_18") or {}
+        if not any(_normalize_term(v)["tmin06"] is not None for sid, v in terms.items() if sid in STATIONS):
+            continue  # the official 06 UTC values of the day are not in yet
+        for sid, info in AWS.items():
+            if sid not in e.get("f", {}):
+                continue
+            cur = _normalize_term(terms.get(sid))
+            if None not in cur.values():
+                continue
+            name = f"aws_{info['st']}"
+            try:
+                if offline:
+                    p = offline / f"{name}.html"
+                    if not p.exists():
+                        continue
+                    html = decode(p.read_bytes(), None)
+                else:
+                    html = fetch_html(name, AWS_URL.format(y=d.year, m=d.month, d=d.day, st=info["st"]), None)
+                    raw_dir = ARCHIVE / "raw" / e["d"]
+                    raw_dir.mkdir(parents=True, exist_ok=True)
+                    (raw_dir / f"{name}.html").write_text(html, encoding="utf-8")
+                    time.sleep(1.0)
+            except Exception as exc:  # noqa: BLE001
+                print(f"  {sid} ({info['st']}) automatic station page for {e['d']} failed: {exc!r}")
+                error = error or exc
+                if isinstance(exc, (requests.ConnectionError, requests.Timeout)):
+                    return error
+                continue
+            parsed = parse_aws_terms(html, d)
+            new = {k: (cur[k] if cur[k] is not None else parsed[k]) for k in cur}
+            if new != cur:
+                e.setdefault("o06_18", {})[sid] = new
+                terms = e["o06_18"]
+                print(f"filled term (06/15/18) observations for {sid} ({info['st']}) on {e['d']}: {new}")
+    return error
+
+
+def fill_aws_stations(today: dt.date, days: list[dict], offline: Path | None) -> Exception | None:
+    """Whole-day min/max of the automatic stations (AWS) for past days whose official observations are
+    already in (their 'o' is not empty), within the last RECENT_DAYS_CATCHUP + 7 days."""
+    error = None
+    oldest = today - dt.timedelta(days=RECENT_DAYS_CATCHUP + 7)
+    for e in days:
+        d = dt.date.fromisoformat(e["d"])
+        if not e.get("o") or not (oldest <= d < today):
+            continue
+        for sid, info in AWS.items():
+            if sid not in e.get("f", {}):
+                continue
+            cur = e["o"].get(sid)
+            if cur and None not in cur:
+                continue
+            name = f"aws_{info['st']}"
+            try:
+                if offline:
+                    p = offline / f"{name}.html"
+                    if not p.exists():
+                        continue
+                    html = decode(p.read_bytes(), None)
+                else:
+                    html = fetch_html(name, AWS_URL.format(y=d.year, m=d.month, d=d.day, st=info["st"]), None)
+                    raw_dir = ARCHIVE / "raw" / e["d"]
+                    raw_dir.mkdir(parents=True, exist_ok=True)
+                    (raw_dir / f"{name}.html").write_text(html, encoding="utf-8")
+                    time.sleep(1.0)
+            except Exception as exc:  # noqa: BLE001
+                print(f"  {sid} ({info['st']}) automatic station page for {e['d']} failed: {exc!r}")
+                error = error or exc
+                if isinstance(exc, (requests.ConnectionError, requests.Timeout)):
+                    return error
+                continue
+            value, terms = parse_aws(html, d)
+            if value and terms >= AWS_MIN_TERMS and value[1] > value[0]:
+                e["o"][sid] = value
+                print(f"filled 24 h observations for {sid} ({info['st']}) on {e['d']}: {value} ({terms}/8 times)")
+            else:
+                print(f"  {sid} ({info['st']}) on {e['d']}: not used ({terms}/8 times, {value})")
+    return error
+
+
 # ---------------------------------------------------------------- steps
 
 # Only forecasts captured from 12:00 Sofia time on count (NIMH updates the next-day forecast at 12:00).
@@ -702,7 +867,7 @@ def capture_forecasts(today: dt.date, now: dt.datetime, days: list[dict], offlin
     for lead in LEADS:
         valid = (today + dt.timedelta(days=lead)).isoformat()
         f = {}
-        for sid, info in STATIONS.items():
+        for sid, info in list(STATIONS.items()) + list(AWS.items()):
             table, name = info["src"]
             v = tables.get(table, {}).get(valid, {}).get(name)
             if v:
@@ -856,11 +1021,18 @@ def fill_observations(
         page = pages[e["d"][:7]]
         o: dict[str, list[float | None]] = {}
         for sid in e.get("f", STATIONS):
+            if sid not in STATIONS:
+                continue  # automatic stations (AWS) are filled by fill_aws_stations
             v = page.get(STATIONS[sid]["obs"], {}).get(d.day)
             o[sid] = v if v else [None, None]
 
         complete = sum(1 for v in o.values() if None not in v)
-        if complete < max(1, int(0.8 * len(o))):
+        # Video-bulletin days (before 6 Nov 2026): many stations were missing from Stringmeteo's
+        # data then, so the 80 % rule would never be met. Save whatever points have values
+        # (user decision, 18 Dec 2026); points without values stay empty and are not scored.
+        if e.get("src") == "video" and complete > 0:
+            pass
+        elif complete < max(1, int(0.8 * len(o))):
             print(f"{e['d']}: 24 h observations not complete yet ({complete}/{len(o)})")
             continue
 
@@ -1025,6 +1197,10 @@ def main() -> int:
         obs_error = fill_observations(today, days, args.offline, backfill_from=backfill_from)
         save_days(days)
         page_error = fill_day_page_stations(today, days, args.offline)
+        save_days(days)
+        page_error = fill_aws_stations(today, days, args.offline) or page_error
+        save_days(days)
+        page_error = fill_aws_terms(today, days, args.offline) or page_error
         save_days(days)
         obs_error = obs_error or page_error
         error = error or obs_error
