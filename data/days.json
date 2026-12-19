@@ -60,6 +60,3902 @@
   "o06_18": {}
  },
  {
+  "d": "2026-01-02",
+  "iss": "2026-01-01",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 16:29 на 01.01",
+  "capEn": "NIMH video bulletin, 16:29 on 1 Jan",
+  "f": {
+   "burgas": [
+    1,
+    9
+   ],
+   "kardzhali": [
+    -3,
+    8
+   ],
+   "montana": [
+    -5,
+    6
+   ],
+   "pleven": [
+    -2,
+    9
+   ],
+   "plovdiv": [
+    -4,
+    6
+   ],
+   "ruse": [
+    -1,
+    9
+   ],
+   "sandanski": [
+    -2,
+    6
+   ],
+   "silistra": [
+    -2,
+    7
+   ],
+   "sofia": [
+    -3,
+    5
+   ],
+   "varna": [
+    -2,
+    7
+   ],
+   "vidin": [
+    -4,
+    6
+   ],
+   "vtarnovo": [
+    -4,
+    10
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-03",
+  "iss": "2026-01-02",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:11 на 02.01",
+  "capEn": "NIMH video bulletin, 17:11 on 2 Jan",
+  "f": {
+   "burgas": [
+    5,
+    14
+   ],
+   "kardzhali": [
+    2,
+    12
+   ],
+   "montana": [
+    4,
+    11
+   ],
+   "pleven": [
+    4,
+    12
+   ],
+   "plovdiv": [
+    -1,
+    9
+   ],
+   "ruse": [
+    3,
+    12
+   ],
+   "sandanski": [
+    2,
+    10
+   ],
+   "silistra": [
+    3,
+    13
+   ],
+   "sofia": [
+    1,
+    11
+   ],
+   "varna": [
+    4,
+    14
+   ],
+   "vidin": [
+    -2,
+    6
+   ],
+   "vtarnovo": [
+    3,
+    14
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-04",
+  "iss": "2026-01-03",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:50 на 03.01",
+  "capEn": "NIMH video bulletin, 17:50 on 3 Jan",
+  "f": {
+   "burgas": [
+    6,
+    17
+   ],
+   "kardzhali": [
+    11,
+    16
+   ],
+   "montana": [
+    2,
+    6
+   ],
+   "pleven": [
+    5,
+    9
+   ],
+   "plovdiv": [
+    0,
+    13
+   ],
+   "ruse": [
+    4,
+    11
+   ],
+   "sandanski": [
+    4,
+    12
+   ],
+   "silistra": [
+    4,
+    10
+   ],
+   "sofia": [
+    5,
+    14
+   ],
+   "varna": [
+    6,
+    17
+   ],
+   "vidin": [
+    -2,
+    2
+   ],
+   "vtarnovo": [
+    6,
+    16
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-05",
+  "iss": "2026-01-04",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 18:23 на 04.01",
+  "capEn": "NIMH video bulletin, 18:23 on 4 Jan",
+  "f": {
+   "burgas": [
+    14,
+    17
+   ],
+   "kardzhali": [
+    12,
+    16
+   ],
+   "montana": [
+    -1,
+    1
+   ],
+   "pleven": [
+    1,
+    5
+   ],
+   "plovdiv": [
+    6,
+    14
+   ],
+   "ruse": [
+    2,
+    5
+   ],
+   "sandanski": [
+    7,
+    12
+   ],
+   "silistra": [
+    3,
+    8
+   ],
+   "sofia": [
+    5,
+    12
+   ],
+   "varna": [
+    7,
+    15
+   ],
+   "vidin": [
+    0,
+    2
+   ],
+   "vtarnovo": [
+    3,
+    13
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-06",
+  "iss": "2026-01-05",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:33 на 05.01",
+  "capEn": "NIMH video bulletin, 19:33 on 5 Jan",
+  "f": {
+   "burgas": [
+    9,
+    18
+   ],
+   "kardzhali": [
+    11,
+    16
+   ],
+   "montana": [
+    1,
+    2
+   ],
+   "pleven": [
+    1,
+    3
+   ],
+   "plovdiv": [
+    7,
+    17
+   ],
+   "ruse": [
+    3,
+    8
+   ],
+   "sandanski": [
+    10,
+    16
+   ],
+   "silistra": [
+    3,
+    9
+   ],
+   "sofia": [
+    5,
+    15
+   ],
+   "varna": [
+    8,
+    18
+   ],
+   "vidin": [
+    1,
+    3
+   ],
+   "vtarnovo": [
+    2,
+    8
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-07",
+  "iss": "2026-01-06",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:22 на 06.01",
+  "capEn": "NIMH video bulletin, 17:22 on 6 Jan",
+  "f": {
+   "burgas": [
+    14,
+    17
+   ],
+   "kardzhali": [
+    12,
+    18
+   ],
+   "montana": [
+    0,
+    2
+   ],
+   "pleven": [
+    1,
+    5
+   ],
+   "plovdiv": [
+    4,
+    15
+   ],
+   "ruse": [
+    5,
+    7
+   ],
+   "sandanski": [
+    11,
+    15
+   ],
+   "silistra": [
+    7,
+    13
+   ],
+   "sofia": [
+    5,
+    11
+   ],
+   "varna": [
+    10,
+    16
+   ],
+   "vidin": [
+    1,
+    3
+   ],
+   "vtarnovo": [
+    4,
+    5
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-08",
+  "iss": "2026-01-07",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:18 на 07.01",
+  "capEn": "NIMH video bulletin, 17:18 on 7 Jan",
+  "f": {
+   "burgas": [
+    15,
+    15
+   ],
+   "kardzhali": [
+    10,
+    12
+   ],
+   "montana": [
+    -1,
+    1
+   ],
+   "pleven": [
+    -2,
+    0
+   ],
+   "plovdiv": [
+    6,
+    6
+   ],
+   "ruse": [
+    1,
+    1
+   ],
+   "sandanski": [
+    7,
+    9
+   ],
+   "silistra": [
+    4,
+    5
+   ],
+   "sofia": [
+    -3,
+    -2
+   ],
+   "varna": [
+    11,
+    12
+   ],
+   "vidin": [
+    -1,
+    1
+   ],
+   "vtarnovo": [
+    1,
+    2
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-09",
+  "iss": "2026-01-08",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:22 на 08.01",
+  "capEn": "NIMH video bulletin, 19:22 on 8 Jan",
+  "f": {
+   "burgas": [
+    -3,
+    6
+   ],
+   "kardzhali": [
+    -3,
+    7
+   ],
+   "montana": [
+    -6,
+    4
+   ],
+   "pleven": [
+    -5,
+    4
+   ],
+   "plovdiv": [
+    -3,
+    7
+   ],
+   "ruse": [
+    -5,
+    2
+   ],
+   "sandanski": [
+    -2,
+    6
+   ],
+   "silistra": [
+    -5,
+    1
+   ],
+   "sofia": [
+    -8,
+    2
+   ],
+   "varna": [
+    -4,
+    5
+   ],
+   "vidin": [
+    -4,
+    4
+   ],
+   "vtarnovo": [
+    -4,
+    3
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-10",
+  "iss": "2026-01-09",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:12 на 09.01",
+  "capEn": "NIMH video bulletin, 19:12 on 9 Jan",
+  "f": {
+   "burgas": [
+    3,
+    9
+   ],
+   "kardzhali": [
+    0,
+    8
+   ],
+   "montana": [
+    0,
+    3
+   ],
+   "pleven": [
+    0,
+    5
+   ],
+   "plovdiv": [
+    -2,
+    6
+   ],
+   "ruse": [
+    0,
+    6
+   ],
+   "sandanski": [
+    1,
+    10
+   ],
+   "silistra": [
+    -1,
+    5
+   ],
+   "sofia": [
+    -3,
+    3
+   ],
+   "varna": [
+    3,
+    9
+   ],
+   "vidin": [
+    -1,
+    3
+   ],
+   "vtarnovo": [
+    1,
+    7
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-11",
+  "iss": "2026-01-10",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:16 на 10.01",
+  "capEn": "NIMH video bulletin, 17:16 on 10 Jan",
+  "f": {
+   "burgas": [
+    0,
+    3
+   ],
+   "kardzhali": [
+    1,
+    2
+   ],
+   "montana": [
+    -2,
+    0
+   ],
+   "pleven": [
+    -2,
+    -1
+   ],
+   "plovdiv": [
+    1,
+    3
+   ],
+   "ruse": [
+    -3,
+    -1
+   ],
+   "sandanski": [
+    0,
+    3
+   ],
+   "silistra": [
+    -6,
+    -4
+   ],
+   "sofia": [
+    -5,
+    -4
+   ],
+   "varna": [
+    -4,
+    0
+   ],
+   "vidin": [
+    -2,
+    0
+   ],
+   "vtarnovo": [
+    -3,
+    -2
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-12",
+  "iss": "2026-01-11",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 18:16 на 11.01",
+  "capEn": "NIMH video bulletin, 18:16 on 11 Jan",
+  "f": {
+   "botev": [
+    -20,
+    -16
+   ],
+   "burgas": [
+    -3,
+    2
+   ],
+   "cherni": [
+    -20,
+    -15
+   ],
+   "kardzhali": [
+    -6,
+    0
+   ],
+   "montana": [
+    -7,
+    -1
+   ],
+   "musala": [
+    -22,
+    -17
+   ],
+   "pleven": [
+    -6,
+    -3
+   ],
+   "plovdiv": [
+    -6,
+    2
+   ],
+   "ruse": [
+    -7,
+    -4
+   ],
+   "sandanski": [
+    -6,
+    3
+   ],
+   "shabla": [
+    -4,
+    -1
+   ],
+   "silistra": [
+    -6,
+    -3
+   ],
+   "sliven": [
+    -4,
+    0
+   ],
+   "sofia": [
+    -10,
+    -5
+   ],
+   "varna": [
+    -5,
+    -1
+   ],
+   "vidin": [
+    -5,
+    0
+   ],
+   "vratsa": [
+    -8,
+    -2
+   ],
+   "vtarnovo": [
+    -5,
+    -3
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-13",
+  "iss": "2026-01-12",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:03 на 12.01",
+  "capEn": "NIMH video bulletin, 19:03 on 12 Jan",
+  "f": {
+   "burgas": [
+    -5,
+    4
+   ],
+   "kardzhali": [
+    -6,
+    4
+   ],
+   "montana": [
+    -8,
+    1
+   ],
+   "pleven": [
+    -9,
+    1
+   ],
+   "plovdiv": [
+    -5,
+    2
+   ],
+   "ruse": [
+    -9,
+    0
+   ],
+   "sandanski": [
+    -4,
+    5
+   ],
+   "silistra": [
+    -10,
+    0
+   ],
+   "sofia": [
+    -10,
+    2
+   ],
+   "varna": [
+    -6,
+    2
+   ],
+   "vidin": [
+    -6,
+    1
+   ],
+   "vtarnovo": [
+    -8,
+    1
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-14",
+  "iss": "2026-01-13",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:38 на 13.01",
+  "capEn": "NIMH video bulletin, 17:38 on 13 Jan",
+  "f": {
+   "burgas": [
+    1,
+    6
+   ],
+   "kardzhali": [
+    -2,
+    10
+   ],
+   "montana": [
+    -2,
+    5
+   ],
+   "pleven": [
+    -1,
+    4
+   ],
+   "plovdiv": [
+    0,
+    11
+   ],
+   "ruse": [
+    -7,
+    0
+   ],
+   "sandanski": [
+    0,
+    13
+   ],
+   "silistra": [
+    -6,
+    0
+   ],
+   "sofia": [
+    -2,
+    8
+   ],
+   "varna": [
+    -2,
+    4
+   ],
+   "vidin": [
+    -2,
+    4
+   ],
+   "vtarnovo": [
+    0,
+    5
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-15",
+  "iss": "2026-01-14",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:38 на 14.01",
+  "capEn": "NIMH video bulletin, 17:38 on 14 Jan",
+  "f": {
+   "burgas": [
+    3,
+    11
+   ],
+   "kardzhali": [
+    -2,
+    11
+   ],
+   "montana": [
+    -2,
+    11
+   ],
+   "pleven": [
+    -2,
+    10
+   ],
+   "plovdiv": [
+    -1,
+    13
+   ],
+   "ruse": [
+    -3,
+    6
+   ],
+   "sandanski": [
+    0,
+    12
+   ],
+   "silistra": [
+    -4,
+    4
+   ],
+   "sofia": [
+    -1,
+    9
+   ],
+   "varna": [
+    2,
+    10
+   ],
+   "vidin": [
+    -3,
+    12
+   ],
+   "vtarnovo": [
+    0,
+    12
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-16",
+  "iss": "2026-01-15",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 18:25 на 15.01",
+  "capEn": "NIMH video bulletin, 18:25 on 15 Jan",
+  "f": {
+   "botev": [
+    -5,
+    -4
+   ],
+   "burgas": [
+    5,
+    6
+   ],
+   "cherni": [
+    -5,
+    -3
+   ],
+   "kardzhali": [
+    0,
+    7
+   ],
+   "montana": [
+    -1,
+    2
+   ],
+   "musala": [
+    -8,
+    -6
+   ],
+   "pleven": [
+    -1,
+    -1
+   ],
+   "plovdiv": [
+    1,
+    6
+   ],
+   "ruse": [
+    -2,
+    -1
+   ],
+   "sandanski": [
+    2,
+    12
+   ],
+   "shabla": [
+    2,
+    2
+   ],
+   "silistra": [
+    -3,
+    -3
+   ],
+   "sliven": [
+    2,
+    3
+   ],
+   "sofia": [
+    0,
+    8
+   ],
+   "varna": [
+    0,
+    1
+   ],
+   "vidin": [
+    -1,
+    1
+   ],
+   "vratsa": [
+    0,
+    1
+   ],
+   "vtarnovo": [
+    1,
+    2
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-17",
+  "iss": "2026-01-16",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 18:55 на 16.01",
+  "capEn": "NIMH video bulletin, 18:55 on 16 Jan",
+  "f": {
+   "burgas": [
+    -3,
+    3
+   ],
+   "kardzhali": [
+    -6,
+    1
+   ],
+   "montana": [
+    -5,
+    -3
+   ],
+   "pleven": [
+    -7,
+    -2
+   ],
+   "plovdiv": [
+    -2,
+    3
+   ],
+   "ruse": [
+    -11,
+    -5
+   ],
+   "sandanski": [
+    0,
+    4
+   ],
+   "silistra": [
+    -11,
+    -5
+   ],
+   "sofia": [
+    -2,
+    3
+   ],
+   "varna": [
+    -6,
+    -1
+   ],
+   "vidin": [
+    -4,
+    -1
+   ],
+   "vtarnovo": [
+    -7,
+    0
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-18",
+  "iss": "2026-01-17",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:31 на 17.01",
+  "capEn": "NIMH video bulletin, 19:31 on 17 Jan",
+  "f": {
+   "burgas": [
+    -6,
+    -1
+   ],
+   "kardzhali": [
+    -7,
+    -1
+   ],
+   "montana": [
+    -7,
+    -4
+   ],
+   "pleven": [
+    -10,
+    -5
+   ],
+   "plovdiv": [
+    -4,
+    1
+   ],
+   "ruse": [
+    -11,
+    -5
+   ],
+   "sandanski": [
+    -1,
+    3
+   ],
+   "silistra": [
+    -11,
+    -6
+   ],
+   "sofia": [
+    -7,
+    -1
+   ],
+   "varna": [
+    -7,
+    -4
+   ],
+   "vidin": [
+    -7,
+    -3
+   ],
+   "vtarnovo": [
+    -9,
+    -5
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-19",
+  "iss": "2026-01-18",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:56 на 18.01",
+  "capEn": "NIMH video bulletin, 17:56 on 18 Jan",
+  "f": {
+   "burgas": [
+    -6,
+    0
+   ],
+   "kardzhali": [
+    -8,
+    -1
+   ],
+   "montana": [
+    -9,
+    -3
+   ],
+   "pleven": [
+    -9,
+    -5
+   ],
+   "plovdiv": [
+    -8,
+    0
+   ],
+   "ruse": [
+    -11,
+    -6
+   ],
+   "sandanski": [
+    -3,
+    4
+   ],
+   "silistra": [
+    -10,
+    -6
+   ],
+   "sofia": [
+    -10,
+    -1
+   ],
+   "varna": [
+    -9,
+    -1
+   ],
+   "vidin": [
+    -9,
+    -2
+   ],
+   "vtarnovo": [
+    -10,
+    -5
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-20",
+  "iss": "2026-01-19",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 18:57 на 19.01",
+  "capEn": "NIMH video bulletin, 18:57 on 19 Jan",
+  "f": {
+   "burgas": [
+    -6,
+    4
+   ],
+   "kardzhali": [
+    -6,
+    -1
+   ],
+   "montana": [
+    -10,
+    -1
+   ],
+   "pleven": [
+    -10,
+    -2
+   ],
+   "plovdiv": [
+    -6,
+    3
+   ],
+   "ruse": [
+    -11,
+    -2
+   ],
+   "sandanski": [
+    -3,
+    6
+   ],
+   "silistra": [
+    -10,
+    -1
+   ],
+   "sofia": [
+    -9,
+    1
+   ],
+   "varna": [
+    -6,
+    3
+   ],
+   "vidin": [
+    -12,
+    0
+   ],
+   "vtarnovo": [
+    -10,
+    2
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-21",
+  "iss": "2026-01-20",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:23 на 20.01",
+  "capEn": "NIMH video bulletin, 17:23 on 20 Jan",
+  "f": {
+   "burgas": [
+    -3,
+    7
+   ],
+   "kardzhali": [
+    -6,
+    2
+   ],
+   "montana": [
+    -9,
+    0
+   ],
+   "pleven": [
+    -10,
+    -1
+   ],
+   "plovdiv": [
+    -6,
+    2
+   ],
+   "ruse": [
+    -11,
+    1
+   ],
+   "sandanski": [
+    -3,
+    4
+   ],
+   "silistra": [
+    -10,
+    2
+   ],
+   "sofia": [
+    -9,
+    0
+   ],
+   "varna": [
+    -5,
+    5
+   ],
+   "vidin": [
+    -13,
+    1
+   ],
+   "vtarnovo": [
+    -10,
+    3
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-22",
+  "iss": "2026-01-21",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:40 на 21.01",
+  "capEn": "NIMH video bulletin, 17:40 on 21 Jan",
+  "f": {
+   "burgas": [
+    6,
+    9
+   ],
+   "kardzhali": [
+    -1,
+    1
+   ],
+   "montana": [
+    -5,
+    2
+   ],
+   "pleven": [
+    -5,
+    1
+   ],
+   "plovdiv": [
+    -2,
+    3
+   ],
+   "ruse": [
+    -3,
+    1
+   ],
+   "sandanski": [
+    1,
+    8
+   ],
+   "silistra": [
+    -1,
+    3
+   ],
+   "sofia": [
+    -2,
+    6
+   ],
+   "varna": [
+    5,
+    7
+   ],
+   "vidin": [
+    -4,
+    2
+   ],
+   "vtarnovo": [
+    -2,
+    1
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-23",
+  "iss": "2026-01-22",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:04 на 22.01",
+  "capEn": "NIMH video bulletin, 19:04 on 22 Jan",
+  "f": {
+   "burgas": [
+    3,
+    7
+   ],
+   "kardzhali": [
+    0,
+    6
+   ],
+   "montana": [
+    -4,
+    1
+   ],
+   "pleven": [
+    -4,
+    1
+   ],
+   "plovdiv": [
+    -2,
+    5
+   ],
+   "ruse": [
+    -4,
+    0
+   ],
+   "sandanski": [
+    1,
+    10
+   ],
+   "silistra": [
+    -1,
+    2
+   ],
+   "sofia": [
+    -1,
+    8
+   ],
+   "varna": [
+    2,
+    6
+   ],
+   "vidin": [
+    -1,
+    2
+   ],
+   "vtarnovo": [
+    -4,
+    2
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-24",
+  "iss": "2026-01-23",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:10 на 23.01",
+  "capEn": "NIMH video bulletin, 19:10 on 23 Jan",
+  "f": {
+   "burgas": [
+    4,
+    8
+   ],
+   "kardzhali": [
+    0,
+    5
+   ],
+   "montana": [
+    -2,
+    2
+   ],
+   "pleven": [
+    -2,
+    2
+   ],
+   "plovdiv": [
+    -1,
+    3
+   ],
+   "ruse": [
+    0,
+    2
+   ],
+   "sandanski": [
+    3,
+    6
+   ],
+   "silistra": [
+    0,
+    3
+   ],
+   "sofia": [
+    0,
+    4
+   ],
+   "varna": [
+    3,
+    7
+   ],
+   "vidin": [
+    0,
+    2
+   ],
+   "vtarnovo": [
+    -3,
+    3
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-25",
+  "iss": "2026-01-24",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 16:53 на 24.01",
+  "capEn": "NIMH video bulletin, 16:53 on 24 Jan",
+  "f": {
+   "burgas": [
+    4,
+    12
+   ],
+   "kardzhali": [
+    2,
+    12
+   ],
+   "montana": [
+    -2,
+    2
+   ],
+   "pleven": [
+    -1,
+    4
+   ],
+   "plovdiv": [
+    0,
+    5
+   ],
+   "ruse": [
+    0,
+    5
+   ],
+   "sandanski": [
+    4,
+    12
+   ],
+   "silistra": [
+    0,
+    5
+   ],
+   "sofia": [
+    -1,
+    6
+   ],
+   "varna": [
+    4,
+    11
+   ],
+   "vidin": [
+    0,
+    2
+   ],
+   "vtarnovo": [
+    -2,
+    10
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-26",
+  "iss": "2026-01-25",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:42 на 25.01",
+  "capEn": "NIMH video bulletin, 17:42 on 25 Jan",
+  "f": {
+   "burgas": [
+    9,
+    12
+   ],
+   "kardzhali": [
+    8,
+    12
+   ],
+   "montana": [
+    -1,
+    3
+   ],
+   "pleven": [
+    1,
+    7
+   ],
+   "plovdiv": [
+    4,
+    12
+   ],
+   "ruse": [
+    4,
+    13
+   ],
+   "sandanski": [
+    8,
+    12
+   ],
+   "silistra": [
+    4,
+    12
+   ],
+   "sofia": [
+    2,
+    7
+   ],
+   "varna": [
+    7,
+    9
+   ],
+   "vidin": [
+    0,
+    3
+   ],
+   "vtarnovo": [
+    8,
+    14
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-27",
+  "iss": "2026-01-26",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:37 на 26.01",
+  "capEn": "NIMH video bulletin, 19:37 on 26 Jan",
+  "f": {
+   "burgas": [
+    8,
+    10
+   ],
+   "kardzhali": [
+    5,
+    8
+   ],
+   "montana": [
+    -2,
+    3
+   ],
+   "pleven": [
+    2,
+    5
+   ],
+   "plovdiv": [
+    6,
+    8
+   ],
+   "ruse": [
+    3,
+    6
+   ],
+   "sandanski": [
+    2,
+    7
+   ],
+   "silistra": [
+    3,
+    8
+   ],
+   "sofia": [
+    2,
+    4
+   ],
+   "varna": [
+    7,
+    11
+   ],
+   "vidin": [
+    2,
+    5
+   ],
+   "vtarnovo": [
+    2,
+    6
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-28",
+  "iss": "2026-01-27",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:27 на 27.01",
+  "capEn": "NIMH video bulletin, 19:27 on 27 Jan",
+  "f": {
+   "botev": [
+    -6,
+    -2
+   ],
+   "burgas": [
+    6,
+    13
+   ],
+   "cherni": [
+    -6,
+    -2
+   ],
+   "kardzhali": [
+    1,
+    11
+   ],
+   "montana": [
+    -3,
+    10
+   ],
+   "musala": [
+    -10,
+    -4
+   ],
+   "pleven": [
+    -1,
+    12
+   ],
+   "plovdiv": [
+    0,
+    10
+   ],
+   "ruse": [
+    0,
+    13
+   ],
+   "sandanski": [
+    2,
+    12
+   ],
+   "shabla": [
+    4,
+    9
+   ],
+   "silistra": [
+    3,
+    12
+   ],
+   "sliven": [
+    2,
+    10
+   ],
+   "sofia": [
+    -2,
+    9
+   ],
+   "varna": [
+    5,
+    11
+   ],
+   "vidin": [
+    -2,
+    8
+   ],
+   "vratsa": [
+    -2,
+    10
+   ],
+   "vtarnovo": [
+    0,
+    15
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-29",
+  "iss": "2026-01-28",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:26 на 28.01",
+  "capEn": "NIMH video bulletin, 19:26 on 28 Jan",
+  "f": {
+   "botev": [
+    -5,
+    -2
+   ],
+   "burgas": [
+    8,
+    13
+   ],
+   "cherni": [
+    -6,
+    -2
+   ],
+   "kardzhali": [
+    8,
+    12
+   ],
+   "montana": [
+    -1,
+    6
+   ],
+   "musala": [
+    -10,
+    -5
+   ],
+   "pleven": [
+    2,
+    10
+   ],
+   "plovdiv": [
+    3,
+    9
+   ],
+   "ruse": [
+    2,
+    12
+   ],
+   "sandanski": [
+    5,
+    10
+   ],
+   "shabla": [
+    7,
+    10
+   ],
+   "silistra": [
+    5,
+    14
+   ],
+   "sliven": [
+    7,
+    11
+   ],
+   "sofia": [
+    2,
+    7
+   ],
+   "varna": [
+    7,
+    11
+   ],
+   "vidin": [
+    -1,
+    5
+   ],
+   "vratsa": [
+    2,
+    7
+   ],
+   "vtarnovo": [
+    4,
+    13
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-30",
+  "iss": "2026-01-29",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:23 на 29.01",
+  "capEn": "NIMH video bulletin, 17:23 on 29 Jan",
+  "f": {
+   "burgas": [
+    6,
+    10
+   ],
+   "kardzhali": [
+    6,
+    9
+   ],
+   "montana": [
+    1,
+    5
+   ],
+   "pleven": [
+    0,
+    5
+   ],
+   "plovdiv": [
+    6,
+    8
+   ],
+   "ruse": [
+    1,
+    5
+   ],
+   "sandanski": [
+    4,
+    10
+   ],
+   "silistra": [
+    1,
+    4
+   ],
+   "sofia": [
+    1,
+    4
+   ],
+   "varna": [
+    5,
+    9
+   ],
+   "vidin": [
+    1,
+    6
+   ],
+   "vtarnovo": [
+    2,
+    4
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-01-31",
+  "iss": "2026-01-30",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:39 на 30.01",
+  "capEn": "NIMH video bulletin, 17:39 on 30 Jan",
+  "f": {
+   "burgas": [
+    2,
+    5
+   ],
+   "kardzhali": [
+    3,
+    6
+   ],
+   "montana": [
+    2,
+    5
+   ],
+   "pleven": [
+    2,
+    4
+   ],
+   "plovdiv": [
+    3,
+    7
+   ],
+   "ruse": [
+    0,
+    2
+   ],
+   "sandanski": [
+    3,
+    9
+   ],
+   "silistra": [
+    -1,
+    1
+   ],
+   "sofia": [
+    1,
+    5
+   ],
+   "varna": [
+    0,
+    5
+   ],
+   "vidin": [
+    1,
+    5
+   ],
+   "vtarnovo": [
+    2,
+    5
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-01",
+  "iss": "2026-01-31",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:56 на 31.01",
+  "capEn": "NIMH video bulletin, 19:56 on 31 Jan",
+  "f": {
+   "burgas": [
+    0,
+    2
+   ],
+   "kardzhali": [
+    0,
+    2
+   ],
+   "montana": [
+    -2,
+    -1
+   ],
+   "pleven": [
+    -2,
+    -1
+   ],
+   "plovdiv": [
+    1,
+    3
+   ],
+   "ruse": [
+    -3,
+    -1
+   ],
+   "sandanski": [
+    4,
+    6
+   ],
+   "silistra": [
+    -5,
+    -3
+   ],
+   "sofia": [
+    0,
+    1
+   ],
+   "varna": [
+    -2,
+    1
+   ],
+   "vidin": [
+    -2,
+    -1
+   ],
+   "vtarnovo": [
+    0,
+    2
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-02",
+  "iss": "2026-02-01",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 18:04 на 01.02",
+  "capEn": "NIMH video bulletin, 18:04 on 1 Feb",
+  "f": {
+   "burgas": [
+    0,
+    2
+   ],
+   "kardzhali": [
+    -2,
+    0
+   ],
+   "montana": [
+    -7,
+    -4
+   ],
+   "pleven": [
+    -6,
+    -4
+   ],
+   "plovdiv": [
+    -2,
+    0
+   ],
+   "ruse": [
+    -6,
+    -6
+   ],
+   "sandanski": [
+    2,
+    8
+   ],
+   "silistra": [
+    -7,
+    -6
+   ],
+   "sofia": [
+    -4,
+    2
+   ],
+   "varna": [
+    -2,
+    1
+   ],
+   "vidin": [
+    -6,
+    -3
+   ],
+   "vtarnovo": [
+    -6,
+    -4
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-03",
+  "iss": "2026-02-02",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:05 на 02.02",
+  "capEn": "NIMH video bulletin, 17:05 on 2 Feb",
+  "f": {
+   "burgas": [
+    -8,
+    0
+   ],
+   "kardzhali": [
+    -6,
+    0
+   ],
+   "montana": [
+    -9,
+    -4
+   ],
+   "pleven": [
+    -10,
+    -4
+   ],
+   "plovdiv": [
+    -5,
+    -1
+   ],
+   "ruse": [
+    -10,
+    -3
+   ],
+   "sandanski": [
+    0,
+    7
+   ],
+   "silistra": [
+    -11,
+    -3
+   ],
+   "sofia": [
+    -8,
+    0
+   ],
+   "varna": [
+    -8,
+    -1
+   ],
+   "vidin": [
+    -8,
+    -3
+   ],
+   "vtarnovo": [
+    -10,
+    -2
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-04",
+  "iss": "2026-02-03",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:39 на 03.02",
+  "capEn": "NIMH video bulletin, 19:39 on 3 Feb",
+  "f": {
+   "botev": [
+    -5,
+    0
+   ],
+   "burgas": [
+    2,
+    7
+   ],
+   "cherni": [
+    -4,
+    0
+   ],
+   "kardzhali": [
+    1,
+    5
+   ],
+   "montana": [
+    -6,
+    -2
+   ],
+   "musala": [
+    -7,
+    -3
+   ],
+   "pleven": [
+    -8,
+    -1
+   ],
+   "plovdiv": [
+    -2,
+    3
+   ],
+   "ruse": [
+    -6,
+    2
+   ],
+   "sandanski": [
+    4,
+    10
+   ],
+   "shabla": [
+    -2,
+    6
+   ],
+   "silistra": [
+    -4,
+    6
+   ],
+   "sliven": [
+    -1,
+    4
+   ],
+   "sofia": [
+    -1,
+    3
+   ],
+   "varna": [
+    -1,
+    6
+   ],
+   "vidin": [
+    -5,
+    -1
+   ],
+   "vratsa": [
+    -6,
+    0
+   ],
+   "vtarnovo": [
+    -5,
+    2
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-05",
+  "iss": "2026-02-04",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:20 на 04.02",
+  "capEn": "NIMH video bulletin, 19:20 on 4 Feb",
+  "f": {
+   "burgas": [
+    4,
+    8
+   ],
+   "kardzhali": [
+    2,
+    9
+   ],
+   "montana": [
+    -5,
+    0
+   ],
+   "pleven": [
+    -5,
+    1
+   ],
+   "plovdiv": [
+    1,
+    6
+   ],
+   "ruse": [
+    -3,
+    7
+   ],
+   "sandanski": [
+    5,
+    11
+   ],
+   "silistra": [
+    -2,
+    9
+   ],
+   "sofia": [
+    -2,
+    5
+   ],
+   "varna": [
+    3,
+    7
+   ],
+   "vidin": [
+    -5,
+    0
+   ],
+   "vtarnovo": [
+    -5,
+    2
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-06",
+  "iss": "2026-02-05",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:59 на 05.02",
+  "capEn": "NIMH video bulletin, 19:59 on 5 Feb",
+  "f": {
+   "burgas": [
+    7,
+    11
+   ],
+   "kardzhali": [
+    5,
+    12
+   ],
+   "montana": [
+    -2,
+    3
+   ],
+   "pleven": [
+    -1,
+    4
+   ],
+   "plovdiv": [
+    3,
+    9
+   ],
+   "ruse": [
+    1,
+    4
+   ],
+   "sandanski": [
+    4,
+    13
+   ],
+   "silistra": [
+    2,
+    7
+   ],
+   "sofia": [
+    1,
+    9
+   ],
+   "varna": [
+    6,
+    10
+   ],
+   "vidin": [
+    -1,
+    3
+   ],
+   "vtarnovo": [
+    1,
+    9
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-07",
+  "iss": "2026-02-06",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:41 на 06.02",
+  "capEn": "NIMH video bulletin, 17:41 on 6 Feb",
+  "f": {
+   "burgas": [
+    7,
+    12
+   ],
+   "kardzhali": [
+    5,
+    13
+   ],
+   "montana": [
+    1,
+    7
+   ],
+   "pleven": [
+    1,
+    5
+   ],
+   "plovdiv": [
+    2,
+    13
+   ],
+   "ruse": [
+    1,
+    6
+   ],
+   "sandanski": [
+    7,
+    17
+   ],
+   "silistra": [
+    3,
+    8
+   ],
+   "sofia": [
+    4,
+    11
+   ],
+   "varna": [
+    7,
+    12
+   ],
+   "vidin": [
+    2,
+    8
+   ],
+   "vtarnovo": [
+    2,
+    9
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-08",
+  "iss": "2026-02-07",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:39 на 07.02",
+  "capEn": "NIMH video bulletin, 17:39 on 7 Feb",
+  "f": {
+   "botev": [
+    -5,
+    -3
+   ],
+   "burgas": [
+    6,
+    8
+   ],
+   "cherni": [
+    -4,
+    -2
+   ],
+   "kardzhali": [
+    3,
+    11
+   ],
+   "montana": [
+    2,
+    12
+   ],
+   "musala": [
+    -9,
+    -5
+   ],
+   "pleven": [
+    2,
+    11
+   ],
+   "plovdiv": [
+    4,
+    14
+   ],
+   "ruse": [
+    2,
+    8
+   ],
+   "sandanski": [
+    6,
+    14
+   ],
+   "shabla": [
+    3,
+    7
+   ],
+   "silistra": [
+    1,
+    7
+   ],
+   "sliven": [
+    6,
+    12
+   ],
+   "sofia": [
+    2,
+    10
+   ],
+   "varna": [
+    5,
+    9
+   ],
+   "vidin": [
+    3,
+    13
+   ],
+   "vratsa": [
+    2,
+    9
+   ],
+   "vtarnovo": [
+    3,
+    12
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-09",
+  "iss": "2026-02-08",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 14:52 на 08.02",
+  "capEn": "NIMH video bulletin, 14:52 on 8 Feb",
+  "f": {
+   "burgas": [
+    4,
+    5
+   ],
+   "kardzhali": [
+    3,
+    8
+   ],
+   "montana": [
+    1,
+    3
+   ],
+   "pleven": [
+    1,
+    4
+   ],
+   "plovdiv": [
+    4,
+    8
+   ],
+   "ruse": [
+    1,
+    3
+   ],
+   "sandanski": [
+    4,
+    9
+   ],
+   "silistra": [
+    1,
+    3
+   ],
+   "sofia": [
+    2,
+    7
+   ],
+   "varna": [
+    3,
+    5
+   ],
+   "vidin": [
+    1,
+    4
+   ],
+   "vtarnovo": [
+    2,
+    7
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-10",
+  "iss": "2026-02-09",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:21 на 09.02",
+  "capEn": "NIMH video bulletin, 19:21 on 9 Feb",
+  "f": {
+   "burgas": [
+    4,
+    7
+   ],
+   "kardzhali": [
+    1,
+    4
+   ],
+   "montana": [
+    -2,
+    1
+   ],
+   "pleven": [
+    -2,
+    3
+   ],
+   "plovdiv": [
+    1,
+    5
+   ],
+   "ruse": [
+    -3,
+    5
+   ],
+   "sandanski": [
+    5,
+    10
+   ],
+   "silistra": [
+    -4,
+    5
+   ],
+   "sofia": [
+    -2,
+    3
+   ],
+   "varna": [
+    3,
+    6
+   ],
+   "vidin": [
+    -2,
+    1
+   ],
+   "vtarnovo": [
+    1,
+    7
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-11",
+  "iss": "2026-02-10",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 20:24 на 10.02",
+  "capEn": "NIMH video bulletin, 20:24 on 10 Feb",
+  "f": {
+   "burgas": [
+    2,
+    8
+   ],
+   "kardzhali": [
+    -1,
+    9
+   ],
+   "montana": [
+    -3,
+    0
+   ],
+   "pleven": [
+    -3,
+    5
+   ],
+   "plovdiv": [
+    0,
+    8
+   ],
+   "ruse": [
+    -1,
+    8
+   ],
+   "sandanski": [
+    4,
+    9
+   ],
+   "silistra": [
+    -1,
+    8
+   ],
+   "sofia": [
+    -2,
+    7
+   ],
+   "varna": [
+    2,
+    8
+   ],
+   "vidin": [
+    -2,
+    1
+   ],
+   "vtarnovo": [
+    -2,
+    8
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-12",
+  "iss": "2026-02-11",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:57 на 11.02",
+  "capEn": "NIMH video bulletin, 17:57 on 11 Feb",
+  "f": {
+   "burgas": [
+    6,
+    8
+   ],
+   "kardzhali": [
+    4,
+    7
+   ],
+   "montana": [
+    -1,
+    7
+   ],
+   "pleven": [
+    0,
+    9
+   ],
+   "plovdiv": [
+    3,
+    7
+   ],
+   "ruse": [
+    1,
+    9
+   ],
+   "sandanski": [
+    6,
+    14
+   ],
+   "silistra": [
+    2,
+    12
+   ],
+   "sofia": [
+    0,
+    10
+   ],
+   "varna": [
+    3,
+    8
+   ],
+   "vidin": [
+    -1,
+    7
+   ],
+   "vtarnovo": [
+    2,
+    10
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-13",
+  "iss": "2026-02-12",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:19 на 12.02",
+  "capEn": "NIMH video bulletin, 17:19 on 12 Feb",
+  "f": {
+   "burgas": [
+    4,
+    9
+   ],
+   "kardzhali": [
+    3,
+    8
+   ],
+   "montana": [
+    0,
+    6
+   ],
+   "pleven": [
+    1,
+    5
+   ],
+   "plovdiv": [
+    3,
+    8
+   ],
+   "ruse": [
+    1,
+    6
+   ],
+   "sandanski": [
+    6,
+    11
+   ],
+   "silistra": [
+    2,
+    7
+   ],
+   "sofia": [
+    2,
+    7
+   ],
+   "varna": [
+    4,
+    9
+   ],
+   "vidin": [
+    0,
+    8
+   ],
+   "vtarnovo": [
+    0,
+    6
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-14",
+  "iss": "2026-02-13",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:19 на 13.02",
+  "capEn": "NIMH video bulletin, 19:19 on 13 Feb",
+  "f": {
+   "burgas": [
+    6,
+    14
+   ],
+   "kardzhali": [
+    2,
+    14
+   ],
+   "montana": [
+    1,
+    13
+   ],
+   "pleven": [
+    3,
+    14
+   ],
+   "plovdiv": [
+    5,
+    14
+   ],
+   "ruse": [
+    3,
+    14
+   ],
+   "sandanski": [
+    4,
+    14
+   ],
+   "silistra": [
+    2,
+    15
+   ],
+   "sofia": [
+    1,
+    11
+   ],
+   "varna": [
+    6,
+    15
+   ],
+   "vidin": [
+    3,
+    11
+   ],
+   "vtarnovo": [
+    3,
+    15
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-15",
+  "iss": "2026-02-14",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 18:15 на 14.02",
+  "capEn": "NIMH video bulletin, 18:15 on 14 Feb",
+  "f": {
+   "burgas": [
+    8,
+    16
+   ],
+   "kardzhali": [
+    9,
+    15
+   ],
+   "montana": [
+    5,
+    11
+   ],
+   "pleven": [
+    5,
+    13
+   ],
+   "plovdiv": [
+    7,
+    17
+   ],
+   "ruse": [
+    8,
+    16
+   ],
+   "sandanski": [
+    8,
+    17
+   ],
+   "silistra": [
+    8,
+    17
+   ],
+   "sofia": [
+    5,
+    13
+   ],
+   "varna": [
+    8,
+    14
+   ],
+   "vidin": [
+    5,
+    12
+   ],
+   "vtarnovo": [
+    10,
+    16
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-16",
+  "iss": "2026-02-15",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:19 на 15.02",
+  "capEn": "NIMH video bulletin, 19:19 on 15 Feb",
+  "f": {
+   "burgas": [
+    5,
+    7
+   ],
+   "kardzhali": [
+    5,
+    12
+   ],
+   "montana": [
+    0,
+    8
+   ],
+   "pleven": [
+    1,
+    9
+   ],
+   "plovdiv": [
+    3,
+    12
+   ],
+   "ruse": [
+    2,
+    9
+   ],
+   "sandanski": [
+    5,
+    13
+   ],
+   "silistra": [
+    2,
+    9
+   ],
+   "sofia": [
+    -1,
+    8
+   ],
+   "varna": [
+    6,
+    8
+   ],
+   "vidin": [
+    1,
+    8
+   ],
+   "vtarnovo": [
+    2,
+    9
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-17",
+  "iss": "2026-02-16",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:36 на 16.02",
+  "capEn": "NIMH video bulletin, 19:36 on 16 Feb",
+  "f": {
+   "botev": [
+    -6,
+    -4
+   ],
+   "burgas": [
+    6,
+    9
+   ],
+   "cherni": [
+    -4,
+    -3
+   ],
+   "kardzhali": [
+    5,
+    11
+   ],
+   "montana": [
+    1,
+    2
+   ],
+   "musala": [
+    -10,
+    -6
+   ],
+   "pleven": [
+    1,
+    5
+   ],
+   "plovdiv": [
+    5,
+    9
+   ],
+   "ruse": [
+    1,
+    5
+   ],
+   "sandanski": [
+    6,
+    9
+   ],
+   "shabla": [
+    3,
+    8
+   ],
+   "silistra": [
+    2,
+    4
+   ],
+   "sliven": [
+    4,
+    10
+   ],
+   "sofia": [
+    2,
+    5
+   ],
+   "varna": [
+    4,
+    7
+   ],
+   "vidin": [
+    0,
+    2
+   ],
+   "vratsa": [
+    1,
+    2
+   ],
+   "vtarnovo": [
+    3,
+    10
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-18",
+  "iss": "2026-02-17",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 16:46 на 17.02",
+  "capEn": "NIMH video bulletin, 16:46 on 17 Feb",
+  "f": {
+   "burgas": [
+    2,
+    5
+   ],
+   "kardzhali": [
+    1,
+    7
+   ],
+   "montana": [
+    0,
+    6
+   ],
+   "pleven": [
+    0,
+    5
+   ],
+   "plovdiv": [
+    2,
+    8
+   ],
+   "ruse": [
+    -1,
+    3
+   ],
+   "sandanski": [
+    2,
+    7
+   ],
+   "silistra": [
+    -2,
+    1
+   ],
+   "sofia": [
+    -1,
+    3
+   ],
+   "varna": [
+    2,
+    4
+   ],
+   "vidin": [
+    2,
+    5
+   ],
+   "vtarnovo": [
+    -1,
+    4
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-19",
+  "iss": "2026-02-18",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:05 на 18.02",
+  "capEn": "NIMH video bulletin, 19:05 on 18 Feb",
+  "f": {
+   "burgas": [
+    2,
+    9
+   ],
+   "kardzhali": [
+    0,
+    11
+   ],
+   "montana": [
+    -2,
+    11
+   ],
+   "pleven": [
+    -4,
+    7
+   ],
+   "plovdiv": [
+    0,
+    11
+   ],
+   "ruse": [
+    -4,
+    6
+   ],
+   "sandanski": [
+    0,
+    12
+   ],
+   "silistra": [
+    -6,
+    5
+   ],
+   "sofia": [
+    -4,
+    8
+   ],
+   "varna": [
+    -1,
+    8
+   ],
+   "vidin": [
+    -1,
+    10
+   ],
+   "vtarnovo": [
+    -5,
+    6
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-20",
+  "iss": "2026-02-19",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:08 на 19.02",
+  "capEn": "NIMH video bulletin, 19:08 on 19 Feb",
+  "f": {
+   "burgas": [
+    4,
+    12
+   ],
+   "kardzhali": [
+    4,
+    14
+   ],
+   "montana": [
+    1,
+    6
+   ],
+   "pleven": [
+    1,
+    10
+   ],
+   "plovdiv": [
+    0,
+    13
+   ],
+   "ruse": [
+    0,
+    11
+   ],
+   "sandanski": [
+    3,
+    11
+   ],
+   "silistra": [
+    0,
+    12
+   ],
+   "sofia": [
+    1,
+    10
+   ],
+   "varna": [
+    3,
+    9
+   ],
+   "vidin": [
+    0,
+    5
+   ],
+   "vtarnovo": [
+    0,
+    12
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-21",
+  "iss": "2026-02-20",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 18:12 на 20.02",
+  "capEn": "NIMH video bulletin, 18:12 on 20 Feb",
+  "f": {
+   "botev": [
+    -9,
+    -6
+   ],
+   "burgas": [
+    5,
+    6
+   ],
+   "cherni": [
+    -8,
+    -7
+   ],
+   "kardzhali": [
+    6,
+    6
+   ],
+   "montana": [
+    -2,
+    -1
+   ],
+   "musala": [
+    -10,
+    -8
+   ],
+   "pleven": [
+    -2,
+    -2
+   ],
+   "plovdiv": [
+    4,
+    4
+   ],
+   "ruse": [
+    -3,
+    -2
+   ],
+   "sandanski": [
+    3,
+    8
+   ],
+   "shabla": [
+    3,
+    5
+   ],
+   "silistra": [
+    -3,
+    -3
+   ],
+   "sliven": [
+    5,
+    5
+   ],
+   "sofia": [
+    -1,
+    0
+   ],
+   "varna": [
+    2,
+    5
+   ],
+   "vidin": [
+    -1,
+    0
+   ],
+   "vratsa": [
+    -2,
+    -2
+   ],
+   "vtarnovo": [
+    -1,
+    0
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-22",
+  "iss": "2026-02-21",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:50 на 21.02",
+  "capEn": "NIMH video bulletin, 17:50 on 21 Feb",
+  "f": {
+   "burgas": [
+    0,
+    6
+   ],
+   "kardzhali": [
+    -3,
+    6
+   ],
+   "montana": [
+    -2,
+    7
+   ],
+   "pleven": [
+    -3,
+    4
+   ],
+   "plovdiv": [
+    -1,
+    6
+   ],
+   "ruse": [
+    -4,
+    2
+   ],
+   "sandanski": [
+    1,
+    10
+   ],
+   "silistra": [
+    -3,
+    2
+   ],
+   "sofia": [
+    -3,
+    5
+   ],
+   "varna": [
+    -1,
+    6
+   ],
+   "vidin": [
+    -1,
+    8
+   ],
+   "vtarnovo": [
+    -4,
+    3
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-23",
+  "iss": "2026-02-22",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 15:45 на 22.02",
+  "capEn": "NIMH video bulletin, 15:45 on 22 Feb",
+  "f": {
+   "burgas": [
+    1,
+    9
+   ],
+   "kardzhali": [
+    -1,
+    10
+   ],
+   "montana": [
+    -2,
+    13
+   ],
+   "pleven": [
+    -1,
+    10
+   ],
+   "plovdiv": [
+    0,
+    13
+   ],
+   "ruse": [
+    -2,
+    6
+   ],
+   "sandanski": [
+    3,
+    12
+   ],
+   "silistra": [
+    -1,
+    6
+   ],
+   "sofia": [
+    -3,
+    10
+   ],
+   "varna": [
+    1,
+    9
+   ],
+   "vidin": [
+    0,
+    12
+   ],
+   "vtarnovo": [
+    -2,
+    9
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-24",
+  "iss": "2026-02-23",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 18:15 на 23.02",
+  "capEn": "NIMH video bulletin, 18:15 on 23 Feb",
+  "f": {
+   "burgas": [
+    6,
+    12
+   ],
+   "kardzhali": [
+    2,
+    13
+   ],
+   "montana": [
+    3,
+    12
+   ],
+   "pleven": [
+    6,
+    12
+   ],
+   "plovdiv": [
+    5,
+    17
+   ],
+   "ruse": [
+    -1,
+    7
+   ],
+   "sandanski": [
+    5,
+    16
+   ],
+   "silistra": [
+    2,
+    10
+   ],
+   "sofia": [
+    2,
+    12
+   ],
+   "varna": [
+    6,
+    10
+   ],
+   "vidin": [
+    5,
+    11
+   ],
+   "vtarnovo": [
+    2,
+    11
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-25",
+  "iss": "2026-02-24",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 18:03 на 24.02",
+  "capEn": "NIMH video bulletin, 18:03 on 24 Feb",
+  "f": {
+   "botev": [
+    -10,
+    -8
+   ],
+   "burgas": [
+    6,
+    10
+   ],
+   "cherni": [
+    -10,
+    -7
+   ],
+   "kardzhali": [
+    4,
+    11
+   ],
+   "montana": [
+    3,
+    12
+   ],
+   "musala": [
+    -14,
+    -11
+   ],
+   "pleven": [
+    3,
+    12
+   ],
+   "plovdiv": [
+    6,
+    13
+   ],
+   "ruse": [
+    2,
+    10
+   ],
+   "sandanski": [
+    4,
+    13
+   ],
+   "shabla": [
+    3,
+    8
+   ],
+   "silistra": [
+    2,
+    7
+   ],
+   "sliven": [
+    4,
+    9
+   ],
+   "sofia": [
+    2,
+    8
+   ],
+   "varna": [
+    4,
+    9
+   ],
+   "vidin": [
+    4,
+    12
+   ],
+   "vratsa": [
+    3,
+    10
+   ],
+   "vtarnovo": [
+    5,
+    11
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-26",
+  "iss": "2026-02-25",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:06 на 25.02",
+  "capEn": "NIMH video bulletin, 19:06 on 25 Feb",
+  "f": {
+   "burgas": [
+    3,
+    7
+   ],
+   "kardzhali": [
+    1,
+    7
+   ],
+   "montana": [
+    0,
+    10
+   ],
+   "pleven": [
+    0,
+    10
+   ],
+   "plovdiv": [
+    3,
+    10
+   ],
+   "ruse": [
+    0,
+    7
+   ],
+   "sandanski": [
+    2,
+    12
+   ],
+   "silistra": [
+    -1,
+    6
+   ],
+   "sofia": [
+    0,
+    7
+   ],
+   "varna": [
+    2,
+    10
+   ],
+   "vidin": [
+    -1,
+    9
+   ],
+   "vtarnovo": [
+    1,
+    8
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-27",
+  "iss": "2026-02-26",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 19:06 на 26.02",
+  "capEn": "NIMH video bulletin, 19:06 on 26 Feb",
+  "f": {
+   "burgas": [
+    -2,
+    7
+   ],
+   "kardzhali": [
+    -1,
+    8
+   ],
+   "montana": [
+    -3,
+    9
+   ],
+   "pleven": [
+    -3,
+    8
+   ],
+   "plovdiv": [
+    -2,
+    9
+   ],
+   "ruse": [
+    -1,
+    8
+   ],
+   "sandanski": [
+    2,
+    12
+   ],
+   "silistra": [
+    -1,
+    8
+   ],
+   "sofia": [
+    -2,
+    9
+   ],
+   "varna": [
+    -3,
+    6
+   ],
+   "vidin": [
+    -2,
+    9
+   ],
+   "vtarnovo": [
+    -3,
+    10
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-02-28",
+  "iss": "2026-02-27",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 18:43 на 27.02",
+  "capEn": "NIMH video bulletin, 18:43 on 27 Feb",
+  "f": {
+   "burgas": [
+    -1,
+    7
+   ],
+   "kardzhali": [
+    -1,
+    10
+   ],
+   "montana": [
+    -2,
+    11
+   ],
+   "pleven": [
+    -3,
+    10
+   ],
+   "plovdiv": [
+    -1,
+    12
+   ],
+   "ruse": [
+    -2,
+    9
+   ],
+   "sandanski": [
+    1,
+    15
+   ],
+   "silistra": [
+    -2,
+    9
+   ],
+   "sofia": [
+    -3,
+    11
+   ],
+   "varna": [
+    -2,
+    7
+   ],
+   "vidin": [
+    -5,
+    10
+   ],
+   "vtarnovo": [
+    -3,
+    10
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-03-01",
+  "iss": "2026-02-28",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 16:56 на 28.02",
+  "capEn": "NIMH video bulletin, 16:56 on 28 Feb",
+  "f": {
+   "botev": [
+    -7,
+    -1
+   ],
+   "burgas": [
+    1,
+    7
+   ],
+   "kardzhali": [
+    -3,
+    11
+   ],
+   "montana": [
+    -3,
+    12
+   ],
+   "musala": [
+    -9,
+    -2
+   ],
+   "pleven": [
+    -2,
+    13
+   ],
+   "plovdiv": [
+    -2,
+    13
+   ],
+   "ruse": [
+    -2,
+    12
+   ],
+   "sandanski": [
+    3,
+    16
+   ],
+   "shabla": [
+    1,
+    7
+   ],
+   "silistra": [
+    -1,
+    11
+   ],
+   "sliven": [
+    -1,
+    11
+   ],
+   "sofia": [
+    -2,
+    14
+   ],
+   "varna": [
+    1,
+    8
+   ],
+   "vidin": [
+    -5,
+    12
+   ],
+   "vratsa": [
+    -3,
+    13
+   ],
+   "vtarnovo": [
+    -4,
+    13
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-03-02",
+  "iss": "2026-03-01",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 17:51 на 01.03",
+  "capEn": "NIMH video bulletin, 17:51 on 1 Mar",
+  "f": {
+   "burgas": [
+    2,
+    9
+   ],
+   "kardzhali": [
+    -2,
+    14
+   ],
+   "montana": [
+    1,
+    5
+   ],
+   "pleven": [
+    0,
+    7
+   ],
+   "plovdiv": [
+    -4,
+    12
+   ],
+   "ruse": [
+    0,
+    9
+   ],
+   "sandanski": [
+    2,
+    17
+   ],
+   "silistra": [
+    -1,
+    8
+   ],
+   "sofia": [
+    -3,
+    15
+   ],
+   "varna": [
+    0,
+    9
+   ],
+   "vidin": [
+    1,
+    5
+   ],
+   "vtarnovo": [
+    1,
+    11
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
+  "d": "2026-03-03",
+  "iss": "2026-03-02",
+  "lead": 1,
+  "src": "video",
+  "cap": "видеобюлетин на НИМХ, 16:04 на 02.03",
+  "capEn": "NIMH video bulletin, 16:04 on 2 Mar",
+  "f": {
+   "burgas": [
+    3,
+    12
+   ],
+   "kardzhali": [
+    1,
+    12
+   ],
+   "montana": [
+    2,
+    13
+   ],
+   "pleven": [
+    3,
+    12
+   ],
+   "plovdiv": [
+    4,
+    16
+   ],
+   "ruse": [
+    1,
+    11
+   ],
+   "sandanski": [
+    6,
+    17
+   ],
+   "silistra": [
+    1,
+    11
+   ],
+   "sofia": [
+    2,
+    13
+   ],
+   "varna": [
+    3,
+    11
+   ],
+   "vidin": [
+    3,
+    13
+   ],
+   "vtarnovo": [
+    2,
+    13
+   ]
+  },
+  "o": {},
+  "o06_18": {}
+ },
+ {
   "d": "2026-03-04",
   "iss": "2026-03-03",
   "lead": 1,
