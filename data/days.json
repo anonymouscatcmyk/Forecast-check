@@ -56,8 +56,63 @@
     3
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -3.5,
+    3.1
+   ],
+   "kardzhali": [
+    -4.4,
+    3.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -5.6,
+    3.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -10.5,
+    -0.2
+   ],
+   "varna": [
+    -4.4,
+    2.9
+   ],
+   "vidin": [
+    -7.9,
+    5.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-02",
@@ -116,8 +171,63 @@
     10
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -4.1,
+    8.9
+   ],
+   "kardzhali": [
+    -4.4,
+    9.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -7.9,
+    3.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -9.9,
+    4.5
+   ],
+   "varna": [
+    -2.3,
+    9.2
+   ],
+   "vidin": [
+    -7.6,
+    4.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-03",
@@ -176,8 +286,63 @@
     14
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    2.2,
+    17.0
+   ],
+   "kardzhali": [
+    4.9,
+    14.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    0.2,
+    11.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.7,
+    14.1
+   ],
+   "varna": [
+    4.8,
+    17.2
+   ],
+   "vidin": [
+    -5.4,
+    5.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-04",
@@ -236,8 +401,63 @@
     16
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    9.2,
+    19.0
+   ],
+   "kardzhali": [
+    11.6,
+    16.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.9,
+    15.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.2,
+    16.6
+   ],
+   "varna": [
+    6.8,
+    20.4
+   ],
+   "vidin": [
+    0.5,
+    3.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-05",
@@ -296,8 +516,63 @@
     13
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    8.5,
+    16.2
+   ],
+   "kardzhali": [
+    11.6,
+    14.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    10.2,
+    14.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    7.7,
+    14.5
+   ],
+   "varna": [
+    6.0,
+    16.6
+   ],
+   "vidin": [
+    0.5,
+    2.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-06",
@@ -356,8 +631,63 @@
     8
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    10.7,
+    18.6
+   ],
+   "kardzhali": [
+    11.8,
+    16.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    10.7,
+    15.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    5.6,
+    12.8
+   ],
+   "varna": [
+    9.6,
+    15.9
+   ],
+   "vidin": [
+    1.0,
+    3.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-07",
@@ -416,8 +746,63 @@
     5
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    12.7,
+    16.4
+   ],
+   "kardzhali": [
+    11.2,
+    17.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    9.2,
+    14.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    5.5,
+    9.6
+   ],
+   "varna": [
+    10.7,
+    17.6
+   ],
+   "vidin": [
+    1.5,
+    2.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-08",
@@ -476,8 +861,63 @@
     2
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    2.1,
+    17.3
+   ],
+   "kardzhali": [
+    1.7,
+    15.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    1.0,
+    13.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -4.7,
+    9.8
+   ],
+   "varna": [
+    -0.8,
+    12.8
+   ],
+   "vidin": [
+    -2.7,
+    1.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-09",
@@ -536,8 +976,63 @@
     3
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -1.7,
+    7.0
+   ],
+   "kardzhali": [
+    -3.9,
+    7.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -4.0,
+    4.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -8.4,
+    2.8
+   ],
+   "varna": [
+    -3.3,
+    -0.4
+   ],
+   "vidin": [
+    -4.0,
+    6.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-10",
@@ -596,8 +1091,63 @@
     7
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    2.3,
+    7.0
+   ],
+   "kardzhali": [
+    3.5,
+    6.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    1.2,
+    4.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -0.7,
+    3.9
+   ],
+   "varna": [
+    0.7,
+    9.3
+   ],
+   "vidin": [
+    -2.0,
+    1.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-11",
@@ -656,8 +1206,63 @@
     -2
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -0.4,
+    7.3
+   ],
+   "kardzhali": [
+    -1.2,
+    6.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -1.5,
+    4.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -6.3,
+    2.1
+   ],
+   "varna": [
+    -2.5,
+    6.2
+   ],
+   "vidin": [
+    -3.7,
+    1.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-12",
@@ -740,8 +1345,87 @@
     -3
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    -2.7,
+    1.8
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    -3.3,
+    1.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -23.2,
+    -14.6
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -3.7,
+    1.9
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    -3.4,
+    0.0
+   ],
+   "sofia": [
+    -7.0,
+    -3.2
+   ],
+   "varna": [
+    -3.7,
+    0.5
+   ],
+   "vidin": [
+    -7.6,
+    3.4
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-13",
@@ -800,8 +1484,63 @@
     1
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -3.9,
+    -1.8
+   ],
+   "kardzhali": [
+    -8.5,
+    2.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -6.4,
+    1.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -10.9,
+    0.8
+   ],
+   "varna": [
+    -5.7,
+    4.5
+   ],
+   "vidin": [
+    -5.9,
+    0.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-14",
@@ -860,8 +1599,63 @@
     5
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    0.3,
+    5.1
+   ],
+   "kardzhali": [
+    0.4,
+    14.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -2.9,
+    11.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -0.2,
+    9.4
+   ],
+   "varna": [
+    -0.3,
+    7.6
+   ],
+   "vidin": [
+    -2.5,
+    2.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-15",
@@ -920,8 +1714,63 @@
     12
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    3.7,
+    13.8
+   ],
+   "kardzhali": [
+    -1.2,
+    15.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -1.3,
+    12.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -0.4,
+    11.7
+   ],
+   "varna": [
+    3.2,
+    11.1
+   ],
+   "vidin": [
+    -2.5,
+    17.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-16",
@@ -1004,8 +1853,87 @@
     2
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    -1.7,
+    8.9
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    0.1,
+    7.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -9.1,
+    -7.3
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -0.5,
+    13.3
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    -0.2,
+    11.7
+   ],
+   "sofia": [
+    0.8,
+    9.2
+   ],
+   "varna": [
+    -5.0,
+    6.5
+   ],
+   "vidin": [
+    -2.7,
+    4.5
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-17",
@@ -1064,8 +1992,63 @@
     0
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -4.6,
+    2.7
+   ],
+   "kardzhali": [
+    -5.1,
+    1.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    2.6,
+    9.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -3.6,
+    2.1
+   ],
+   "varna": [
+    -5.7,
+    0.3
+   ],
+   "vidin": [
+    -5.0,
+    -0.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-18",
@@ -1124,8 +2107,63 @@
     -5
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -6.1,
+    -1.9
+   ],
+   "kardzhali": [
+    -6.6,
+    -1.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    0.4,
+    4.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -9.0,
+    -1.9
+   ],
+   "varna": [
+    -8.9,
+    -5.7
+   ],
+   "vidin": [
+    -8.1,
+    -3.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-19",
@@ -1184,8 +2222,63 @@
     -5
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -5.8,
+    -0.3
+   ],
+   "kardzhali": [
+    -7.8,
+    -0.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -3.2,
+    4.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -9.5,
+    -0.4
+   ],
+   "varna": [
+    -7.3,
+    -2.9
+   ],
+   "vidin": [
+    -13.2,
+    -1.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-20",
@@ -1244,8 +2337,63 @@
     2
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -5.2,
+    2.4
+   ],
+   "kardzhali": [
+    -8.3,
+    3.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -5.8,
+    5.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -10.7,
+    3.7
+   ],
+   "varna": [
+    -7.2,
+    4.1
+   ],
+   "vidin": [
+    -13.2,
+    0.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-21",
@@ -1304,8 +2452,63 @@
     3
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -4.4,
+    4.9
+   ],
+   "kardzhali": [
+    -4.1,
+    1.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -3.1,
+    2.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -5.4,
+    -1.1
+   ],
+   "varna": [
+    -3.2,
+    7.7
+   ],
+   "vidin": [
+    -11.6,
+    -1.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-22",
@@ -1364,8 +2567,63 @@
     1
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    1.8,
+    7.6
+   ],
+   "kardzhali": [
+    -0.7,
+    2.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -0.1,
+    4.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -1.9,
+    2.5
+   ],
+   "varna": [
+    4.1,
+    7.1
+   ],
+   "vidin": [
+    -3.9,
+    2.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-23",
@@ -1424,8 +2682,63 @@
     2
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    3.7,
+    6.1
+   ],
+   "kardzhali": [
+    0.7,
+    6.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    2.6,
+    6.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    0.3,
+    2.3
+   ],
+   "varna": [
+    1.9,
+    7.2
+   ],
+   "vidin": [
+    0.2,
+    2.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-24",
@@ -1484,8 +2797,63 @@
     3
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    5.4,
+    7.1
+   ],
+   "kardzhali": [
+    1.4,
+    8.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    3.3,
+    10.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -1.3,
+    1.0
+   ],
+   "varna": [
+    0.0,
+    5.3
+   ],
+   "vidin": [
+    0.0,
+    1.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-25",
@@ -1544,8 +2912,63 @@
     10
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    5.6,
+    8.7
+   ],
+   "kardzhali": [
+    1.3,
+    12.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.9,
+    13.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -1.0,
+    5.9
+   ],
+   "varna": [
+    4.8,
+    12.0
+   ],
+   "vidin": [
+    -0.2,
+    0.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-26",
@@ -1604,8 +3027,63 @@
     14
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    5.6,
+    11.9
+   ],
+   "kardzhali": [
+    8.5,
+    14.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.5,
+    13.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    0.9,
+    9.0
+   ],
+   "varna": [
+    6.8,
+    11.8
+   ],
+   "vidin": [
+    -0.3,
+    1.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-27",
@@ -1664,8 +3142,63 @@
     6
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    7.2,
+    10.8
+   ],
+   "kardzhali": [
+    6.8,
+    9.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.7,
+    9.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    2.1,
+    6.7
+   ],
+   "varna": [
+    6.7,
+    11.4
+   ],
+   "vidin": [
+    1.2,
+    7.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-28",
@@ -1748,8 +3281,87 @@
     15
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    4.3,
+    9.0
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    3.3,
+    11.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -11.9,
+    -5.8
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    0.4,
+    10.5
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    3.1,
+    11.4
+   ],
+   "sofia": [
+    -3.6,
+    4.0
+   ],
+   "varna": [
+    3.3,
+    11.4
+   ],
+   "vidin": [
+    -4.5,
+    5.8
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-29",
@@ -1832,8 +3444,87 @@
     13
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    7.2,
+    12.0
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    7.4,
+    10.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -9.1,
+    -4.9
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    5.5,
+    9.2
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    6.0,
+    10.0
+   ],
+   "sofia": [
+    0.6,
+    8.4
+   ],
+   "varna": [
+    6.0,
+    11.3
+   ],
+   "vidin": [
+    0.5,
+    6.5
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-30",
@@ -1892,8 +3583,63 @@
     4
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    5.3,
+    10.8
+   ],
+   "kardzhali": [
+    6.4,
+    10.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.1,
+    11.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.6,
+    8.0
+   ],
+   "varna": [
+    3.9,
+    9.8
+   ],
+   "vidin": [
+    0.9,
+    11.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-01-31",
@@ -1952,8 +3698,63 @@
     5
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    4.4,
+    6.2
+   ],
+   "kardzhali": [
+    5.0,
+    7.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    2.9,
+    10.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    0.9,
+    8.4
+   ],
+   "varna": [
+    1.5,
+    4.8
+   ],
+   "vidin": [
+    1.5,
+    6.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-01",
@@ -2012,8 +3813,63 @@
     2
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    0.7,
+    4.7
+   ],
+   "kardzhali": [
+    -1.3,
+    5.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    3.4,
+    7.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -3.0,
+    4.4
+   ],
+   "varna": [
+    -2.1,
+    1.5
+   ],
+   "vidin": [
+    -2.9,
+    2.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-02",
@@ -2072,8 +3928,63 @@
     -4
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -3.0,
+    3.5
+   ],
+   "kardzhali": [
+    -2.0,
+    0.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    1.3,
+    6.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -4.8,
+    -1.7
+   ],
+   "varna": [
+    -5.4,
+    0.5
+   ],
+   "vidin": [
+    -5.9,
+    -2.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-03",
@@ -2132,8 +4043,63 @@
     -2
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -3.1,
+    1.7
+   ],
+   "kardzhali": [
+    -2.3,
+    1.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    2.6,
+    11.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -4.6,
+    2.9
+   ],
+   "varna": [
+    -5.5,
+    3.5
+   ],
+   "vidin": [
+    -6.7,
+    -2.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-04",
@@ -2216,8 +4182,87 @@
     2
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    1.3,
+    5.3
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    -0.6,
+    1.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -7.1,
+    -3.5
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    5.2,
+    12.2
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    0.3,
+    3.7
+   ],
+   "sofia": [
+    -3.1,
+    4.5
+   ],
+   "varna": [
+    1.7,
+    7.0
+   ],
+   "vidin": [
+    -6.4,
+    0.2
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-05",
@@ -2276,8 +4321,63 @@
     2
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    2.6,
+    9.0
+   ],
+   "kardzhali": [
+    0.8,
+    9.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    9.2,
+    15.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    0.2,
+    6.1
+   ],
+   "varna": [
+    6.9,
+    9.7
+   ],
+   "vidin": [
+    -2.9,
+    2.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-06",
@@ -2336,8 +4436,63 @@
     9
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    6.7,
+    11.6
+   ],
+   "kardzhali": [
+    4.4,
+    13.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    5.5,
+    11.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.1,
+    7.4
+   ],
+   "varna": [
+    7.4,
+    12.7
+   ],
+   "vidin": [
+    1.1,
+    4.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-07",
@@ -2396,8 +4551,63 @@
     9
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    6.8,
+    11.1
+   ],
+   "kardzhali": [
+    2.9,
+    16.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.5,
+    15.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.3,
+    9.0
+   ],
+   "varna": [
+    5.7,
+    10.3
+   ],
+   "vidin": [
+    2.5,
+    11.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-08",
@@ -2480,8 +4690,87 @@
     12
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    5.7,
+    8.4
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    4.1,
+    12.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -8.0,
+    -5.6
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    5.3,
+    16.1
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    3.9,
+    14.5
+   ],
+   "sofia": [
+    3.7,
+    11.0
+   ],
+   "varna": [
+    4.1,
+    9.0
+   ],
+   "vidin": [
+    3.4,
+    15.5
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-09",
@@ -2540,8 +4829,63 @@
     7
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    1.8,
+    6.6
+   ],
+   "kardzhali": [
+    0.8,
+    8.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    3.8,
+    11.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -0.3,
+    8.7
+   ],
+   "varna": [
+    -0.5,
+    5.8
+   ],
+   "vidin": [
+    -0.7,
+    8.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-10",
@@ -2600,8 +4944,63 @@
     7
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    1.3,
+    5.4
+   ],
+   "kardzhali": [
+    -1.5,
+    0.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    4.4,
+    9.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -0.9,
+    2.9
+   ],
+   "varna": [
+    0.6,
+    4.6
+   ],
+   "vidin": [
+    -2.6,
+    -0.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-11",
@@ -2660,8 +5059,63 @@
     8
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    3.5,
+    8.9
+   ],
+   "kardzhali": [
+    -0.8,
+    10.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    5.7,
+    11.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -2.0,
+    8.8
+   ],
+   "varna": [
+    1.1,
+    10.4
+   ],
+   "vidin": [
+    -1.7,
+    0.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-12",
@@ -2720,8 +5174,63 @@
     10
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    1.2,
+    7.3
+   ],
+   "kardzhali": [
+    2.7,
+    7.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.0,
+    12.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -1.0,
+    8.7
+   ],
+   "varna": [
+    3.3,
+    12.1
+   ],
+   "vidin": [
+    -1.2,
+    1.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-13",
@@ -2780,8 +5289,63 @@
     6
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    5.7,
+    7.6
+   ],
+   "kardzhali": [
+    4.9,
+    7.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.6,
+    16.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    0.9,
+    9.6
+   ],
+   "varna": [
+    5.0,
+    8.2
+   ],
+   "vidin": [
+    0.0,
+    8.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-14",
@@ -2840,8 +5404,63 @@
     15
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    6.6,
+    17.5
+   ],
+   "kardzhali": [
+    1.8,
+    13.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    3.6,
+    13.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.9,
+    10.3
+   ],
+   "varna": [
+    5.6,
+    16.0
+   ],
+   "vidin": [
+    1.0,
+    13.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-15",
@@ -2900,8 +5519,63 @@
     16
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    7.3,
+    19.9
+   ],
+   "kardzhali": [
+    10.3,
+    14.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.8,
+    16.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.5,
+    11.3
+   ],
+   "varna": [
+    7.5,
+    12.8
+   ],
+   "vidin": [
+    5.8,
+    9.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-16",
@@ -2960,8 +5634,63 @@
     9
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    5.1,
+    12.8
+   ],
+   "kardzhali": [
+    3.6,
+    11.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    5.9,
+    12.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -0.5,
+    7.1
+   ],
+   "varna": [
+    3.6,
+    10.3
+   ],
+   "vidin": [
+    -0.9,
+    11.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-17",
@@ -3044,8 +5773,87 @@
     10
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    5.0,
+    7.6
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    5.3,
+    11.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -9.9,
+    -6.3
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.0,
+    10.3
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    4.3,
+    9.5
+   ],
+   "sofia": [
+    -0.1,
+    5.5
+   ],
+   "varna": [
+    3.8,
+    7.3
+   ],
+   "vidin": [
+    0.3,
+    5.7
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-18",
@@ -3104,8 +5912,63 @@
     4
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -0.5,
+    8.2
+   ],
+   "kardzhali": [
+    2.4,
+    8.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    3.9,
+    9.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -0.4,
+    3.3
+   ],
+   "varna": [
+    -1.5,
+    9.0
+   ],
+   "vidin": [
+    1.3,
+    9.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-19",
@@ -3164,8 +6027,63 @@
     6
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    1.3,
+    11.8
+   ],
+   "kardzhali": [
+    -1.2,
+    11.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    -1.1,
+    12.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -3.5,
+    10.7
+   ],
+   "varna": [
+    -0.4,
+    11.6
+   ],
+   "vidin": [
+    -4.2,
+    11.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-20",
@@ -3224,8 +6142,63 @@
     12
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    2.7,
+    16.9
+   ],
+   "kardzhali": [
+    4.8,
+    15.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    5.6,
+    11.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.5,
+    11.5
+   ],
+   "varna": [
+    3.6,
+    12.0
+   ],
+   "vidin": [
+    -1.5,
+    4.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-21",
@@ -3308,8 +6281,87 @@
     0
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    2.1,
+    9.6
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    1.4,
+    10.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -8.7,
+    -5.8
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    5.6,
+    9.8
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    2.1,
+    11.2
+   ],
+   "sofia": [
+    -2.5,
+    7.0
+   ],
+   "varna": [
+    1.3,
+    6.0
+   ],
+   "vidin": [
+    -1.7,
+    3.9
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-22",
@@ -3368,8 +6420,63 @@
     3
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    0.6,
+    6.4
+   ],
+   "kardzhali": [
+    0.6,
+    9.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    2.4,
+    10.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -3.2,
+    3.9
+   ],
+   "varna": [
+    -0.3,
+    4.4
+   ],
+   "vidin": [
+    -1.5,
+    9.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-23",
@@ -3428,8 +6535,63 @@
     9
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    1.3,
+    12.9
+   ],
+   "kardzhali": [
+    -1.2,
+    12.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    0.0,
+    13.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -3.5,
+    9.2
+   ],
+   "varna": [
+    1.8,
+    12.6
+   ],
+   "vidin": [
+    -2.5,
+    13.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-24",
@@ -3488,8 +6650,63 @@
     11
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    6.7,
+    17.3
+   ],
+   "kardzhali": [
+    2.6,
+    15.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    2.4,
+    15.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    0.5,
+    13.5
+   ],
+   "varna": [
+    5.6,
+    15.0
+   ],
+   "vidin": [
+    3.3,
+    12.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-25",
@@ -3572,8 +6789,87 @@
     11
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    5.5,
+    9.9
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    7.1,
+    13.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -12.6,
+    -9.7
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.4,
+    14.7
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    4.0,
+    11.0
+   ],
+   "sofia": [
+    3.8,
+    9.2
+   ],
+   "varna": [
+    4.0,
+    9.2
+   ],
+   "vidin": [
+    3.9,
+    13.7
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-26",
@@ -3632,8 +6928,63 @@
     8
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    1.3,
+    7.4
+   ],
+   "kardzhali": [
+    3.7,
+    8.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.0,
+    14.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.1,
+    8.9
+   ],
+   "varna": [
+    2.2,
+    7.4
+   ],
+   "vidin": [
+    -2.0,
+    8.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-27",
@@ -3692,8 +7043,63 @@
     10
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -0.7,
+    7.2
+   ],
+   "kardzhali": [
+    0.7,
+    9.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    1.1,
+    14.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -4.5,
+    10.6
+   ],
+   "varna": [
+    -1.8,
+    3.4
+   ],
+   "vidin": [
+    -5.3,
+    9.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-02-28",
@@ -3752,8 +7158,63 @@
     10
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    0.5,
+    6.1
+   ],
+   "kardzhali": [
+    -3.1,
+    8.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    4.1,
+    14.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -2.9,
+    11.8
+   ],
+   "varna": [
+    0.9,
+    5.8
+   ],
+   "vidin": [
+    -4.7,
+    1.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-03-01",
@@ -3832,8 +7293,83 @@
     13
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    2.1,
+    8.9
+   ],
+   "kardzhali": [
+    -3.8,
+    11.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -6.9,
+    -0.2
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    1.6,
+    15.9
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    -0.6,
+    9.1
+   ],
+   "sofia": [
+    -4.5,
+    14.0
+   ],
+   "varna": [
+    1.2,
+    9.2
+   ],
+   "vidin": [
+    0.1,
+    2.7
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-03-02",
@@ -3892,8 +7428,63 @@
     11
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    -0.3,
+    11.3
+   ],
+   "kardzhali": [
+    -2.5,
+    17.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    1.7,
+    16.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -2.7,
+    15.2
+   ],
+   "varna": [
+    -0.3,
+    9.3
+   ],
+   "vidin": [
+    -1.4,
+    6.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-03-03",
@@ -3952,8 +7543,63 @@
     13
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    3.0,
+    11.0
+   ],
+   "kardzhali": [
+    1.9,
+    14.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    4.4,
+    19.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    2.0,
+    14.5
+   ],
+   "varna": [
+    1.5,
+    12.6
+   ],
+   "vidin": [
+    -2.2,
+    11.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-03-04",
@@ -4012,7 +7658,56 @@
     14
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    2.4,
+    12.2
+   ],
+   "kardzhali": [
+    0.6,
+    17.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    5.4,
+    17.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.6,
+    15.4
+   ],
+   "varna": [
+    2.9,
+    11.1
+   ],
+   "vidin": [
+    -3.4,
+    12.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -3.4,
@@ -4183,7 +7878,56 @@
     12
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    4.6,
+    16.5
+   ],
+   "kardzhali": [
+    3.4,
+    12.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.2,
+    16.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.4,
+    13.3
+   ],
+   "varna": [
+    3.4,
+    15.6
+   ],
+   "vidin": [
+    2.0,
+    19.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 2.0,
@@ -4374,7 +8118,76 @@
     16
    ]
   },
-  "o": {},
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    4.9,
+    10.7
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    2.1,
+    16.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -10.9,
+    -3.5
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    4.7,
+    15.0
+   ],
+   "sofia": [
+    0.2,
+    15.2
+   ],
+   "varna": [
+    6.0,
+    14.0
+   ],
+   "vidin": [
+    3.6,
+    18.7
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 3.6,
@@ -4545,7 +8358,56 @@
     16
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    1.9,
+    9.4
+   ],
+   "kardzhali": [
+    4.9,
+    14.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    3.4,
+    17.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.2,
+    15.5
+   ],
+   "varna": [
+    2.8,
+    11.3
+   ],
+   "vidin": [
+    -2.0,
+    16.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -2.0,
@@ -4716,7 +8578,56 @@
     14
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    1.8,
+    8.5
+   ],
+   "kardzhali": [
+    -0.2,
+    12.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    4.2,
+    16.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    0.2,
+    14.8
+   ],
+   "varna": [
+    0.3,
+    11.3
+   ],
+   "vidin": [
+    -1.2,
+    14.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -1.2,
@@ -4887,7 +8798,56 @@
     12
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    5.6,
+    8.8
+   ],
+   "kardzhali": [
+    1.3,
+    10.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.2,
+    16.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -0.7,
+    12.2
+   ],
+   "varna": [
+    2.4,
+    11.3
+   ],
+   "vidin": [
+    -3.6,
+    14.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -3.6,
@@ -5058,7 +9018,56 @@
     16
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    5.3,
+    9.9
+   ],
+   "kardzhali": [
+    0.8,
+    12.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    1.3,
+    17.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -0.8,
+    13.6
+   ],
+   "varna": [
+    2.4,
+    12.6
+   ],
+   "vidin": [
+    -3.9,
+    13.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -3.9,
@@ -5229,7 +9238,56 @@
     16
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    1.6,
+    10.3
+   ],
+   "kardzhali": [
+    0.0,
+    15.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    2.3,
+    18.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -1.6,
+    15.9
+   ],
+   "varna": [
+    3.8,
+    12.2
+   ],
+   "vidin": [
+    -4.1,
+    15.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -4.1,
@@ -5400,7 +9458,56 @@
     17
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    6.2,
+    10.4
+   ],
+   "kardzhali": [
+    0.0,
+    14.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    2.2,
+    19.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -1.9,
+    16.9
+   ],
+   "varna": [
+    5.4,
+    12.7
+   ],
+   "vidin": [
+    -3.9,
+    15.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -3.9,
@@ -5591,7 +9698,76 @@
     16
    ]
   },
-  "o": {},
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    2.4,
+    9.5
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    2.5,
+    13.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -8.5,
+    -5.6
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    1.2,
+    15.4
+   ],
+   "sofia": [
+    0.5,
+    14.7
+   ],
+   "varna": [
+    1.9,
+    13.5
+   ],
+   "vidin": [
+    -3.3,
+    14.7
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -3.3,
@@ -5762,7 +9938,56 @@
     15
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    5.9,
+    10.1
+   ],
+   "kardzhali": [
+    -0.1,
+    12.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    3.2,
+    17.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -0.7,
+    14.9
+   ],
+   "varna": [
+    3.3,
+    11.7
+   ],
+   "vidin": [
+    -4.1,
+    13.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -4.1,
@@ -5933,7 +10158,56 @@
     15
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    6.0,
+    10.0
+   ],
+   "kardzhali": [
+    3.8,
+    12.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    3.0,
+    17.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -1.0,
+    12.9
+   ],
+   "varna": [
+    5.4,
+    12.4
+   ],
+   "vidin": [
+    -3.9,
+    11.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -3.9,
@@ -6104,7 +10378,56 @@
     14
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    2.6,
+    12.8
+   ],
+   "kardzhali": [
+    -0.6,
+    14.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    4.5,
+    17.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -0.4,
+    13.4
+   ],
+   "varna": [
+    3.4,
+    14.4
+   ],
+   "vidin": [
+    -5.0,
+    14.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -5.0,
@@ -6275,7 +10598,56 @@
     14
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    2.7,
+    10.9
+   ],
+   "kardzhali": [
+    -0.5,
+    13.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.0,
+    16.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.5,
+    13.1
+   ],
+   "varna": [
+    4.7,
+    12.3
+   ],
+   "vidin": [
+    -4.0,
+    15.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -4.0,
@@ -6446,7 +10818,56 @@
     11
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    6.8,
+    10.0
+   ],
+   "kardzhali": [
+    4.0,
+    8.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.6,
+    14.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    2.7,
+    8.1
+   ],
+   "varna": [
+    6.5,
+    13.2
+   ],
+   "vidin": [
+    4.6,
+    14.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 4.6,
@@ -6641,7 +11062,80 @@
     9
    ]
   },
-  "o": {},
+  "o": {
+   "botev": [
+    null,
+    null
+   ],
+   "burgas": [
+    5.8,
+    9.9
+   ],
+   "cherni": [
+    null,
+    null
+   ],
+   "kardzhali": [
+    3.8,
+    8.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "musala": [
+    -11.5,
+    -2.7
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.0,
+    14.5
+   ],
+   "shabla": [
+    null,
+    null
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sliven": [
+    5.5,
+    9.4
+   ],
+   "sofia": [
+    3.0,
+    6.0
+   ],
+   "varna": [
+    4.7,
+    9.8
+   ],
+   "vidin": [
+    5.8,
+    11.6
+   ],
+   "vratsa": [
+    null,
+    null
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 5.8,
@@ -6812,7 +11306,56 @@
     8
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    5.5,
+    9.1
+   ],
+   "kardzhali": [
+    3.5,
+    7.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    5.3,
+    14.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -1.2,
+    5.3
+   ],
+   "varna": [
+    4.4,
+    10.9
+   ],
+   "vidin": [
+    3.2,
+    12.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 3.2,
@@ -6983,7 +11526,56 @@
     11
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    6.5,
+    8.5
+   ],
+   "kardzhali": [
+    5.4,
+    10.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    4.6,
+    14.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.1,
+    9.4
+   ],
+   "varna": [
+    5.2,
+    9.1
+   ],
+   "vidin": [
+    1.7,
+    15.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 1.7,
@@ -7154,7 +11746,56 @@
     7
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    7.6,
+    10.2
+   ],
+   "kardzhali": [
+    5.3,
+    8.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.3,
+    16.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.7,
+    8.5
+   ],
+   "varna": [
+    6.6,
+    11.1
+   ],
+   "vidin": [
+    2.6,
+    12.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 2.6,
@@ -7325,7 +11966,56 @@
     10
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    6.5,
+    8.5
+   ],
+   "kardzhali": [
+    4.5,
+    9.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.0,
+    15.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.4,
+    8.5
+   ],
+   "varna": [
+    6.4,
+    9.8
+   ],
+   "vidin": [
+    6.1,
+    10.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.1,
@@ -7496,7 +12186,56 @@
     11
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    7.1,
+    9.6
+   ],
+   "kardzhali": [
+    4.8,
+    7.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.9,
+    15.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.7,
+    8.9
+   ],
+   "varna": [
+    7.4,
+    13.0
+   ],
+   "vidin": [
+    5.1,
+    18.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 5.1,
@@ -7667,7 +12406,56 @@
     15
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    4.3,
+    13.6
+   ],
+   "kardzhali": [
+    6.5,
+    15.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    5.3,
+    20.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.5,
+    15.3
+   ],
+   "varna": [
+    6.6,
+    15.3
+   ],
+   "vidin": [
+    3.9,
+    19.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 3.9,
@@ -7838,7 +12626,56 @@
     21
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    2.9,
+    10.0
+   ],
+   "kardzhali": [
+    1.5,
+    17.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.0,
+    18.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    5.3,
+    15.3
+   ],
+   "varna": [
+    2.7,
+    12.2
+   ],
+   "vidin": [
+    2.7,
+    20.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 2.7,
@@ -8009,7 +12846,56 @@
     16
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    7.3,
+    8.7
+   ],
+   "kardzhali": [
+    2.6,
+    14.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.7,
+    15.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.3,
+    10.6
+   ],
+   "varna": [
+    7.6,
+    11.6
+   ],
+   "vidin": [
+    7.3,
+    16.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.3,
@@ -8180,7 +13066,56 @@
     15
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    8.1,
+    12.1
+   ],
+   "kardzhali": [
+    4.4,
+    12.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    4.5,
+    12.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.1,
+    7.2
+   ],
+   "varna": [
+    8.7,
+    13.2
+   ],
+   "vidin": [
+    4.8,
+    10.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 4.8,
@@ -8351,7 +13286,56 @@
     9
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    8.4,
+    10.4
+   ],
+   "kardzhali": [
+    3.3,
+    13.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    4.0,
+    16.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.8,
+    7.5
+   ],
+   "varna": [
+    9.1,
+    11.1
+   ],
+   "vidin": [
+    5.0,
+    15.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 5.0,
@@ -8522,8 +13506,63 @@
     13
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    9.0,
+    15.1
+   ],
+   "kardzhali": [
+    5.6,
+    12.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.8,
+    19.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.8,
+    8.2
+   ],
+   "varna": [
+    10.0,
+    14.2
+   ],
+   "vidin": [
+    7.4,
+    15.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-03-31",
@@ -8582,7 +13621,56 @@
     13
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    9.5,
+    14.8
+   ],
+   "kardzhali": [
+    5.4,
+    16.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.6,
+    14.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    2.5,
+    9.0
+   ],
+   "varna": [
+    9.1,
+    16.4
+   ],
+   "vidin": [
+    5.6,
+    15.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 5.6,
@@ -8753,7 +13841,56 @@
     14
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    9.5,
+    11.3
+   ],
+   "kardzhali": [
+    8.1,
+    10.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.4,
+    16.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.5,
+    8.3
+   ],
+   "varna": [
+    7.7,
+    14.0
+   ],
+   "vidin": [
+    3.6,
+    17.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 3.6,
@@ -8924,7 +14061,56 @@
     11
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    8.7,
+    10.7
+   ],
+   "kardzhali": [
+    6.7,
+    10.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    9.0,
+    15.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    5.8,
+    7.9
+   ],
+   "varna": [
+    8.6,
+    10.9
+   ],
+   "vidin": [
+    7.9,
+    10.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.9,
@@ -9095,7 +14281,56 @@
     17
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    8.1,
+    10.2
+   ],
+   "kardzhali": [
+    7.2,
+    14.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.2,
+    17.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    5.2,
+    11.9
+   ],
+   "varna": [
+    8.2,
+    12.5
+   ],
+   "vidin": [
+    9.0,
+    15.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 9.0,
@@ -9266,7 +14501,56 @@
     14
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    7.5,
+    16.0
+   ],
+   "kardzhali": [
+    9.6,
+    13.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.4,
+    20.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    7.5,
+    13.5
+   ],
+   "varna": [
+    6.6,
+    15.6
+   ],
+   "vidin": [
+    7.0,
+    19.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.0,
@@ -9437,7 +14721,56 @@
     22
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    7.8,
+    22.1
+   ],
+   "kardzhali": [
+    5.3,
+    21.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.7,
+    24.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.3,
+    21.6
+   ],
+   "varna": [
+    8.4,
+    21.0
+   ],
+   "vidin": [
+    5.0,
+    27.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 5.0,
@@ -9608,7 +14941,56 @@
     17
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    10.1,
+    14.3
+   ],
+   "kardzhali": [
+    6.8,
+    23.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    8.0,
+    25.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    6.4,
+    20.3
+   ],
+   "varna": [
+    9.1,
+    15.7
+   ],
+   "vidin": [
+    7.7,
+    22.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.7,
@@ -9779,7 +15161,56 @@
     13
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    9.3,
+    14.7
+   ],
+   "kardzhali": [
+    9.6,
+    16.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    13.2,
+    20.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.5,
+    15.7
+   ],
+   "varna": [
+    8.4,
+    14.0
+   ],
+   "vidin": [
+    6.2,
+    18.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.2,
@@ -9950,7 +15381,56 @@
     12
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    5.2,
+    13.1
+   ],
+   "kardzhali": [
+    3.3,
+    14.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.7,
+    18.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.3,
+    11.9
+   ],
+   "varna": [
+    5.1,
+    13.0
+   ],
+   "vidin": [
+    1.0,
+    16.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 1.0,
@@ -10121,7 +15601,56 @@
     10
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    5.7,
+    9.7
+   ],
+   "kardzhali": [
+    0.6,
+    12.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.9,
+    17.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    2.4,
+    11.2
+   ],
+   "varna": [
+    4.4,
+    12.7
+   ],
+   "vidin": [
+    -0.8,
+    14.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -0.8,
@@ -10292,7 +15821,56 @@
     13
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    2.7,
+    10.8
+   ],
+   "kardzhali": [
+    3.1,
+    10.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.5,
+    13.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.9,
+    9.7
+   ],
+   "varna": [
+    2.9,
+    14.4
+   ],
+   "vidin": [
+    6.0,
+    15.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.0,
@@ -10463,7 +16041,56 @@
     14
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    6.5,
+    11.7
+   ],
+   "kardzhali": [
+    2.6,
+    15.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.8,
+    19.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    0.5,
+    15.8
+   ],
+   "varna": [
+    6.4,
+    15.4
+   ],
+   "vidin": [
+    -1.6,
+    16.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -1.6,
@@ -10634,7 +16261,56 @@
     17
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    4.5,
+    11.4
+   ],
+   "kardzhali": [
+    5.2,
+    16.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    11.1,
+    17.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.3,
+    16.6
+   ],
+   "varna": [
+    4.1,
+    15.9
+   ],
+   "vidin": [
+    0.1,
+    17.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 0.1,
@@ -10805,7 +16481,56 @@
     19
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    9.0,
+    12.0
+   ],
+   "kardzhali": [
+    5.2,
+    17.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    8.6,
+    19.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    6.3,
+    15.9
+   ],
+   "varna": [
+    8.8,
+    16.0
+   ],
+   "vidin": [
+    6.4,
+    17.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.4,
@@ -10976,7 +16701,56 @@
     21
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    8.1,
+    12.1
+   ],
+   "kardzhali": [
+    5.8,
+    16.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    9.7,
+    15.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.2,
+    15.8
+   ],
+   "varna": [
+    7.6,
+    16.2
+   ],
+   "vidin": [
+    4.9,
+    20.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 4.9,
@@ -11147,7 +16921,56 @@
     21
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    9.9,
+    13.4
+   ],
+   "kardzhali": [
+    8.2,
+    16.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    10.7,
+    19.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    8.7,
+    18.8
+   ],
+   "varna": [
+    8.4,
+    15.8
+   ],
+   "vidin": [
+    3.9,
+    22.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 3.9,
@@ -11318,7 +17141,56 @@
     21
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    6.5,
+    14.9
+   ],
+   "kardzhali": [
+    6.7,
+    14.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    11.0,
+    27.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    5.6,
+    21.4
+   ],
+   "varna": [
+    5.3,
+    17.8
+   ],
+   "vidin": [
+    4.0,
+    24.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 4.0,
@@ -11489,7 +17361,56 @@
     18
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    7.4,
+    15.8
+   ],
+   "kardzhali": [
+    8.5,
+    18.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    14.6,
+    22.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.3,
+    16.3
+   ],
+   "varna": [
+    8.4,
+    17.8
+   ],
+   "vidin": [
+    7.4,
+    22.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.4,
@@ -11660,7 +17581,56 @@
     20
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    8.9,
+    18.4
+   ],
+   "kardzhali": [
+    5.7,
+    20.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.8,
+    23.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    2.7,
+    20.4
+   ],
+   "varna": [
+    8.8,
+    18.9
+   ],
+   "vidin": [
+    4.3,
+    23.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 4.3,
@@ -11831,7 +17801,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    7.4,
+    16.8
+   ],
+   "kardzhali": [
+    7.3,
+    20.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    9.4,
+    23.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.8,
+    19.2
+   ],
+   "varna": [
+    6.9,
+    19.0
+   ],
+   "vidin": [
+    5.1,
+    22.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 5.1,
@@ -12002,7 +18021,56 @@
     15
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    9.8,
+    17.1
+   ],
+   "kardzhali": [
+    6.3,
+    18.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    10.3,
+    19.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    5.5,
+    13.6
+   ],
+   "varna": [
+    8.5,
+    14.4
+   ],
+   "vidin": [
+    9.0,
+    20.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 9.0,
@@ -12173,7 +18241,56 @@
     13
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    8.8,
+    11.2
+   ],
+   "kardzhali": [
+    7.6,
+    13.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    9.1,
+    14.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.4,
+    12.3
+   ],
+   "varna": [
+    8.1,
+    15.5
+   ],
+   "vidin": [
+    6.4,
+    19.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.4,
@@ -12344,7 +18461,56 @@
     16
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    6.0,
+    17.5
+   ],
+   "kardzhali": [
+    6.1,
+    16.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.4,
+    18.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.0,
+    15.0
+   ],
+   "varna": [
+    3.6,
+    17.0
+   ],
+   "vidin": [
+    1.5,
+    20.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 1.5,
@@ -12515,7 +18681,56 @@
     20
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    8.6,
+    21.8
+   ],
+   "kardzhali": [
+    2.7,
+    19.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    4.3,
+    21.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    2.1,
+    19.3
+   ],
+   "varna": [
+    9.0,
+    21.2
+   ],
+   "vidin": [
+    6.4,
+    23.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.4,
@@ -12686,7 +18901,56 @@
     23
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    9.6,
+    20.2
+   ],
+   "kardzhali": [
+    5.1,
+    22.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.7,
+    23.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.1,
+    20.8
+   ],
+   "varna": [
+    9.2,
+    19.7
+   ],
+   "vidin": [
+    4.8,
+    24.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 4.8,
@@ -12857,7 +19121,56 @@
     25
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    10.3,
+    27.0
+   ],
+   "kardzhali": [
+    6.8,
+    25.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    8.1,
+    27.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.0,
+    23.6
+   ],
+   "varna": [
+    9.2,
+    26.6
+   ],
+   "vidin": [
+    6.2,
+    27.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.2,
@@ -13028,7 +19341,56 @@
     21
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    10.5,
+    22.3
+   ],
+   "kardzhali": [
+    7.8,
+    20.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    11.2,
+    23.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    5.1,
+    18.9
+   ],
+   "varna": [
+    7.9,
+    15.5
+   ],
+   "vidin": [
+    4.8,
+    19.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 4.8,
@@ -13199,7 +19561,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    6.0,
+    13.1
+   ],
+   "kardzhali": [
+    4.6,
+    21.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.9,
+    24.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    2.8,
+    22.9
+   ],
+   "varna": [
+    5.7,
+    16.9
+   ],
+   "vidin": [
+    1.5,
+    24.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 1.5,
@@ -13370,8 +19781,63 @@
     18
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    7.1,
+    14.2
+   ],
+   "kardzhali": [
+    7.2,
+    19.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    10.8,
+    23.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.1,
+    15.1
+   ],
+   "varna": [
+    6.1,
+    17.7
+   ],
+   "vidin": [
+    6.0,
+    17.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-04-30",
@@ -13430,7 +19896,56 @@
     10
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    8.8,
+    12.5
+   ],
+   "kardzhali": [
+    5.7,
+    13.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.2,
+    18.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.8,
+    13.5
+   ],
+   "varna": [
+    8.2,
+    11.5
+   ],
+   "vidin": [
+    7.1,
+    12.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.4,
@@ -13601,7 +20116,56 @@
     13
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    5.6,
+    13.2
+   ],
+   "kardzhali": [
+    3.9,
+    9.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    3.9,
+    14.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    2.5,
+    8.0
+   ],
+   "varna": [
+    5.5,
+    12.6
+   ],
+   "vidin": [
+    5.7,
+    15.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 5.7,
@@ -13772,7 +20336,56 @@
     12
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    4.2,
+    13.6
+   ],
+   "kardzhali": [
+    3.3,
+    11.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    3.8,
+    16.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -1.2,
+    11.8
+   ],
+   "varna": [
+    5.9,
+    14.9
+   ],
+   "vidin": [
+    1.7,
+    19.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 1.7,
@@ -13943,7 +20556,56 @@
     12
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    6.4,
+    13.2
+   ],
+   "kardzhali": [
+    2.8,
+    11.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    3.9,
+    17.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.0,
+    11.0
+   ],
+   "varna": [
+    5.8,
+    14.7
+   ],
+   "vidin": [
+    5.7,
+    16.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 5.7,
@@ -14114,7 +20776,56 @@
     19
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    5.8,
+    18.6
+   ],
+   "kardzhali": [
+    6.0,
+    19.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    2.8,
+    22.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    -1.2,
+    19.2
+   ],
+   "varna": [
+    7.7,
+    18.6
+   ],
+   "vidin": [
+    1.1,
+    26.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 1.1,
@@ -14285,7 +20996,56 @@
     22
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    6.9,
+    19.6
+   ],
+   "kardzhali": [
+    6.7,
+    22.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.6,
+    27.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.0,
+    23.6
+   ],
+   "varna": [
+    6.8,
+    19.2
+   ],
+   "vidin": [
+    7.0,
+    28.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.0,
@@ -14456,7 +21216,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    7.4,
+    15.4
+   ],
+   "kardzhali": [
+    7.3,
+    25.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    10.0,
+    27.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    7.3,
+    25.1
+   ],
+   "varna": [
+    7.5,
+    17.9
+   ],
+   "vidin": [
+    5.6,
+    28.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 5.6,
@@ -14627,7 +21436,56 @@
     26
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    8.7,
+    14.4
+   ],
+   "kardzhali": [
+    9.5,
+    25.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    11.6,
+    22.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    10.6,
+    19.3
+   ],
+   "varna": [
+    11.3,
+    17.3
+   ],
+   "vidin": [
+    10.3,
+    22.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 10.3,
@@ -14798,7 +21656,56 @@
     26
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    11.8,
+    18.9
+   ],
+   "kardzhali": [
+    11.0,
+    19.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    10.5,
+    18.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.0,
+    19.5
+   ],
+   "varna": [
+    10.8,
+    17.8
+   ],
+   "vidin": [
+    8.6,
+    25.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 8.6,
@@ -14969,7 +21876,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    13.7,
+    18.1
+   ],
+   "kardzhali": [
+    10.7,
+    20.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    13.3,
+    19.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.6,
+    18.9
+   ],
+   "varna": [
+    12.8,
+    18.8
+   ],
+   "vidin": [
+    14.5,
+    21.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.5,
@@ -15140,7 +22096,56 @@
     23
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    14.6,
+    23.7
+   ],
+   "kardzhali": [
+    12.9,
+    23.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    11.2,
+    25.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.9,
+    23.5
+   ],
+   "varna": [
+    14.1,
+    21.9
+   ],
+   "vidin": [
+    9.1,
+    27.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 9.1,
@@ -15311,7 +22316,56 @@
     25
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.3,
+    18.8
+   ],
+   "kardzhali": [
+    12.7,
+    23.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    14.3,
+    27.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    10.6,
+    23.7
+   ],
+   "varna": [
+    11.8,
+    19.8
+   ],
+   "vidin": [
+    11.2,
+    26.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.2,
@@ -15482,7 +22536,56 @@
     25
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    13.6,
+    28.4
+   ],
+   "kardzhali": [
+    14.2,
+    25.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    13.4,
+    27.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    10.8,
+    24.5
+   ],
+   "varna": [
+    13.2,
+    24.1
+   ],
+   "vidin": [
+    12.6,
+    22.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 12.6,
@@ -15653,7 +22756,56 @@
     17
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    14.0,
+    22.3
+   ],
+   "kardzhali": [
+    9.4,
+    18.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    12.3,
+    20.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    6.6,
+    14.8
+   ],
+   "varna": [
+    13.0,
+    19.8
+   ],
+   "vidin": [
+    8.4,
+    18.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 8.4,
@@ -15824,7 +22976,56 @@
     19
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    11.4,
+    17.4
+   ],
+   "kardzhali": [
+    9.4,
+    18.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    11.1,
+    23.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    0.6,
+    19.7
+   ],
+   "varna": [
+    8.8,
+    17.7
+   ],
+   "vidin": [
+    1.8,
+    20.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 1.8,
@@ -15995,7 +23196,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    9.3,
+    18.2
+   ],
+   "kardzhali": [
+    8.3,
+    20.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    11.6,
+    24.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    5.6,
+    20.8
+   ],
+   "varna": [
+    9.2,
+    19.5
+   ],
+   "vidin": [
+    6.9,
+    25.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.9,
@@ -16166,7 +23416,56 @@
     26
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    11.9,
+    19.0
+   ],
+   "kardzhali": [
+    10.4,
+    22.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    11.5,
+    23.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    7.5,
+    20.2
+   ],
+   "varna": [
+    10.8,
+    19.6
+   ],
+   "vidin": [
+    8.0,
+    23.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 8.0,
@@ -16337,7 +23636,56 @@
     19
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    12.4,
+    20.2
+   ],
+   "kardzhali": [
+    9.2,
+    19.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.3,
+    20.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    8.1,
+    14.5
+   ],
+   "varna": [
+    13.2,
+    19.6
+   ],
+   "vidin": [
+    11.5,
+    17.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.5,
@@ -16508,7 +23856,56 @@
     20
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    11.9,
+    25.3
+   ],
+   "kardzhali": [
+    8.1,
+    23.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    10.7,
+    24.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.8,
+    18.5
+   ],
+   "varna": [
+    12.0,
+    24.8
+   ],
+   "vidin": [
+    11.2,
+    23.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.2,
@@ -16679,7 +24076,56 @@
     22
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    13.8,
+    23.7
+   ],
+   "kardzhali": [
+    10.5,
+    23.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    11.9,
+    24.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.9,
+    20.6
+   ],
+   "varna": [
+    13.1,
+    24.3
+   ],
+   "vidin": [
+    7.8,
+    24.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.8,
@@ -16850,7 +24296,56 @@
     23
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.9,
+    22.8
+   ],
+   "kardzhali": [
+    12.3,
+    21.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    12.2,
+    25.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.1,
+    22.0
+   ],
+   "varna": [
+    15.5,
+    25.2
+   ],
+   "vidin": [
+    9.5,
+    26.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 9.5,
@@ -17021,7 +24516,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.1,
+    22.4
+   ],
+   "kardzhali": [
+    11.4,
+    23.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    13.9,
+    27.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.0,
+    22.6
+   ],
+   "varna": [
+    16.2,
+    20.8
+   ],
+   "vidin": [
+    15.2,
+    27.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.2,
@@ -17192,7 +24736,56 @@
     21
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.1,
+    18.0
+   ],
+   "kardzhali": [
+    12.8,
+    19.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    14.8,
+    23.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.1,
+    19.6
+   ],
+   "varna": [
+    15.9,
+    20.9
+   ],
+   "vidin": [
+    13.6,
+    25.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.6,
@@ -17363,7 +24956,56 @@
     21
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.1,
+    23.6
+   ],
+   "kardzhali": [
+    15.2,
+    22.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.2,
+    26.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.8,
+    19.0
+   ],
+   "varna": [
+    15.4,
+    23.6
+   ],
+   "vidin": [
+    13.6,
+    25.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.6,
@@ -17534,7 +25176,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.5,
+    24.6
+   ],
+   "kardzhali": [
+    13.6,
+    23.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    15.2,
+    27.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.3,
+    22.6
+   ],
+   "varna": [
+    16.0,
+    25.1
+   ],
+   "vidin": [
+    13.2,
+    27.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.2,
@@ -17705,7 +25396,56 @@
     23
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.1,
+    26.7
+   ],
+   "kardzhali": [
+    11.4,
+    25.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    13.4,
+    28.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.4,
+    25.0
+   ],
+   "varna": [
+    16.9,
+    27.1
+   ],
+   "vidin": [
+    11.9,
+    31.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.9,
@@ -17876,7 +25616,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.9,
+    26.0
+   ],
+   "kardzhali": [
+    15.0,
+    26.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    14.5,
+    31.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.5,
+    27.5
+   ],
+   "varna": [
+    17.9,
+    25.6
+   ],
+   "vidin": [
+    14.4,
+    31.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.4,
@@ -18047,7 +25836,56 @@
     31
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.8,
+    29.8
+   ],
+   "kardzhali": [
+    14.1,
+    28.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.4,
+    31.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.2,
+    28.3
+   ],
+   "varna": [
+    17.1,
+    22.5
+   ],
+   "vidin": [
+    13.7,
+    32.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.7,
@@ -18218,7 +26056,56 @@
     25
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.0,
+    24.2
+   ],
+   "kardzhali": [
+    15.4,
+    29.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.7,
+    32.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.5,
+    26.8
+   ],
+   "varna": [
+    17.8,
+    24.2
+   ],
+   "vidin": [
+    15.3,
+    29.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.3,
@@ -18389,7 +26276,56 @@
     22
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    13.7,
+    21.9
+   ],
+   "kardzhali": [
+    12.4,
+    22.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    15.7,
+    28.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.0,
+    23.0
+   ],
+   "varna": [
+    12.0,
+    22.4
+   ],
+   "vidin": [
+    6.8,
+    26.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.8,
@@ -18560,7 +26496,56 @@
     26
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    13.5,
+    27.0
+   ],
+   "kardzhali": [
+    10.5,
+    24.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    12.4,
+    29.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    6.4,
+    23.5
+   ],
+   "varna": [
+    13.4,
+    25.5
+   ],
+   "vidin": [
+    7.9,
+    27.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.9,
@@ -18731,7 +26716,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    14.2,
+    28.8
+   ],
+   "kardzhali": [
+    12.8,
+    27.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    14.8,
+    30.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.4,
+    25.2
+   ],
+   "varna": [
+    13.0,
+    27.4
+   ],
+   "vidin": [
+    13.4,
+    29.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.4,
@@ -18902,7 +26936,56 @@
     29
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.9,
+    22.1
+   ],
+   "kardzhali": [
+    13.0,
+    28.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    14.4,
+    32.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    10.2,
+    26.5
+   ],
+   "varna": [
+    14.8,
+    23.5
+   ],
+   "vidin": [
+    13.3,
+    27.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.3,
@@ -19073,7 +27156,56 @@
     22
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.5,
+    21.6
+   ],
+   "kardzhali": [
+    15.4,
+    25.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.6,
+    28.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.5,
+    21.5
+   ],
+   "varna": [
+    17.1,
+    21.8
+   ],
+   "vidin": [
+    16.4,
+    25.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 16.4,
@@ -19244,7 +27376,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.1,
+    25.5
+   ],
+   "kardzhali": [
+    12.5,
+    26.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.6,
+    31.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.3,
+    25.3
+   ],
+   "varna": [
+    15.1,
+    23.3
+   ],
+   "vidin": [
+    11.6,
+    28.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.6,
@@ -19415,7 +27596,56 @@
     26
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.4,
+    24.4
+   ],
+   "kardzhali": [
+    15.6,
+    24.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    14.8,
+    25.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.2,
+    23.3
+   ],
+   "varna": [
+    17.8,
+    24.3
+   ],
+   "vidin": [
+    17.1,
+    25.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 17.1,
@@ -19586,7 +27816,56 @@
     27
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.3,
+    21.0
+   ],
+   "kardzhali": [
+    15.9,
+    26.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    14.2,
+    30.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    10.0,
+    25.2
+   ],
+   "varna": [
+    16.6,
+    23.0
+   ],
+   "vidin": [
+    11.5,
+    27.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.5,
@@ -19757,7 +28036,56 @@
     29
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.1,
+    21.9
+   ],
+   "kardzhali": [
+    14.6,
+    29.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.5,
+    32.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.6,
+    27.5
+   ],
+   "varna": [
+    15.2,
+    23.5
+   ],
+   "vidin": [
+    15.5,
+    28.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.5,
@@ -19928,7 +28256,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.6,
+    23.7
+   ],
+   "kardzhali": [
+    16.5,
+    27.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.8,
+    32.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.9,
+    25.9
+   ],
+   "varna": [
+    17.4,
+    26.4
+   ],
+   "vidin": [
+    17.5,
+    29.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 17.5,
@@ -20099,7 +28476,56 @@
     27
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.7,
+    25.1
+   ],
+   "kardzhali": [
+    14.5,
+    28.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.6,
+    32.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.2,
+    26.8
+   ],
+   "varna": [
+    16.9,
+    26.0
+   ],
+   "vidin": [
+    13.4,
+    31.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.4,
@@ -20270,7 +28696,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.8,
+    23.0
+   ],
+   "kardzhali": [
+    17.2,
+    28.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.9,
+    31.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.7,
+    28.0
+   ],
+   "varna": [
+    15.9,
+    25.4
+   ],
+   "vidin": [
+    11.3,
+    31.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.3,
@@ -20441,7 +28916,56 @@
     31
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.0,
+    24.4
+   ],
+   "kardzhali": [
+    14.2,
+    29.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.5,
+    32.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.5,
+    28.5
+   ],
+   "varna": [
+    15.3,
+    26.7
+   ],
+   "vidin": [
+    13.1,
+    31.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.1,
@@ -20612,7 +29136,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.9,
+    24.4
+   ],
+   "kardzhali": [
+    14.4,
+    29.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.7,
+    31.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.2,
+    28.4
+   ],
+   "varna": [
+    15.6,
+    26.8
+   ],
+   "vidin": [
+    15.7,
+    31.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.7,
@@ -20783,7 +29356,56 @@
     22
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.9,
+    25.9
+   ],
+   "kardzhali": [
+    15.2,
+    22.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.2,
+    24.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.0,
+    21.0
+   ],
+   "varna": [
+    17.3,
+    24.4
+   ],
+   "vidin": [
+    15.0,
+    24.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.0,
@@ -20954,7 +29576,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.9,
+    22.6
+   ],
+   "kardzhali": [
+    14.2,
+    23.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    14.3,
+    27.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.5,
+    21.5
+   ],
+   "varna": [
+    15.2,
+    23.7
+   ],
+   "vidin": [
+    10.4,
+    26.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 10.4,
@@ -21125,7 +29796,56 @@
     27
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.1,
+    28.8
+   ],
+   "kardzhali": [
+    11.2,
+    27.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    13.8,
+    30.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.0,
+    27.0
+   ],
+   "varna": [
+    14.5,
+    26.9
+   ],
+   "vidin": [
+    12.3,
+    31.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 12.3,
@@ -21296,7 +30016,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.3,
+    29.8
+   ],
+   "kardzhali": [
+    15.0,
+    30.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.1,
+    33.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.5,
+    27.7
+   ],
+   "varna": [
+    16.7,
+    25.4
+   ],
+   "vidin": [
+    14.3,
+    27.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.3,
@@ -21467,7 +30236,56 @@
     26
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.1,
+    26.1
+   ],
+   "kardzhali": [
+    16.0,
+    25.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.6,
+    32.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.2,
+    26.6
+   ],
+   "varna": [
+    16.9,
+    26.4
+   ],
+   "vidin": [
+    13.8,
+    28.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.8,
@@ -21638,7 +30456,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.1,
+    24.1
+   ],
+   "kardzhali": [
+    14.7,
+    24.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.4,
+    29.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.8,
+    26.0
+   ],
+   "varna": [
+    16.1,
+    25.5
+   ],
+   "vidin": [
+    9.9,
+    30.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 9.9,
@@ -21809,7 +30676,56 @@
     27
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.3,
+    25.9
+   ],
+   "kardzhali": [
+    13.9,
+    27.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    13.4,
+    31.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    10.5,
+    26.7
+   ],
+   "varna": [
+    15.4,
+    25.5
+   ],
+   "vidin": [
+    14.1,
+    31.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.1,
@@ -21980,7 +30896,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.7,
+    25.2
+   ],
+   "kardzhali": [
+    15.3,
+    27.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    15.8,
+    30.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.8,
+    26.3
+   ],
+   "varna": [
+    16.5,
+    25.9
+   ],
+   "vidin": [
+    13.1,
+    31.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.1,
@@ -22151,7 +31116,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.1,
+    25.8
+   ],
+   "kardzhali": [
+    13.9,
+    28.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.1,
+    33.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    10.5,
+    28.0
+   ],
+   "varna": [
+    17.3,
+    27.7
+   ],
+   "vidin": [
+    14.5,
+    33.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.5,
@@ -22322,7 +31336,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.4,
+    26.9
+   ],
+   "kardzhali": [
+    14.2,
+    30.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.6,
+    34.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.4,
+    29.7
+   ],
+   "varna": [
+    19.6,
+    27.2
+   ],
+   "vidin": [
+    16.2,
+    35.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 16.2,
@@ -22493,7 +31556,56 @@
     31
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.4,
+    27.7
+   ],
+   "kardzhali": [
+    17.3,
+    30.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.1,
+    36.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.4,
+    29.0
+   ],
+   "varna": [
+    18.2,
+    29.2
+   ],
+   "vidin": [
+    17.5,
+    33.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 17.5,
@@ -22664,7 +31776,56 @@
     31
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.8,
+    25.5
+   ],
+   "kardzhali": [
+    15.9,
+    30.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    20.9,
+    33.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    15.0,
+    27.2
+   ],
+   "varna": [
+    17.3,
+    27.2
+   ],
+   "vidin": [
+    18.8,
+    30.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 18.8,
@@ -22835,7 +31996,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.9,
+    29.3
+   ],
+   "kardzhali": [
+    16.5,
+    30.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.7,
+    30.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.8,
+    25.9
+   ],
+   "varna": [
+    16.7,
+    30.1
+   ],
+   "vidin": [
+    15.8,
+    30.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.8,
@@ -23006,7 +32216,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.9,
+    29.9
+   ],
+   "kardzhali": [
+    16.2,
+    31.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.8,
+    34.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.3,
+    29.6
+   ],
+   "varna": [
+    20.7,
+    29.3
+   ],
+   "vidin": [
+    16.8,
+    33.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 16.8,
@@ -23177,7 +32436,56 @@
     31
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.0,
+    29.2
+   ],
+   "kardzhali": [
+    18.3,
+    32.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.7,
+    35.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.6,
+    30.6
+   ],
+   "varna": [
+    21.2,
+    30.4
+   ],
+   "vidin": [
+    17.3,
+    34.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 17.3,
@@ -23348,7 +32656,56 @@
     33
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.9,
+    28.9
+   ],
+   "kardzhali": [
+    19.4,
+    32.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    21.2,
+    36.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.4,
+    30.3
+   ],
+   "varna": [
+    20.3,
+    29.0
+   ],
+   "vidin": [
+    17.1,
+    35.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 17.1,
@@ -23519,7 +32876,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.1,
+    26.6
+   ],
+   "kardzhali": [
+    18.6,
+    30.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    20.9,
+    35.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.6,
+    30.2
+   ],
+   "varna": [
+    17.8,
+    30.0
+   ],
+   "vidin": [
+    19.3,
+    34.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 19.3,
@@ -23690,7 +33096,56 @@
     36
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.3,
+    33.0
+   ],
+   "kardzhali": [
+    17.4,
+    34.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.7,
+    36.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.8,
+    33.0
+   ],
+   "varna": [
+    21.7,
+    33.8
+   ],
+   "vidin": [
+    16.4,
+    37.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 16.4,
@@ -23861,7 +33316,56 @@
     37
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.4,
+    28.7
+   ],
+   "kardzhali": [
+    20.5,
+    35.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    20.6,
+    39.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    18.0,
+    32.3
+   ],
+   "varna": [
+    21.2,
+    30.7
+   ],
+   "vidin": [
+    18.8,
+    38.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 18.8,
@@ -24032,7 +33536,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.3,
+    29.3
+   ],
+   "kardzhali": [
+    18.0,
+    34.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.8,
+    35.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    15.8,
+    30.1
+   ],
+   "varna": [
+    21.9,
+    31.1
+   ],
+   "vidin": [
+    20.6,
+    33.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 20.6,
@@ -24203,7 +33756,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    22.2,
+    28.8
+   ],
+   "kardzhali": [
+    17.1,
+    32.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.4,
+    33.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.9,
+    26.2
+   ],
+   "varna": [
+    22.3,
+    29.8
+   ],
+   "vidin": [
+    20.1,
+    28.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 20.1,
@@ -24374,7 +33976,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.7,
+    31.0
+   ],
+   "kardzhali": [
+    19.0,
+    29.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    21.1,
+    34.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    19.5,
+    25.9
+   ],
+   "varna": [
+    20.1,
+    31.3
+   ],
+   "vidin": [
+    19.9,
+    30.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 19.9,
@@ -24545,7 +34196,56 @@
     26
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.4,
+    26.2
+   ],
+   "kardzhali": [
+    19.0,
+    28.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    20.9,
+    33.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    18.2,
+    25.9
+   ],
+   "varna": [
+    19.3,
+    27.5
+   ],
+   "vidin": [
+    19.4,
+    29.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 19.4,
@@ -24716,7 +34416,56 @@
     27
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.7,
+    25.7
+   ],
+   "kardzhali": [
+    17.4,
+    28.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.5,
+    31.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.8,
+    25.5
+   ],
+   "varna": [
+    18.5,
+    27.2
+   ],
+   "vidin": [
+    11.4,
+    29.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.4,
@@ -24887,7 +34636,56 @@
     29
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.5,
+    29.9
+   ],
+   "kardzhali": [
+    15.0,
+    29.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.2,
+    32.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.0,
+    25.8
+   ],
+   "varna": [
+    18.1,
+    29.4
+   ],
+   "vidin": [
+    14.5,
+    30.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.5,
@@ -25058,8 +34856,63 @@
     29
    ]
   },
-  "o": {},
-  "o06_18": {}
+  "o": {
+   "burgas": [
+    19.0,
+    30.0
+   ],
+   "kardzhali": [
+    16.0,
+    31.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.1,
+    33.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.1,
+    26.7
+   ],
+   "varna": [
+    18.5,
+    30.7
+   ],
+   "vidin": [
+    15.7,
+    30.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
+  "o06_18": {
+   "montana": {
+    "tmin06": null,
+    "tmax15": null,
+    "tmax18": null
+   }
+  }
  },
  {
   "d": "2026-07-08",
@@ -25118,7 +34971,56 @@
     33
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.8,
+    33.2
+   ],
+   "kardzhali": [
+    17.8,
+    32.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.5,
+    34.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.3,
+    29.3
+   ],
+   "varna": [
+    18.9,
+    30.4
+   ],
+   "vidin": [
+    14.5,
+    31.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.5,
@@ -25289,7 +35191,56 @@
     27
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.7,
+    26.1
+   ],
+   "kardzhali": [
+    16.8,
+    27.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.1,
+    31.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.7,
+    25.2
+   ],
+   "varna": [
+    18.8,
+    25.5
+   ],
+   "vidin": [
+    18.4,
+    28.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 18.4,
@@ -25460,7 +35411,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.3,
+    25.4
+   ],
+   "kardzhali": [
+    13.8,
+    28.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    15.9,
+    31.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.1,
+    24.8
+   ],
+   "varna": [
+    14.5,
+    26.5
+   ],
+   "vidin": [
+    10.9,
+    28.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 10.9,
@@ -25631,7 +35631,56 @@
     33
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.5,
+    31.3
+   ],
+   "kardzhali": [
+    14.1,
+    31.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    15.4,
+    34.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.9,
+    29.7
+   ],
+   "varna": [
+    17.4,
+    29.7
+   ],
+   "vidin": [
+    10.7,
+    33.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 10.7,
@@ -25802,7 +35851,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.6,
+    28.3
+   ],
+   "kardzhali": [
+    15.5,
+    32.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.7,
+    35.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    18.0,
+    29.3
+   ],
+   "varna": [
+    17.0,
+    29.1
+   ],
+   "vidin": [
+    16.9,
+    31.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 16.9,
@@ -25973,7 +36071,56 @@
     27
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.0,
+    26.7
+   ],
+   "kardzhali": [
+    16.5,
+    30.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.9,
+    32.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    15.8,
+    25.3
+   ],
+   "varna": [
+    19.6,
+    27.2
+   ],
+   "vidin": [
+    15.4,
+    29.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.4,
@@ -26144,7 +36291,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.0,
+    27.5
+   ],
+   "kardzhali": [
+    14.1,
+    29.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.7,
+    34.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.7,
+    27.8
+   ],
+   "varna": [
+    17.7,
+    27.9
+   ],
+   "vidin": [
+    13.3,
+    32.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.3,
@@ -26315,7 +36511,56 @@
     33
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.9,
+    29.3
+   ],
+   "kardzhali": [
+    15.6,
+    33.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.2,
+    36.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.7,
+    31.2
+   ],
+   "varna": [
+    19.4,
+    29.0
+   ],
+   "vidin": [
+    16.1,
+    33.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 16.1,
@@ -26486,7 +36731,56 @@
     33
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.6,
+    30.5
+   ],
+   "kardzhali": [
+    18.2,
+    34.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    20.7,
+    36.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.3,
+    30.5
+   ],
+   "varna": [
+    20.8,
+    31.7
+   ],
+   "vidin": [
+    17.2,
+    33.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 17.2,
@@ -26657,7 +36951,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.2,
+    30.7
+   ],
+   "kardzhali": [
+    20.0,
+    32.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.7,
+    36.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.8,
+    30.3
+   ],
+   "varna": [
+    22.0,
+    31.4
+   ],
+   "vidin": [
+    17.7,
+    34.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 17.7,
@@ -26828,7 +37171,56 @@
     36
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.2,
+    27.5
+   ],
+   "kardzhali": [
+    18.4,
+    34.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    21.2,
+    36.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.9,
+    33.4
+   ],
+   "varna": [
+    19.8,
+    29.7
+   ],
+   "vidin": [
+    17.8,
+    36.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 17.8,
@@ -26999,7 +37391,56 @@
     35
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.6,
+    27.1
+   ],
+   "kardzhali": [
+    19.5,
+    34.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    20.0,
+    36.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    18.2,
+    32.6
+   ],
+   "varna": [
+    22.1,
+    30.4
+   ],
+   "vidin": [
+    20.3,
+    35.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 20.3,
@@ -27170,7 +37611,56 @@
     33
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.2,
+    28.4
+   ],
+   "kardzhali": [
+    20.4,
+    34.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    22.3,
+    38.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    17.7,
+    31.0
+   ],
+   "varna": [
+    21.9,
+    30.2
+   ],
+   "vidin": [
+    20.7,
+    30.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 20.7,
@@ -27341,7 +37831,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    22.1,
+    29.2
+   ],
+   "kardzhali": [
+    18.1,
+    34.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.4,
+    36.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.4,
+    30.5
+   ],
+   "varna": [
+    21.9,
+    29.6
+   ],
+   "vidin": [
+    16.7,
+    32.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 16.7,
@@ -27512,7 +38051,56 @@
     26
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.1,
+    28.0
+   ],
+   "kardzhali": [
+    18.9,
+    32.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.0,
+    32.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    15.4,
+    22.8
+   ],
+   "varna": [
+    19.3,
+    27.3
+   ],
+   "vidin": [
+    17.4,
+    26.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 18.3,
@@ -27683,7 +38271,56 @@
     26
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.4,
+    25.7
+   ],
+   "kardzhali": [
+    12.7,
+    26.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.1,
+    31.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    10.7,
+    24.7
+   ],
+   "varna": [
+    16.9,
+    26.2
+   ],
+   "vidin": [
+    11.6,
+    28.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.6,
@@ -27854,7 +38491,56 @@
     26
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.1,
+    27.2
+   ],
+   "kardzhali": [
+    15.2,
+    24.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    15.7,
+    28.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    8.9,
+    21.8
+   ],
+   "varna": [
+    16.1,
+    28.0
+   ],
+   "vidin": [
+    14.4,
+    25.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.4,
@@ -28025,7 +38711,56 @@
     26
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.1,
+    26.6
+   ],
+   "kardzhali": [
+    14.0,
+    25.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    12.8,
+    29.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.4,
+    24.2
+   ],
+   "varna": [
+    17.6,
+    26.9
+   ],
+   "vidin": [
+    10.9,
+    28.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 10.9,
@@ -28196,7 +38931,56 @@
     31
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.6,
+    30.4
+   ],
+   "kardzhali": [
+    12.4,
+    28.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    13.9,
+    32.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.5,
+    30.0
+   ],
+   "varna": [
+    21.3,
+    28.5
+   ],
+   "vidin": [
+    10.7,
+    31.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 10.7,
@@ -28367,7 +39151,56 @@
     35
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.0,
+    30.5
+   ],
+   "kardzhali": [
+    17.1,
+    32.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.4,
+    33.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.2,
+    27.6
+   ],
+   "varna": [
+    18.4,
+    30.0
+   ],
+   "vidin": [
+    15.7,
+    32.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.7,
@@ -28538,7 +39371,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.9,
+    30.4
+   ],
+   "kardzhali": [
+    17.3,
+    34.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.4,
+    36.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.7,
+    30.5
+   ],
+   "varna": [
+    21.8,
+    30.1
+   ],
+   "vidin": [
+    19.9,
+    31.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 19.9,
@@ -28709,7 +39591,56 @@
     35
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.5,
+    25.9
+   ],
+   "kardzhali": [
+    17.8,
+    31.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    21.7,
+    35.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.9,
+    31.1
+   ],
+   "varna": [
+    18.4,
+    28.3
+   ],
+   "vidin": [
+    11.7,
+    33.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.7,
@@ -28880,7 +39811,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.9,
+    26.3
+   ],
+   "kardzhali": [
+    16.0,
+    31.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    21.0,
+    35.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.0,
+    31.3
+   ],
+   "varna": [
+    18.3,
+    28.7
+   ],
+   "vidin": [
+    12.7,
+    34.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 12.7,
@@ -29051,7 +40031,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.8,
+    25.8
+   ],
+   "kardzhali": [
+    16.8,
+    31.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.9,
+    36.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    15.6,
+    31.5
+   ],
+   "varna": [
+    17.5,
+    27.9
+   ],
+   "vidin": [
+    14.5,
+    34.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.5,
@@ -29222,7 +40251,56 @@
     33
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.0,
+    26.6
+   ],
+   "kardzhali": [
+    16.7,
+    30.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.8,
+    37.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.8,
+    30.9
+   ],
+   "varna": [
+    19.6,
+    28.8
+   ],
+   "vidin": [
+    14.6,
+    34.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.6,
@@ -29393,7 +40471,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.4,
+    27.6
+   ],
+   "kardzhali": [
+    15.8,
+    32.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.4,
+    36.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.7,
+    31.4
+   ],
+   "varna": [
+    18.5,
+    29.4
+   ],
+   "vidin": [
+    13.3,
+    34.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.3,
@@ -29564,7 +40691,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.2,
+    30.2
+   ],
+   "kardzhali": [
+    16.9,
+    33.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.6,
+    36.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    15.2,
+    30.7
+   ],
+   "varna": [
+    18.9,
+    31.5
+   ],
+   "vidin": [
+    14.4,
+    34.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.4,
@@ -29735,7 +40911,56 @@
     36
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.3,
+    32.8
+   ],
+   "kardzhali": [
+    16.3,
+    34.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    20.6,
+    36.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.4,
+    32.4
+   ],
+   "varna": [
+    21.6,
+    32.2
+   ],
+   "vidin": [
+    13.6,
+    36.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.6,
@@ -29906,7 +41131,56 @@
     36
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.9,
+    31.1
+   ],
+   "kardzhali": [
+    17.3,
+    34.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    21.2,
+    38.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.9,
+    33.2
+   ],
+   "varna": [
+    21.7,
+    31.1
+   ],
+   "vidin": [
+    14.2,
+    36.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.2,
@@ -30077,7 +41351,56 @@
     35
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.6,
+    31.2
+   ],
+   "kardzhali": [
+    19.0,
+    34.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    22.1,
+    37.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    20.0,
+    33.2
+   ],
+   "varna": [
+    21.3,
+    32.6
+   ],
+   "vidin": [
+    16.3,
+    37.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 16.3,
@@ -30248,7 +41571,56 @@
     35
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.5,
+    33.1
+   ],
+   "kardzhali": [
+    19.1,
+    34.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.1,
+    34.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.1,
+    32.2
+   ],
+   "varna": [
+    21.6,
+    33.8
+   ],
+   "vidin": [
+    18.5,
+    36.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 18.5,
@@ -30419,7 +41791,56 @@
     35
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    22.1,
+    32.3
+   ],
+   "kardzhali": [
+    19.7,
+    35.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.1,
+    36.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    15.2,
+    32.2
+   ],
+   "varna": [
+    23.0,
+    34.1
+   ],
+   "vidin": [
+    17.3,
+    37.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 17.3,
@@ -30590,7 +42011,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    22.3,
+    28.6
+   ],
+   "kardzhali": [
+    22.2,
+    33.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    23.4,
+    36.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.9,
+    30.7
+   ],
+   "varna": [
+    20.8,
+    31.5
+   ],
+   "vidin": [
+    18.2,
+    33.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 18.2,
@@ -30761,7 +42231,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.0,
+    28.8
+   ],
+   "kardzhali": [
+    20.4,
+    33.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.8,
+    36.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.7,
+    31.8
+   ],
+   "varna": [
+    21.9,
+    30.2
+   ],
+   "vidin": [
+    16.1,
+    34.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 16.1,
@@ -30932,7 +42451,56 @@
     36
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.3,
+    29.6
+   ],
+   "kardzhali": [
+    17.9,
+    33.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    21.6,
+    38.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.5,
+    32.6
+   ],
+   "varna": [
+    17.8,
+    31.3
+   ],
+   "vidin": [
+    15.5,
+    36.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.5,
@@ -31103,7 +42671,56 @@
     37
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.2,
+    30.3
+   ],
+   "kardzhali": [
+    17.5,
+    34.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    20.4,
+    38.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.2,
+    33.5
+   ],
+   "varna": [
+    19.5,
+    31.6
+   ],
+   "vidin": [
+    15.7,
+    36.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.7,
@@ -31274,7 +42891,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    23.6,
+    27.0
+   ],
+   "kardzhali": [
+    19.9,
+    32.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    22.0,
+    36.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    19.2,
+    30.4
+   ],
+   "varna": [
+    22.0,
+    27.0
+   ],
+   "vidin": [
+    16.2,
+    31.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 16.2,
@@ -31445,7 +43111,56 @@
     29
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.2,
+    26.0
+   ],
+   "kardzhali": [
+    17.0,
+    28.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.5,
+    33.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    17.0,
+    27.0
+   ],
+   "varna": [
+    19.1,
+    27.8
+   ],
+   "vidin": [
+    13.3,
+    30.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.3,
@@ -31616,7 +43331,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.3,
+    26.0
+   ],
+   "kardzhali": [
+    16.3,
+    27.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.1,
+    32.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.4,
+    27.1
+   ],
+   "varna": [
+    17.8,
+    27.1
+   ],
+   "vidin": [
+    11.4,
+    30.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.4,
@@ -31787,7 +43551,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.0,
+    25.8
+   ],
+   "kardzhali": [
+    14.4,
+    28.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    15.5,
+    33.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.9,
+    29.4
+   ],
+   "varna": [
+    17.6,
+    27.6
+   ],
+   "vidin": [
+    9.3,
+    32.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 9.3,
@@ -31958,7 +43771,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.0,
+    26.0
+   ],
+   "kardzhali": [
+    12.8,
+    32.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.2,
+    34.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.5,
+    32.1
+   ],
+   "varna": [
+    16.7,
+    28.0
+   ],
+   "vidin": [
+    9.5,
+    34.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 9.5,
@@ -32129,7 +43991,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.2,
+    27.3
+   ],
+   "kardzhali": [
+    15.6,
+    34.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.2,
+    35.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.2,
+    29.4
+   ],
+   "varna": [
+    16.5,
+    29.2
+   ],
+   "vidin": [
+    13.9,
+    29.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.9,
@@ -32300,7 +44211,56 @@
     33
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.4,
+    28.6
+   ],
+   "kardzhali": [
+    17.7,
+    32.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    22.1,
+    35.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    19.5,
+    31.2
+   ],
+   "varna": [
+    19.7,
+    28.1
+   ],
+   "vidin": [
+    14.6,
+    34.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.6,
@@ -32471,7 +44431,56 @@
     37
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.5,
+    26.6
+   ],
+   "kardzhali": [
+    17.2,
+    36.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.5,
+    36.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.9,
+    34.3
+   ],
+   "varna": [
+    19.3,
+    29.3
+   ],
+   "vidin": [
+    13.3,
+    38.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.3,
@@ -32642,7 +44651,56 @@
     39
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.8,
+    26.2
+   ],
+   "kardzhali": [
+    17.3,
+    35.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    21.6,
+    40.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    17.8,
+    35.4
+   ],
+   "varna": [
+    21.1,
+    28.9
+   ],
+   "vidin": [
+    17.6,
+    38.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 17.6,
@@ -32813,7 +44871,56 @@
     37
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.5,
+    31.1
+   ],
+   "kardzhali": [
+    19.8,
+    36.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    21.9,
+    37.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    19.3,
+    32.4
+   ],
+   "varna": [
+    20.1,
+    31.9
+   ],
+   "vidin": [
+    23.8,
+    35.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 24.1,
@@ -32984,7 +45091,56 @@
     36
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.3,
+    27.3
+   ],
+   "kardzhali": [
+    20.9,
+    34.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    21.5,
+    36.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    18.7,
+    32.1
+   ],
+   "varna": [
+    20.1,
+    29.4
+   ],
+   "vidin": [
+    15.4,
+    34.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.4,
@@ -33155,7 +45311,56 @@
     36
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    21.1,
+    26.6
+   ],
+   "kardzhali": [
+    19.0,
+    35.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.8,
+    36.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    17.1,
+    31.2
+   ],
+   "varna": [
+    22.4,
+    28.8
+   ],
+   "vidin": [
+    15.5,
+    35.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.5,
@@ -33326,7 +45531,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.8,
+    27.1
+   ],
+   "kardzhali": [
+    18.6,
+    32.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    21.6,
+    37.7
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    17.1,
+    31.2
+   ],
+   "varna": [
+    21.8,
+    28.4
+   ],
+   "vidin": [
+    20.1,
+    32.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 20.1,
@@ -33497,7 +45751,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    20.6,
+    26.7
+   ],
+   "kardzhali": [
+    19.3,
+    34.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    23.2,
+    36.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.9,
+    31.7
+   ],
+   "varna": [
+    20.0,
+    30.1
+   ],
+   "vidin": [
+    17.0,
+    33.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 17.0,
@@ -33668,7 +45971,56 @@
     25
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.5,
+    27.6
+   ],
+   "kardzhali": [
+    18.7,
+    29.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    20.0,
+    37.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.6,
+    29.7
+   ],
+   "varna": [
+    18.8,
+    27.1
+   ],
+   "vidin": [
+    18.0,
+    25.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 18.0,
@@ -33839,7 +46191,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.2,
+    27.4
+   ],
+   "kardzhali": [
+    14.2,
+    30.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    22.0,
+    33.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.7,
+    30.8
+   ],
+   "varna": [
+    17.4,
+    28.5
+   ],
+   "vidin": [
+    13.2,
+    30.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.2,
@@ -34010,7 +46411,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.1,
+    28.3
+   ],
+   "kardzhali": [
+    16.7,
+    31.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    19.7,
+    35.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    15.6,
+    31.2
+   ],
+   "varna": [
+    17.7,
+    29.3
+   ],
+   "vidin": [
+    15.5,
+    32.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.5,
@@ -34181,7 +46631,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.4,
+    27.1
+   ],
+   "kardzhali": [
+    16.2,
+    32.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    20.6,
+    35.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.8,
+    32.5
+   ],
+   "varna": [
+    17.8,
+    28.8
+   ],
+   "vidin": [
+    14.9,
+    29.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.9,
@@ -34352,7 +46851,56 @@
     35
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.2,
+    26.1
+   ],
+   "kardzhali": [
+    15.7,
+    34.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    20.9,
+    36.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.4,
+    32.5
+   ],
+   "varna": [
+    17.2,
+    27.9
+   ],
+   "vidin": [
+    16.7,
+    34.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 16.7,
@@ -34523,7 +47071,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.0,
+    26.4
+   ],
+   "kardzhali": [
+    16.7,
+    33.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    22.8,
+    34.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    19.4,
+    31.5
+   ],
+   "varna": [
+    18.0,
+    28.6
+   ],
+   "vidin": [
+    15.1,
+    34.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 15.1,
@@ -34694,7 +47291,56 @@
     33
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.0,
+    26.0
+   ],
+   "kardzhali": [
+    18.3,
+    31.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.2,
+    32.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.4,
+    30.0
+   ],
+   "varna": [
+    18.9,
+    28.7
+   ],
+   "vidin": [
+    12.6,
+    32.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 12.6,
@@ -34865,7 +47511,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.2,
+    27.5
+   ],
+   "kardzhali": [
+    15.6,
+    30.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.8,
+    33.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.8,
+    30.0
+   ],
+   "varna": [
+    17.9,
+    31.3
+   ],
+   "vidin": [
+    14.0,
+    33.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 14.0,
@@ -35036,7 +47731,56 @@
     34
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.8,
+    31.0
+   ],
+   "kardzhali": [
+    13.6,
+    33.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.2,
+    34.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.2,
+    33.0
+   ],
+   "varna": [
+    18.5,
+    31.1
+   ],
+   "vidin": [
+    13.6,
+    37.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.6,
@@ -35207,7 +47951,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    18.9,
+    28.7
+   ],
+   "kardzhali": [
+    15.0,
+    33.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.3,
+    34.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    16.0,
+    28.7
+   ],
+   "varna": [
+    19.2,
+    30.5
+   ],
+   "vidin": [
+    20.3,
+    31.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 21.1,
@@ -35378,7 +48171,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    19.8,
+    24.1
+   ],
+   "kardzhali": [
+    18.3,
+    29.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.5,
+    33.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.0,
+    28.0
+   ],
+   "varna": [
+    18.8,
+    27.3
+   ],
+   "vidin": [
+    8.1,
+    29.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 8.1,
@@ -35549,7 +48391,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.1,
+    24.4
+   ],
+   "kardzhali": [
+    13.9,
+    28.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.1,
+    31.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    14.0,
+    28.4
+   ],
+   "varna": [
+    15.3,
+    27.0
+   ],
+   "vidin": [
+    7.7,
+    30.8
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.7,
@@ -35720,7 +48611,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.6,
+    24.9
+   ],
+   "kardzhali": [
+    12.2,
+    29.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.9,
+    32.9
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    12.0,
+    30.5
+   ],
+   "varna": [
+    16.2,
+    27.0
+   ],
+   "vidin": [
+    8.7,
+    32.0
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 8.7,
@@ -35891,7 +48831,56 @@
     33
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    16.7,
+    25.1
+   ],
+   "kardzhali": [
+    12.8,
+    32.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.3,
+    34.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.3,
+    31.7
+   ],
+   "varna": [
+    18.1,
+    28.3
+   ],
+   "vidin": [
+    10.9,
+    31.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 10.9,
@@ -36062,7 +49051,56 @@
     35
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.4,
+    24.9
+   ],
+   "kardzhali": [
+    13.6,
+    33.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.5,
+    36.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.0,
+    33.2
+   ],
+   "varna": [
+    17.9,
+    28.4
+   ],
+   "vidin": [
+    12.4,
+    34.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 12.4,
@@ -36233,7 +49271,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    17.4,
+    25.1
+   ],
+   "kardzhali": [
+    14.9,
+    31.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    18.5,
+    34.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    15.2,
+    24.9
+   ],
+   "varna": [
+    18.0,
+    28.8
+   ],
+   "vidin": [
+    18.4,
+    26.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 18.4,
@@ -36404,7 +49491,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.1,
+    23.7
+   ],
+   "kardzhali": [
+    13.4,
+    26.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    15.4,
+    26.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.2,
+    22.0
+   ],
+   "varna": [
+    14.5,
+    21.6
+   ],
+   "vidin": [
+    13.7,
+    26.2
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.7,
@@ -36575,7 +49711,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    13.6,
+    25.8
+   ],
+   "kardzhali": [
+    10.4,
+    25.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    12.3,
+    28.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    6.6,
+    23.8
+   ],
+   "varna": [
+    13.7,
+    24.3
+   ],
+   "vidin": [
+    7.8,
+    28.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.8,
@@ -36746,7 +49931,56 @@
     25
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    14.6,
+    22.9
+   ],
+   "kardzhali": [
+    9.9,
+    24.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    13.3,
+    28.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.8,
+    23.1
+   ],
+   "varna": [
+    14.3,
+    25.7
+   ],
+   "vidin": [
+    13.6,
+    26.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 13.6,
@@ -36917,7 +50151,56 @@
     27
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    14.2,
+    24.2
+   ],
+   "kardzhali": [
+    10.6,
+    25.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    15.6,
+    28.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.2,
+    25.0
+   ],
+   "varna": [
+    14.1,
+    25.8
+   ],
+   "vidin": [
+    9.6,
+    29.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 9.6,
@@ -37088,7 +50371,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    14.5,
+    23.3
+   ],
+   "kardzhali": [
+    9.6,
+    26.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    12.4,
+    30.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.5,
+    27.1
+   ],
+   "varna": [
+    15.0,
+    25.7
+   ],
+   "vidin": [
+    7.6,
+    30.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 7.6,
@@ -37259,7 +50591,56 @@
     30
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.0,
+    23.7
+   ],
+   "kardzhali": [
+    9.8,
+    28.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    13.8,
+    31.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.5,
+    28.5
+   ],
+   "varna": [
+    14.6,
+    26.2
+   ],
+   "vidin": [
+    8.2,
+    30.9
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 8.2,
@@ -37430,7 +50811,56 @@
     32
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.2,
+    23.6
+   ],
+   "kardzhali": [
+    11.2,
+    28.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    17.2,
+    32.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.4,
+    27.8
+   ],
+   "varna": [
+    15.5,
+    26.0
+   ],
+   "vidin": [
+    12.5,
+    31.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 12.5,
@@ -37601,7 +51031,56 @@
     31
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.6,
+    23.5
+   ],
+   "kardzhali": [
+    12.8,
+    29.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.3,
+    30.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    13.0,
+    28.8
+   ],
+   "varna": [
+    15.2,
+    26.9
+   ],
+   "vidin": [
+    11.3,
+    31.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.3,
@@ -37772,7 +51251,56 @@
     29
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    14.9,
+    27.5
+   ],
+   "kardzhali": [
+    12.2,
+    29.7
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    15.3,
+    30.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    10.4,
+    26.2
+   ],
+   "varna": [
+    14.5,
+    27.5
+   ],
+   "vidin": [
+    12.6,
+    29.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 12.6,
@@ -37943,7 +51471,56 @@
     22
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.9,
+    22.5
+   ],
+   "kardzhali": [
+    12.1,
+    23.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    16.5,
+    24.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    11.8,
+    18.2
+   ],
+   "varna": [
+    13.9,
+    23.7
+   ],
+   "vidin": [
+    11.5,
+    22.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.5,
@@ -38114,7 +51691,56 @@
     20
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    13.1,
+    18.9
+   ],
+   "kardzhali": [
+    9.7,
+    20.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    10.2,
+    23.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    8.1,
+    17.6
+   ],
+   "varna": [
+    12.8,
+    20.4
+   ],
+   "vidin": [
+    6.8,
+    21.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.8,
@@ -38285,7 +51911,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    11.1,
+    23.4
+   ],
+   "kardzhali": [
+    4.7,
+    22.6
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.1,
+    23.3
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.1,
+    19.2
+   ],
+   "varna": [
+    10.5,
+    23.4
+   ],
+   "vidin": [
+    8.2,
+    23.3
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 8.2,
@@ -38456,7 +52131,56 @@
     23
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    10.8,
+    21.6
+   ],
+   "kardzhali": [
+    6.0,
+    23.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    9.2,
+    23.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    7.1,
+    18.9
+   ],
+   "varna": [
+    13.5,
+    22.9
+   ],
+   "vidin": [
+    11.1,
+    17.7
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 11.1,
@@ -38627,7 +52351,56 @@
     20
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.5,
+    20.6
+   ],
+   "kardzhali": [
+    11.7,
+    18.3
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    13.0,
+    20.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    10.2,
+    15.6
+   ],
+   "varna": [
+    15.4,
+    21.1
+   ],
+   "vidin": [
+    12.2,
+    21.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 12.2,
@@ -38798,7 +52571,56 @@
     22
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.4,
+    21.9
+   ],
+   "kardzhali": [
+    13.1,
+    22.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    11.8,
+    26.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    10.7,
+    18.8
+   ],
+   "varna": [
+    15.2,
+    23.4
+   ],
+   "vidin": [
+    6.3,
+    24.4
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.3,
@@ -38969,7 +52791,56 @@
     21
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    15.1,
+    20.7
+   ],
+   "kardzhali": [
+    14.3,
+    22.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    11.5,
+    26.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    6.1,
+    20.7
+   ],
+   "varna": [
+    14.4,
+    20.1
+   ],
+   "vidin": [
+    6.5,
+    26.5
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 6.5,
@@ -39140,7 +53011,56 @@
     18
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    14.9,
+    19.4
+   ],
+   "kardzhali": [
+    13.2,
+    18.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    9.9,
+    21.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    8.3,
+    18.1
+   ],
+   "varna": [
+    14.3,
+    21.1
+   ],
+   "vidin": [
+    5.7,
+    25.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 5.7,
@@ -39311,7 +53231,56 @@
     22
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    14.7,
+    20.8
+   ],
+   "kardzhali": [
+    14.4,
+    20.8
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    12.5,
+    25.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    9.7,
+    19.5
+   ],
+   "varna": [
+    15.0,
+    22.4
+   ],
+   "vidin": [
+    8.7,
+    24.1
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 8.7,
@@ -39702,7 +53671,56 @@
     21
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    13.2,
+    20.7
+   ],
+   "kardzhali": [
+    12.4,
+    20.9
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    9.9,
+    25.6
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    4.0,
+    18.1
+   ],
+   "varna": [
+    12.4,
+    22.2
+   ],
+   "vidin": [
+    2.0,
+    22.6
+   ],
+   "vtarnovo": [
+    null,
+    null
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 2.0,
@@ -39873,7 +53891,56 @@
     19
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    12.1,
+    19.6
+   ],
+   "kardzhali": [
+    10.6,
+    20.0
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    8.5,
+    25.5
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    3.0,
+    19.4
+   ],
+   "varna": [
+    11.9,
+    20.9
+   ],
+   "vidin": [
+    1.4,
+    22.4
+   ],
+   "vtarnovo": [
+    4.8,
+    20.5
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 1.4,
@@ -40044,7 +54111,56 @@
     22
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    9.4,
+    20.0
+   ],
+   "kardzhali": [
+    6.8,
+    22.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.3,
+    26.2
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.8,
+    22.6
+   ],
+   "varna": [
+    9.3,
+    23.7
+   ],
+   "vidin": [
+    -0.9,
+    25.1
+   ],
+   "vtarnovo": [
+    3.0,
+    23.3
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -0.9,
@@ -40215,7 +54331,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    8.3,
+    20.7
+   ],
+   "kardzhali": [
+    3.5,
+    23.4
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.3,
+    26.1
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    1.3,
+    24.0
+   ],
+   "varna": [
+    9.2,
+    23.3
+   ],
+   "vidin": [
+    0.1,
+    26.5
+   ],
+   "vtarnovo": [
+    3.6,
+    25.4
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 0.1,
@@ -40386,7 +54551,56 @@
     24
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    9.1,
+    22.5
+   ],
+   "kardzhali": [
+    3.7,
+    25.2
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    6.2,
+    27.0
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    5.0,
+    24.4
+   ],
+   "varna": [
+    10.8,
+    23.6
+   ],
+   "vidin": [
+    0.7,
+    26.3
+   ],
+   "vtarnovo": [
+    4.1,
+    26.6
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 0.7,
@@ -40557,7 +54771,56 @@
     28
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    10.0,
+    20.9
+   ],
+   "kardzhali": [
+    5.8,
+    26.1
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.4,
+    26.4
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    5.5,
+    23.7
+   ],
+   "varna": [
+    10.5,
+    23.7
+   ],
+   "vidin": [
+    0.7,
+    27.0
+   ],
+   "vtarnovo": [
+    5.7,
+    27.4
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 0.7,
@@ -40728,7 +54991,56 @@
     29
    ]
   },
-  "o": {},
+  "o": {
+   "burgas": [
+    11.3,
+    20.4
+   ],
+   "kardzhali": [
+    7.3,
+    25.5
+   ],
+   "montana": [
+    null,
+    null
+   ],
+   "pleven": [
+    null,
+    null
+   ],
+   "plovdiv": [
+    null,
+    null
+   ],
+   "ruse": [
+    null,
+    null
+   ],
+   "sandanski": [
+    7.9,
+    26.8
+   ],
+   "silistra": [
+    null,
+    null
+   ],
+   "sofia": [
+    7.8,
+    25.0
+   ],
+   "varna": [
+    13.1,
+    23.4
+   ],
+   "vidin": [
+    2.8,
+    27.7
+   ],
+   "vtarnovo": [
+    7.5,
+    28.3
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": 2.8,
@@ -59369,7 +73681,96 @@
     14
    ]
   },
-  "o": {},
+  "o": {
+   "vidin": [
+    -4.1,
+    1.0
+   ],
+   "pleven": [
+    -3.1,
+    12.9
+   ],
+   "ruse": [
+    -1.4,
+    5.0
+   ],
+   "silistra": [
+    1.3,
+    8.6
+   ],
+   "vtarnovo": [
+    -2.2,
+    15.8
+   ],
+   "varna": [
+    2.1,
+    14.1
+   ],
+   "sofia": [
+    -7.7,
+    2.9
+   ],
+   "burgas": [
+    2.0,
+    10.0
+   ],
+   "plovdiv": [
+    -6.3,
+    1.1
+   ],
+   "sandanski": [
+    -3.8,
+    4.9
+   ],
+   "kardzhali": [
+    1.1,
+    13.2
+   ],
+   "vratsa": [
+    -1.1,
+    16.1
+   ],
+   "montana": [
+    -1.2,
+    6.8
+   ],
+   "sliven": [
+    -1.4,
+    10.2
+   ],
+   "botev": [
+    -2.8,
+    4.7
+   ],
+   "murgash": [
+    0.0,
+    4.9
+   ],
+   "cherni": [
+    -4.4,
+    0.2
+   ],
+   "musala": [
+    -5.7,
+    -0.5
+   ],
+   "rozhen": [
+    1.2,
+    7.3
+   ],
+   "shabla": [
+    4.8,
+    11.5
+   ],
+   "kaliakra": [
+    6.9,
+    9.3
+   ],
+   "ahtopol": [
+    1.5,
+    15.3
+   ]
+  },
   "o06_18": {
    "vidin": {
     "tmin06": -4.1,
