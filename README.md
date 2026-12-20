@@ -16,7 +16,7 @@ Runs on GitHub Actions; everything is stored in this repository.
     as a provisional value.
   - **Whole day (24 h):** the daily extremes from Stringmeteo's monthly table.
     Montana is not in that table, so its whole-day extremes come from the
-    station's day page (see *Stations*).
+    station's day page (see *Stations*), fetched for the last 10 days only.
 - A forecast counts as a hit when it is within 2 °C of the observation.
 
 ## Stations
@@ -121,7 +121,7 @@ Values that cannot be temperatures (outside −60…60 °C) are not stored.
 | `data/forecasts.csv` | Every next-day value published in the three tables, with its capture time, including points that cannot be verified |
 | `data/observations.csv` | Whole-day observations from the monthly table: `date, station, tmin, tmax` |
 | `data/observations_terms.csv` | Both kinds side by side: `date, station, tmin24, tmax24, tmin06, tmax15, tmax18` |
-| `data/video_forecasts.csv` | Forecasts read from NIMH's video bulletins, 4 Mar – 5 Nov 2026: `valid, issued, point, tmin, tmax, unsure, video_id, published_sofia, map_stamp` |
+| `data/video_forecasts.csv` | Forecasts read from NIMH's video bulletins, 18 Oct 2025 – 5 Nov 2026: `valid, issued, point, tmin, tmax, unsure, video_id, published_sofia, map_stamp` |
 | `data/forecasters_blitz.csv` | Forecaster names found in blitz.bg weather articles since 1 Dec 2026 (one-off collection; not updated by the daily run) |
 | `archive/raw/<date>/` | The raw pages as downloaded (forecast tables, forecast text page, Stringmeteo day pages), so every value can be checked later |
 | `archive/text/<date>.txt` | Plain text of the main forecast page |
