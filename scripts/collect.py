@@ -124,6 +124,10 @@ AWS_MIN_TERMS = 7
 
 MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 RECENT_DAYS_CATCHUP = 3
+# Day pages of the stations missing from the monthly table (Монтана) are fetched for the last
+# DAY_PAGE_DAYS days only. Older days without a value (Монтана had no data before Nov 2026) were
+# otherwise fetched again on every run: 350+ page loads, ~6 minutes per run (20 Dec 2026).
+DAY_PAGE_DAYS = 10
 
 
 # ---------------------------------------------------------------- download
@@ -616,13 +620,14 @@ def add_video_entries(days: list[dict]) -> None:
 def fill_day_page_stations(today: dt.date, days: list[dict], offline: Path | None) -> Exception | None:
     """Whole-day min/max (and the 06/15/18 UTC readings) of the stations that are not in the
     monthly table (STATIONS[...]['day_page']), from each station's day page. Runs after the
-    monthly table has filled an entry (its 'o' is not empty), for past days only."""
+    monthly table has filled an entry (its 'o' is not empty), for past days of the last DAY_PAGE_DAYS days."""
     now_utc = dt.datetime.now(dt.timezone.utc)
     done_utc = now_utc.date() if (now_utc.hour > 21 or (now_utc.hour == 21 and now_utc.minute >= 30)) else None
     error = None
+    oldest = today - dt.timedelta(days=DAY_PAGE_DAYS)
     for e in days:
         d = dt.date.fromisoformat(e["d"])
-        if not e.get("o") or not (d < today or d == done_utc):
+        if not e.get("o") or not (d < today or d == done_utc) or d < oldest:
             continue
         for sid, info in STATIONS.items():
             if not info.get("day_page") or sid not in e.get("f", {}):
