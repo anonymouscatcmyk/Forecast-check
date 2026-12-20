@@ -61,3 +61,10 @@ def test_fill_aws_terms_waits_for_official_terms(tmp_path):
     days = [{"d": "2026-12-19", "iss": "2026-12-18", "lead": 1, "f": {"yambol": [-2, 9]}, "o": {}, "o06_18": {}}]
     collect.fill_aws_terms(dt.date(2026, 12, 19), days, tmp_path)
     assert "yambol" not in days[0]["o06_18"]
+
+
+def test_day_pages_skip_old_days(tmp_path):
+    # an old day without Монтана must not be fetched again (no file offline -> would raise)
+    days = [{"d": "2025-10-18", "iss": "2025-10-17", "lead": 1, "f": {"montana": [5, 15]}, "o": {"sofia": [1.0, 9.0]}}]
+    assert collect.fill_day_page_stations(dt.date(2026, 12, 20), days, tmp_path) is None
+    assert "montana" not in days[0]["o"]
