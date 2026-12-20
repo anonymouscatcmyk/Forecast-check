@@ -2,6 +2,9 @@ name: Daily NIMH forecast capture
 
 on:
   schedule:
+    # cron-job.org starts the workflow_dispatch below at the same times. These schedules are only
+    # a fallback: a scheduled run stops right away when a cron-job.org (or manual) run has already
+    # succeeded in the last 50 minutes (step "Skip if cron-job.org already ran").
     # Minute 23 instead of :00/:30, the busiest times for GitHub's scheduler.
     # === 24 h extremes (monthly page) ===
     - cron: "23 21 * * *"    # 21:23 UTC primary
@@ -41,6 +44,7 @@ on:
 
 permissions:
   contents: write
+  actions: read   # lets the skip check list this workflow's earlier runs
 
 concurrency:
   group: daily-capture
@@ -51,6 +55,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
+      - name: Skip if cron-job.org already ran
+        id: gate
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          since=$(date -u -d '-50 minutes' +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh run list -R "${{ github.repository }}" --workflow daily.yml --event workflow_dispatch \
+                --status success --limit 20 --json createdAt \
+                --jq "[.[] | select(.createdAt >= \"$since\")] | length" 2>/dev/null || echo 0)
+          if [ "${n:-0}" -gt 0 ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "A cron-job.org/manual run succeeded since $since - this scheduled run is not needed."
+          else
+            echo "No successful cron-job.org/manual run since $since - running as backup."
+          fi
+
       - name: What should this run do?
         id: when
         run: |
@@ -73,6 +94,11 @@ jobs:
             if [ "${{ inputs.what }}" = "observations only" ]; then
               mode=observations
             fi
+          fi
+
+          # Scheduled backup not needed: cron-job.org already did this collection
+          if [ "${{ steps.gate.outputs.skip }}" = "true" ]; then
+            mode=skip
           fi
 
           echo "mode=$mode" >> "$GITHUB_OUTPUT"
