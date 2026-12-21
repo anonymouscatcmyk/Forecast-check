@@ -82867,7 +82867,123 @@
    ]
   },
   "o": {},
-  "o06_18": {},
+  "o06_18": {
+   "vidin": {
+    "tmin06": -2.6,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "pleven": {
+    "tmin06": 3.2,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "ruse": {
+    "tmin06": 5.2,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "silistra": {
+    "tmin06": 7.0,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "vtarnovo": {
+    "tmin06": 4.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "varna": {
+    "tmin06": 8.7,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "sofia": {
+    "tmin06": 1.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "burgas": {
+    "tmin06": 9.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "plovdiv": {
+    "tmin06": -2.8,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "sandanski": {
+    "tmin06": 5.4,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "kardzhali": {
+    "tmin06": 11.0,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "vratsa": {
+    "tmin06": 7.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "montana": {
+    "tmin06": 3.0,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "sliven": {
+    "tmin06": 8.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "botev": {
+    "tmin06": -1.6,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "murgash": {
+    "tmin06": 0.5,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "cherni": {
+    "tmin06": -2.0,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "musala": {
+    "tmin06": -5.5,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "rozhen": {
+    "tmin06": 1.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "shabla": {
+    "tmin06": 9.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "kaliakra": {
+    "tmin06": 8.9,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "ahtopol": {
+    "tmin06": 11.2,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "blagoevgrad": {
+    "tmin06": 6.9,
+    "tmax15": null,
+    "tmax18": null
+   }
+  },
   "syn": "Мартин Славчев"
  }
 ]
