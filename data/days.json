@@ -83190,22 +83190,22 @@
    "pleven": {
     "tmin06": 7.0,
     "tmax15": 12.1,
-    "tmax18": null
+    "tmax18": 12.1
    },
    "ruse": {
     "tmin06": 7.2,
     "tmax15": 15.1,
-    "tmax18": null
+    "tmax18": 15.1
    },
    "silistra": {
     "tmin06": 11.1,
     "tmax15": 15.2,
-    "tmax18": null
+    "tmax18": 15.2
    },
    "vtarnovo": {
     "tmin06": 13.8,
     "tmax15": 14.6,
-    "tmax18": null
+    "tmax18": 14.6
    },
    "varna": {
     "tmin06": 9.3,
@@ -83225,7 +83225,7 @@
    "plovdiv": {
     "tmin06": 3.7,
     "tmax15": 14.0,
-    "tmax18": null
+    "tmax18": 14.0
    },
    "sandanski": {
     "tmin06": 10.0,
@@ -83240,12 +83240,12 @@
    "vratsa": {
     "tmin06": 7.9,
     "tmax15": 16.6,
-    "tmax18": null
+    "tmax18": 16.6
    },
    "montana": {
     "tmin06": 4.7,
     "tmax15": 9.1,
-    "tmax18": null
+    "tmax18": 9.1
    },
    "sliven": {
     "tmin06": 9.9,
@@ -83255,7 +83255,7 @@
    "botev": {
     "tmin06": -2.3,
     "tmax15": -1.0,
-    "tmax18": null
+    "tmax18": -1.0
    },
    "murgash": {
     "tmin06": 1.4,
@@ -83265,7 +83265,7 @@
    "cherni": {
     "tmin06": -1.3,
     "tmax15": 0.9,
-    "tmax18": null
+    "tmax18": 0.9
    },
    "musala": {
     "tmin06": -5.6,
@@ -83275,22 +83275,22 @@
    "rozhen": {
     "tmin06": 1.0,
     "tmax15": 4.0,
-    "tmax18": null
+    "tmax18": 4.0
    },
    "shabla": {
     "tmin06": 10.1,
     "tmax15": 10.7,
-    "tmax18": null
+    "tmax18": 10.7
    },
    "kaliakra": {
     "tmin06": 10.1,
     "tmax15": 10.9,
-    "tmax18": null
+    "tmax18": 11.6
    },
    "ahtopol": {
     "tmin06": 10.7,
     "tmax15": 13.9,
-    "tmax18": null
+    "tmax18": 13.9
    },
    "blagoevgrad": {
     "tmin06": 8.9,
