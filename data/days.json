@@ -83188,22 +83188,22 @@
     "tmax18": null
    },
    "pleven": {
-    "tmin06": null,
+    "tmin06": 7.0,
     "tmax15": null,
     "tmax18": null
    },
    "ruse": {
-    "tmin06": null,
+    "tmin06": 7.2,
     "tmax15": null,
     "tmax18": null
    },
    "silistra": {
-    "tmin06": null,
+    "tmin06": 11.1,
     "tmax15": null,
     "tmax18": null
    },
    "vtarnovo": {
-    "tmin06": null,
+    "tmin06": 13.8,
     "tmax15": null,
     "tmax18": null
    },
@@ -83223,7 +83223,7 @@
     "tmax18": null
    },
    "plovdiv": {
-    "tmin06": null,
+    "tmin06": 3.7,
     "tmax15": null,
     "tmax18": null
    },
@@ -83238,12 +83238,12 @@
     "tmax18": null
    },
    "vratsa": {
-    "tmin06": null,
+    "tmin06": 7.9,
     "tmax15": null,
     "tmax18": null
    },
    "montana": {
-    "tmin06": null,
+    "tmin06": 4.7,
     "tmax15": null,
     "tmax18": null
    },
@@ -83253,7 +83253,7 @@
     "tmax18": null
    },
    "botev": {
-    "tmin06": null,
+    "tmin06": -2.3,
     "tmax15": null,
     "tmax18": null
    },
@@ -83263,7 +83263,7 @@
     "tmax18": null
    },
    "cherni": {
-    "tmin06": null,
+    "tmin06": -1.3,
     "tmax15": null,
     "tmax18": null
    },
@@ -83273,22 +83273,22 @@
     "tmax18": null
    },
    "rozhen": {
-    "tmin06": null,
+    "tmin06": 1.0,
     "tmax15": null,
     "tmax18": null
    },
    "shabla": {
-    "tmin06": null,
+    "tmin06": 10.1,
     "tmax15": null,
     "tmax18": null
    },
    "kaliakra": {
-    "tmin06": null,
+    "tmin06": 10.1,
     "tmax15": null,
     "tmax18": null
    },
    "ahtopol": {
-    "tmin06": null,
+    "tmin06": 10.7,
     "tmax15": null,
     "tmax18": null
    },
@@ -83299,5 +83299,110 @@
    }
   },
   "syn": "Виктория Клещанова"
+ },
+ {
+  "d": "2026-12-23",
+  "iss": "2026-12-22",
+  "lead": 1,
+  "src": "live",
+  "cap": "12:25 на 22.12 (автоматично)",
+  "capEn": "12:25 on 22 Dec (automatic)",
+  "f": {
+   "vidin": [
+    3,
+    8
+   ],
+   "pleven": [
+    4,
+    9
+   ],
+   "ruse": [
+    5,
+    10
+   ],
+   "silistra": [
+    8,
+    12
+   ],
+   "vtarnovo": [
+    8,
+    12
+   ],
+   "varna": [
+    8,
+    13
+   ],
+   "sofia": [
+    3,
+    8
+   ],
+   "burgas": [
+    9,
+    13
+   ],
+   "plovdiv": [
+    4,
+    10
+   ],
+   "sandanski": [
+    5,
+    12
+   ],
+   "kardzhali": [
+    5,
+    11
+   ],
+   "vratsa": [
+    5,
+    10
+   ],
+   "montana": [
+    4,
+    9
+   ],
+   "sliven": [
+    7,
+    12
+   ],
+   "botev": [
+    -4,
+    -3
+   ],
+   "murgash": [
+    1,
+    3
+   ],
+   "cherni": [
+    -4,
+    -1
+   ],
+   "musala": [
+    -9,
+    -5
+   ],
+   "rozhen": [
+    1,
+    5
+   ],
+   "shabla": [
+    9,
+    12
+   ],
+   "kaliakra": [
+    9,
+    10
+   ],
+   "ahtopol": [
+    10,
+    13
+   ],
+   "blagoevgrad": [
+    4,
+    10
+   ]
+  },
+  "o": {},
+  "o06_18": {},
+  "syn": "Боряна Маркова"
  }
 ]
