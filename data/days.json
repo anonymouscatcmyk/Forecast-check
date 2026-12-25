@@ -84202,7 +84202,7 @@
    "murgash": {
     "tmin06": -4.6,
     "tmax15": null,
-    "tmax18": null
+    "tmax18": -3.2
    },
    "cherni": {
     "tmin06": -6.8,
@@ -84237,7 +84237,7 @@
    "blagoevgrad": {
     "tmin06": 3.4,
     "tmax15": 6.7,
-    "tmax18": null
+    "tmax18": 6.7
    }
   },
   "syn": "Ралена Димитрова"
