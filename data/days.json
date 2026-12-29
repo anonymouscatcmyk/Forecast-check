@@ -85492,7 +85492,7 @@
    },
    "blagoevgrad": {
     "tmin06": -1.1,
-    "tmax15": null,
+    "tmax15": 10.0,
     "tmax18": null
    }
   },
