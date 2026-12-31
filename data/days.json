@@ -86120,7 +86120,7 @@
    },
    "blagoevgrad": {
     "tmin06": -2.6,
-    "tmax15": null,
+    "tmax15": 12.0,
     "tmax18": null
    }
   },
