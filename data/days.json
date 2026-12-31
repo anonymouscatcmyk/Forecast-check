@@ -86011,112 +86011,112 @@
    "vidin": {
     "tmin06": -4.6,
     "tmax15": 5.1,
-    "tmax18": null
+    "tmax18": 5.1
    },
    "pleven": {
     "tmin06": 0.4,
     "tmax15": 9.2,
-    "tmax18": null
+    "tmax18": 9.2
    },
    "ruse": {
     "tmin06": 0.0,
     "tmax15": 9.8,
-    "tmax18": null
+    "tmax18": 9.8
    },
    "silistra": {
     "tmin06": 1.0,
     "tmax15": 11.1,
-    "tmax18": null
+    "tmax18": 11.1
    },
    "vtarnovo": {
     "tmin06": -1.3,
     "tmax15": 15.3,
-    "tmax18": null
+    "tmax18": 15.3
    },
    "varna": {
     "tmin06": 2.3,
     "tmax15": 12.4,
-    "tmax18": null
+    "tmax18": 12.4
    },
    "sofia": {
     "tmin06": -2.7,
     "tmax15": 5.2,
-    "tmax18": null
+    "tmax18": 5.2
    },
    "burgas": {
     "tmin06": 1.7,
     "tmax15": 10.4,
-    "tmax18": null
+    "tmax18": 10.4
    },
    "plovdiv": {
     "tmin06": -3.4,
     "tmax15": 8.1,
-    "tmax18": null
+    "tmax18": 8.1
    },
    "sandanski": {
     "tmin06": -1.1,
     "tmax15": 8.7,
-    "tmax18": null
+    "tmax18": 8.7
    },
    "kardzhali": {
     "tmin06": -1.1,
     "tmax15": 12.6,
-    "tmax18": null
+    "tmax18": 12.6
    },
    "vratsa": {
     "tmin06": 2.0,
     "tmax15": 13.8,
-    "tmax18": null
+    "tmax18": 13.8
    },
    "montana": {
     "tmin06": -0.3,
     "tmax15": 5.2,
-    "tmax18": null
+    "tmax18": 5.2
    },
    "sliven": {
     "tmin06": 1.3,
     "tmax15": 10.5,
-    "tmax18": null
+    "tmax18": 10.5
    },
    "botev": {
     "tmin06": -5.6,
     "tmax15": -0.2,
-    "tmax18": null
+    "tmax18": -0.2
    },
    "murgash": {
     "tmin06": -1.6,
     "tmax15": 1.9,
-    "tmax18": null
+    "tmax18": 1.9
    },
    "cherni": {
     "tmin06": -6.6,
     "tmax15": -3.0,
-    "tmax18": null
+    "tmax18": -3.0
    },
    "musala": {
     "tmin06": -9.1,
     "tmax15": -4.3,
-    "tmax18": null
+    "tmax18": -4.3
    },
    "rozhen": {
     "tmin06": -0.1,
     "tmax15": 5.7,
-    "tmax18": null
+    "tmax18": 5.7
    },
    "shabla": {
     "tmin06": 2.8,
     "tmax15": 9.8,
-    "tmax18": null
+    "tmax18": 9.8
    },
    "kaliakra": {
     "tmin06": 6.8,
     "tmax15": 9.7,
-    "tmax18": null
+    "tmax18": 9.7
    },
    "ahtopol": {
     "tmin06": 1.3,
     "tmax15": 11.7,
-    "tmax18": null
+    "tmax18": 11.7
    },
    "blagoevgrad": {
     "tmin06": -2.6,
