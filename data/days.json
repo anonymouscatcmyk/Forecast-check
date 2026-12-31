@@ -86010,7 +86010,7 @@
   "o06_18": {
    "vidin": {
     "tmin06": -4.6,
-    "tmax15": null,
+    "tmax15": 5.1,
     "tmax18": null
    },
    "pleven": {
@@ -86035,12 +86035,12 @@
    },
    "varna": {
     "tmin06": 2.3,
-    "tmax15": null,
+    "tmax15": 12.4,
     "tmax18": null
    },
    "sofia": {
     "tmin06": -2.7,
-    "tmax15": null,
+    "tmax15": 5.2,
     "tmax18": null
    },
    "burgas": {
@@ -86060,7 +86060,7 @@
    },
    "kardzhali": {
     "tmin06": -1.1,
-    "tmax15": null,
+    "tmax15": 12.6,
     "tmax18": null
    },
    "vratsa": {
@@ -86095,7 +86095,7 @@
    },
    "musala": {
     "tmin06": -9.1,
-    "tmax15": null,
+    "tmax15": -4.3,
     "tmax18": null
    },
    "rozhen": {
