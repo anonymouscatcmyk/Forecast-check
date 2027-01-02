@@ -86635,7 +86635,123 @@
    ]
   },
   "o": {},
-  "o06_18": {},
+  "o06_18": {
+   "vidin": {
+    "tmin06": 0.5,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "pleven": {
+    "tmin06": 2.8,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "ruse": {
+    "tmin06": 2.5,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "silistra": {
+    "tmin06": 5.8,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "vtarnovo": {
+    "tmin06": 4.4,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "varna": {
+    "tmin06": 8.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "sofia": {
+    "tmin06": 1.4,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "burgas": {
+    "tmin06": 8.2,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "plovdiv": {
+    "tmin06": -1.3,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "sandanski": {
+    "tmin06": 4.3,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "kardzhali": {
+    "tmin06": 9.8,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "vratsa": {
+    "tmin06": 6.3,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "montana": {
+    "tmin06": 2.8,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "sliven": {
+    "tmin06": 7.1,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "botev": {
+    "tmin06": -5.8,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "murgash": {
+    "tmin06": -1.2,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "cherni": {
+    "tmin06": -4.5,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "musala": {
+    "tmin06": -9.6,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "rozhen": {
+    "tmin06": 0.2,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "shabla": {
+    "tmin06": 7.9,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "kaliakra": {
+    "tmin06": 8.8,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "ahtopol": {
+    "tmin06": 14.6,
+    "tmax15": null,
+    "tmax18": null
+   },
+   "blagoevgrad": {
+    "tmin06": 6.3,
+    "tmax15": null,
+    "tmax18": null
+   }
+  },
   "syn": "Виктория Клещанова"
  }
 ]
